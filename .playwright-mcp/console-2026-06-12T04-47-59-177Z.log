@@ -1,0 +1,906 @@
+[  258511ms] [LOG] [vite] server connection lost. Polling for restart... @ http://127.0.0.1:5173/@vite/client:963
+[  260561ms] [ERROR] WebSocket connection to 'ws://127.0.0.1:5173/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://127.0.0.1:5173/@vite/client:1034
+[  272901ms] [ERROR] WebSocket connection to 'ws://127.0.0.1:5173/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://127.0.0.1:5173/@vite/client:1034
+[  285203ms] [ERROR] WebSocket connection to 'ws://127.0.0.1:5173/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://127.0.0.1:5173/@vite/client:1034
+[  297548ms] [ERROR] WebSocket connection to 'ws://127.0.0.1:5173/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://127.0.0.1:5173/@vite/client:1034
+[  309882ms] [ERROR] WebSocket connection to 'ws://127.0.0.1:5173/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://127.0.0.1:5173/@vite/client:1034
+[  322217ms] [ERROR] WebSocket connection to 'ws://127.0.0.1:5173/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://127.0.0.1:5173/@vite/client:1034
+[  334537ms] [ERROR] WebSocket connection to 'ws://127.0.0.1:5173/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://127.0.0.1:5173/@vite/client:1034
+[  346804ms] [ERROR] WebSocket connection to 'ws://127.0.0.1:5173/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://127.0.0.1:5173/@vite/client:1034
+[  359139ms] [ERROR] WebSocket connection to 'ws://127.0.0.1:5173/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://127.0.0.1:5173/@vite/client:1034
+[  371450ms] [ERROR] WebSocket connection to 'ws://127.0.0.1:5173/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://127.0.0.1:5173/@vite/client:1034
+[  383775ms] [ERROR] WebSocket connection to 'ws://127.0.0.1:5173/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://127.0.0.1:5173/@vite/client:1034
+[  396067ms] [ERROR] WebSocket connection to 'ws://127.0.0.1:5173/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://127.0.0.1:5173/@vite/client:1034
+[  408396ms] [ERROR] WebSocket connection to 'ws://127.0.0.1:5173/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://127.0.0.1:5173/@vite/client:1034
+[  420715ms] [ERROR] WebSocket connection to 'ws://127.0.0.1:5173/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://127.0.0.1:5173/@vite/client:1034
+[  433033ms] [ERROR] WebSocket connection to 'ws://127.0.0.1:5173/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://127.0.0.1:5173/@vite/client:1034
+[  445306ms] [ERROR] WebSocket connection to 'ws://127.0.0.1:5173/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://127.0.0.1:5173/@vite/client:1034
+[  457651ms] [ERROR] WebSocket connection to 'ws://127.0.0.1:5173/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://127.0.0.1:5173/@vite/client:1034
+[  469958ms] [ERROR] WebSocket connection to 'ws://127.0.0.1:5173/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://127.0.0.1:5173/@vite/client:1034
+[  482351ms] [ERROR] WebSocket connection to 'ws://127.0.0.1:5173/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://127.0.0.1:5173/@vite/client:1034
+[  494689ms] [ERROR] WebSocket connection to 'ws://127.0.0.1:5173/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://127.0.0.1:5173/@vite/client:1034
+[  507017ms] [ERROR] WebSocket connection to 'ws://127.0.0.1:5173/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://127.0.0.1:5173/@vite/client:1034
+[  519359ms] [ERROR] WebSocket connection to 'ws://127.0.0.1:5173/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://127.0.0.1:5173/@vite/client:1034
+[  531650ms] [ERROR] WebSocket connection to 'ws://127.0.0.1:5173/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://127.0.0.1:5173/@vite/client:1034
+[  543975ms] [ERROR] WebSocket connection to 'ws://127.0.0.1:5173/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://127.0.0.1:5173/@vite/client:1034
+[  556308ms] [ERROR] WebSocket connection to 'ws://127.0.0.1:5173/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://127.0.0.1:5173/@vite/client:1034
+[ 1457172ms] TypeError: Cannot read properties of null (reading 'latLngToLayerPoint')
+    at Proxy._updatePosition (http://127.0.0.1:5173/node_modules/.vite/deps/leaflet.js?v=d6b745c5:6998:31)
+    at Proxy.fire (http://127.0.0.1:5173/node_modules/.vite/deps/leaflet.js?v=d6b745c5:387:20)
+    at Proxy._move (http://127.0.0.1:5173/node_modules/.vite/deps/leaflet.js?v=d6b745c5:2809:20)
+    at Proxy._resetView (http://127.0.0.1:5173/node_modules/.vite/deps/leaflet.js?v=d6b745c5:2784:53)
+    at Proxy.setView (http://127.0.0.1:5173/node_modules/.vite/deps/leaflet.js?v=d6b745c5:2072:16)
+    at Proxy.setZoom (http://127.0.0.1:5173/node_modules/.vite/deps/leaflet.js?v=d6b745c5:2082:23)
+    at Proxy.zoomIn (http://127.0.0.1:5173/node_modules/.vite/deps/leaflet.js?v=d6b745c5:2088:23)
+    at NewClass._zoomIn (http://127.0.0.1:5173/node_modules/.vite/deps/leaflet.js?v=d6b745c5:3617:23)
+    at HTMLAnchorElement.handler (http://127.0.0.1:5173/node_modules/.vite/deps/leaflet.js?v=d6b745c5:1733:21)
+[ 1457292ms] TypeError: Cannot read properties of null (reading 'latLngToLayerPoint')
+    at Proxy._updatePosition (http://127.0.0.1:5173/node_modules/.vite/deps/leaflet.js?v=d6b745c5:6998:31)
+    at Proxy.fire (http://127.0.0.1:5173/node_modules/.vite/deps/leaflet.js?v=d6b745c5:387:20)
+    at Proxy._move (http://127.0.0.1:5173/node_modules/.vite/deps/leaflet.js?v=d6b745c5:2809:20)
+    at Proxy._resetView (http://127.0.0.1:5173/node_modules/.vite/deps/leaflet.js?v=d6b745c5:2784:53)
+    at Proxy.setView (http://127.0.0.1:5173/node_modules/.vite/deps/leaflet.js?v=d6b745c5:2072:16)
+    at Proxy.setZoom (http://127.0.0.1:5173/node_modules/.vite/deps/leaflet.js?v=d6b745c5:2082:23)
+    at Proxy.zoomIn (http://127.0.0.1:5173/node_modules/.vite/deps/leaflet.js?v=d6b745c5:2088:23)
+    at NewClass._zoomIn (http://127.0.0.1:5173/node_modules/.vite/deps/leaflet.js?v=d6b745c5:3617:23)
+    at HTMLAnchorElement.handler (http://127.0.0.1:5173/node_modules/.vite/deps/leaflet.js?v=d6b745c5:1733:21)
+[ 1457440ms] TypeError: Cannot read properties of null (reading 'latLngToLayerPoint')
+    at Proxy._updatePosition (http://127.0.0.1:5173/node_modules/.vite/deps/leaflet.js?v=d6b745c5:6998:31)
+    at Proxy.fire (http://127.0.0.1:5173/node_modules/.vite/deps/leaflet.js?v=d6b745c5:387:20)
+    at Proxy._move (http://127.0.0.1:5173/node_modules/.vite/deps/leaflet.js?v=d6b745c5:2809:20)
+    at Proxy._resetView (http://127.0.0.1:5173/node_modules/.vite/deps/leaflet.js?v=d6b745c5:2784:53)
+    at Proxy.setView (http://127.0.0.1:5173/node_modules/.vite/deps/leaflet.js?v=d6b745c5:2072:16)
+    at Proxy.setZoom (http://127.0.0.1:5173/node_modules/.vite/deps/leaflet.js?v=d6b745c5:2082:23)
+    at Proxy.zoomIn (http://127.0.0.1:5173/node_modules/.vite/deps/leaflet.js?v=d6b745c5:2088:23)
+    at NewClass._zoomIn (http://127.0.0.1:5173/node_modules/.vite/deps/leaflet.js?v=d6b745c5:3617:23)
+    at HTMLAnchorElement.handler (http://127.0.0.1:5173/node_modules/.vite/deps/leaflet.js?v=d6b745c5:1733:21)
+[ 1628394ms] TypeError: Cannot read properties of null (reading 'latLngToLayerPoint')
+    at Proxy._updatePosition (http://127.0.0.1:5173/node_modules/.vite/deps/leaflet.js?v=d6b745c5:6998:31)
+    at Proxy.fire (http://127.0.0.1:5173/node_modules/.vite/deps/leaflet.js?v=d6b745c5:387:20)
+    at Proxy._move (http://127.0.0.1:5173/node_modules/.vite/deps/leaflet.js?v=d6b745c5:2809:20)
+    at Proxy._resetView (http://127.0.0.1:5173/node_modules/.vite/deps/leaflet.js?v=d6b745c5:2784:53)
+    at Proxy.setView (http://127.0.0.1:5173/node_modules/.vite/deps/leaflet.js?v=d6b745c5:2072:16)
+    at Proxy.setZoom (http://127.0.0.1:5173/node_modules/.vite/deps/leaflet.js?v=d6b745c5:2082:23)
+    at Proxy.zoomOut (http://127.0.0.1:5173/node_modules/.vite/deps/leaflet.js?v=d6b745c5:2094:23)
+    at NewClass._zoomOut (http://127.0.0.1:5173/node_modules/.vite/deps/leaflet.js?v=d6b745c5:3622:23)
+    at HTMLAnchorElement.handler (http://127.0.0.1:5173/node_modules/.vite/deps/leaflet.js?v=d6b745c5:1733:21)
+[ 1628481ms] TypeError: Cannot read properties of null (reading 'latLngToLayerPoint')
+    at Proxy._updatePosition (http://127.0.0.1:5173/node_modules/.vite/deps/leaflet.js?v=d6b745c5:6998:31)
+    at Proxy.fire (http://127.0.0.1:5173/node_modules/.vite/deps/leaflet.js?v=d6b745c5:387:20)
+    at Proxy._move (http://127.0.0.1:5173/node_modules/.vite/deps/leaflet.js?v=d6b745c5:2809:20)
+    at Proxy._resetView (http://127.0.0.1:5173/node_modules/.vite/deps/leaflet.js?v=d6b745c5:2784:53)
+    at Proxy.setView (http://127.0.0.1:5173/node_modules/.vite/deps/leaflet.js?v=d6b745c5:2072:16)
+    at Proxy.setZoom (http://127.0.0.1:5173/node_modules/.vite/deps/leaflet.js?v=d6b745c5:2082:23)
+    at Proxy.zoomOut (http://127.0.0.1:5173/node_modules/.vite/deps/leaflet.js?v=d6b745c5:2094:23)
+    at NewClass._zoomOut (http://127.0.0.1:5173/node_modules/.vite/deps/leaflet.js?v=d6b745c5:3622:23)
+    at HTMLAnchorElement.handler (http://127.0.0.1:5173/node_modules/.vite/deps/leaflet.js?v=d6b745c5:1733:21)
+[ 1628565ms] TypeError: Cannot read properties of null (reading 'latLngToLayerPoint')
+    at Proxy._updatePosition (http://127.0.0.1:5173/node_modules/.vite/deps/leaflet.js?v=d6b745c5:6998:31)
+    at Proxy.fire (http://127.0.0.1:5173/node_modules/.vite/deps/leaflet.js?v=d6b745c5:387:20)
+    at Proxy._move (http://127.0.0.1:5173/node_modules/.vite/deps/leaflet.js?v=d6b745c5:2809:20)
+    at Proxy._resetView (http://127.0.0.1:5173/node_modules/.vite/deps/leaflet.js?v=d6b745c5:2784:53)
+    at Proxy.setView (http://127.0.0.1:5173/node_modules/.vite/deps/leaflet.js?v=d6b745c5:2072:16)
+    at Proxy.setZoom (http://127.0.0.1:5173/node_modules/.vite/deps/leaflet.js?v=d6b745c5:2082:23)
+    at Proxy.zoomOut (http://127.0.0.1:5173/node_modules/.vite/deps/leaflet.js?v=d6b745c5:2094:23)
+    at NewClass._zoomOut (http://127.0.0.1:5173/node_modules/.vite/deps/leaflet.js?v=d6b745c5:3622:23)
+    at HTMLAnchorElement.handler (http://127.0.0.1:5173/node_modules/.vite/deps/leaflet.js?v=d6b745c5:1733:21)
+[ 1849597ms] TypeError: Cannot read properties of null (reading 'latLngToLayerPoint')
+    at Proxy._updatePosition (http://127.0.0.1:5173/node_modules/.vite/deps/leaflet.js?v=d6b745c5:6998:31)
+    at Proxy.fire (http://127.0.0.1:5173/node_modules/.vite/deps/leaflet.js?v=d6b745c5:387:20)
+    at Proxy._move (http://127.0.0.1:5173/node_modules/.vite/deps/leaflet.js?v=d6b745c5:2809:20)
+    at Proxy._resetView (http://127.0.0.1:5173/node_modules/.vite/deps/leaflet.js?v=d6b745c5:2784:53)
+    at Proxy.setView (http://127.0.0.1:5173/node_modules/.vite/deps/leaflet.js?v=d6b745c5:2072:16)
+    at Proxy.setZoom (http://127.0.0.1:5173/node_modules/.vite/deps/leaflet.js?v=d6b745c5:2082:23)
+    at Proxy.zoomIn (http://127.0.0.1:5173/node_modules/.vite/deps/leaflet.js?v=d6b745c5:2088:23)
+    at NewClass._zoomIn (http://127.0.0.1:5173/node_modules/.vite/deps/leaflet.js?v=d6b745c5:3617:23)
+    at HTMLAnchorElement.handler (http://127.0.0.1:5173/node_modules/.vite/deps/leaflet.js?v=d6b745c5:1733:21)
+[ 1867972ms] TypeError: Cannot read properties of null (reading 'latLngToLayerPoint')
+    at Proxy._updatePosition (http://127.0.0.1:5173/node_modules/.vite/deps/leaflet.js?v=d6b745c5:6998:31)
+    at Proxy.fire (http://127.0.0.1:5173/node_modules/.vite/deps/leaflet.js?v=d6b745c5:387:20)
+    at Proxy._move (http://127.0.0.1:5173/node_modules/.vite/deps/leaflet.js?v=d6b745c5:2809:20)
+    at Proxy._resetView (http://127.0.0.1:5173/node_modules/.vite/deps/leaflet.js?v=d6b745c5:2784:53)
+    at Proxy.setView (http://127.0.0.1:5173/node_modules/.vite/deps/leaflet.js?v=d6b745c5:2072:16)
+    at Proxy.setZoom (http://127.0.0.1:5173/node_modules/.vite/deps/leaflet.js?v=d6b745c5:2082:23)
+    at Proxy.zoomIn (http://127.0.0.1:5173/node_modules/.vite/deps/leaflet.js?v=d6b745c5:2088:23)
+    at NewClass._zoomIn (http://127.0.0.1:5173/node_modules/.vite/deps/leaflet.js?v=d6b745c5:3617:23)
+    at HTMLAnchorElement.handler (http://127.0.0.1:5173/node_modules/.vite/deps/leaflet.js?v=d6b745c5:1733:21)
+[ 5891842ms] [LOG] [vite] server connection lost. Polling for restart... @ http://127.0.0.1:5173/@vite/client:963
+[ 5895945ms] [ERROR] WebSocket connection to 'ws://127.0.0.1:5173/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://127.0.0.1:5173/@vite/client:1034
+[41070448ms] [LOG] [vite] server connection lost. Polling for restart... @ http://127.0.0.1:5173/@vite/client:963
+[41074532ms] [ERROR] WebSocket connection to 'ws://127.0.0.1:5173/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://127.0.0.1:5173/@vite/client:1034
+[41086814ms] [ERROR] WebSocket connection to 'ws://127.0.0.1:5173/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://127.0.0.1:5173/@vite/client:1034
+[42218682ms] [WARNING] [Vue warn]: Unhandled error during execution of watcher callback 
+  at <MapDisplay frame= {simulationId: 73eb9b4b-add0-420c-9bc0-46cd282ba1b4, timeS: 440, phase: ATTACK_SOLUTION, missionOutcome: RUNNING, detectBoat: Object} show-truth=true > 
+  at <App> @ http://127.0.0.1:5173/node_modules/.vite/deps/vue.js?v=d6b745c5:2226
+[42218683ms] [WARNING] [Vue warn]: Unhandled error during execution of component update 
+  at <App> @ http://127.0.0.1:5173/node_modules/.vite/deps/vue.js?v=d6b745c5:2226
+[42218756ms] [WARNING] [Vue warn]: Unhandled error during execution of component update 
+  at <App> @ http://127.0.0.1:5173/node_modules/.vite/deps/vue.js?v=d6b745c5:2226
+[42218843ms] [WARNING] [Vue warn]: Unhandled error during execution of component update 
+  at <App> @ http://127.0.0.1:5173/node_modules/.vite/deps/vue.js?v=d6b745c5:2226
+[42218847ms] TypeError: Cannot read properties of null (reading 'latLngToLayerPoint')
+    at Proxy._updatePosition (http://127.0.0.1:5173/node_modules/.vite/deps/leaflet.js?v=d6b745c5:6998:31)
+    at Proxy.fire (http://127.0.0.1:5173/node_modules/.vite/deps/leaflet.js?v=d6b745c5:387:20)
+    at Proxy._move (http://127.0.0.1:5173/node_modules/.vite/deps/leaflet.js?v=d6b745c5:2809:20)
+    at Proxy._resetView (http://127.0.0.1:5173/node_modules/.vite/deps/leaflet.js?v=d6b745c5:2784:53)
+    at Proxy.setView (http://127.0.0.1:5173/node_modules/.vite/deps/leaflet.js?v=d6b745c5:2072:16)
+    at Proxy.fitBounds (http://127.0.0.1:5173/node_modules/.vite/deps/leaflet.js?v=d6b745c5:2132:23)
+    at focusPositions (http://127.0.0.1:5173/src/components/MapDisplay.vue?t=1781281685143:73:13)
+    at updateAttackFocus (http://127.0.0.1:5173/src/components/MapDisplay.vue?t=1781281685143:95:5)
+    at callWithErrorHandling (http://127.0.0.1:5173/node_modules/.vite/deps/vue.js?v=d6b745c5:2374:19)
+    at callWithAsyncErrorHandling (http://127.0.0.1:5173/node_modules/.vite/deps/vue.js?v=d6b745c5:2381:17)
+[42218917ms] [WARNING] [Vue warn]: Unhandled error during execution of component update 
+  at <App> @ http://127.0.0.1:5173/node_modules/.vite/deps/vue.js?v=d6b745c5:2226
+[42218929ms] TypeError: Cannot read properties of null (reading 'emitsOptions')
+    at shouldUpdateComponent (http://127.0.0.1:5173/node_modules/.vite/deps/vue.js?v=d6b745c5:6921:27)
+    at updateComponent (http://127.0.0.1:5173/node_modules/.vite/deps/vue.js?v=d6b745c5:8242:9)
+    at processComponent (http://127.0.0.1:5173/node_modules/.vite/deps/vue.js?v=d6b745c5:8188:7)
+    at patch (http://127.0.0.1:5173/node_modules/.vite/deps/vue.js?v=d6b745c5:7674:11)
+    at patchBlockChildren (http://127.0.0.1:5173/node_modules/.vite/deps/vue.js?v=d6b745c5:8047:7)
+    at patchElement (http://127.0.0.1:5173/node_modules/.vite/deps/vue.js?v=d6b745c5:7965:7)
+    at processElement (http://127.0.0.1:5173/node_modules/.vite/deps/vue.js?v=d6b745c5:7812:9)
+    at patch (http://127.0.0.1:5173/node_modules/.vite/deps/vue.js?v=d6b745c5:7662:11)
+    at ReactiveEffect.componentUpdateFn [as fn] (http://127.0.0.1:5173/node_modules/.vite/deps/vue.js?v=d6b745c5:8405:9)
+    at ReactiveEffect.run (http://127.0.0.1:5173/node_modules/.vite/deps/vue.js?v=d6b745c5:530:19)
+[42218996ms] [WARNING] [Vue warn]: Unhandled error during execution of component update 
+  at <App> @ http://127.0.0.1:5173/node_modules/.vite/deps/vue.js?v=d6b745c5:2226
+[42219004ms] TypeError: Cannot read properties of null (reading 'emitsOptions')
+    at shouldUpdateComponent (http://127.0.0.1:5173/node_modules/.vite/deps/vue.js?v=d6b745c5:6921:27)
+    at updateComponent (http://127.0.0.1:5173/node_modules/.vite/deps/vue.js?v=d6b745c5:8242:9)
+    at processComponent (http://127.0.0.1:5173/node_modules/.vite/deps/vue.js?v=d6b745c5:8188:7)
+    at patch (http://127.0.0.1:5173/node_modules/.vite/deps/vue.js?v=d6b745c5:7674:11)
+    at patchBlockChildren (http://127.0.0.1:5173/node_modules/.vite/deps/vue.js?v=d6b745c5:8047:7)
+    at patchElement (http://127.0.0.1:5173/node_modules/.vite/deps/vue.js?v=d6b745c5:7965:7)
+    at processElement (http://127.0.0.1:5173/node_modules/.vite/deps/vue.js?v=d6b745c5:7812:9)
+    at patch (http://127.0.0.1:5173/node_modules/.vite/deps/vue.js?v=d6b745c5:7662:11)
+    at ReactiveEffect.componentUpdateFn [as fn] (http://127.0.0.1:5173/node_modules/.vite/deps/vue.js?v=d6b745c5:8405:9)
+    at ReactiveEffect.run (http://127.0.0.1:5173/node_modules/.vite/deps/vue.js?v=d6b745c5:530:19)
+[42219064ms] [WARNING] [Vue warn]: Unhandled error during execution of component update 
+  at <App> @ http://127.0.0.1:5173/node_modules/.vite/deps/vue.js?v=d6b745c5:2226
+[42219071ms] TypeError: Cannot read properties of null (reading 'emitsOptions')
+    at shouldUpdateComponent (http://127.0.0.1:5173/node_modules/.vite/deps/vue.js?v=d6b745c5:6921:27)
+    at updateComponent (http://127.0.0.1:5173/node_modules/.vite/deps/vue.js?v=d6b745c5:8242:9)
+    at processComponent (http://127.0.0.1:5173/node_modules/.vite/deps/vue.js?v=d6b745c5:8188:7)
+    at patch (http://127.0.0.1:5173/node_modules/.vite/deps/vue.js?v=d6b745c5:7674:11)
+    at patchBlockChildren (http://127.0.0.1:5173/node_modules/.vite/deps/vue.js?v=d6b745c5:8047:7)
+    at patchElement (http://127.0.0.1:5173/node_modules/.vite/deps/vue.js?v=d6b745c5:7965:7)
+    at processElement (http://127.0.0.1:5173/node_modules/.vite/deps/vue.js?v=d6b745c5:7812:9)
+    at patch (http://127.0.0.1:5173/node_modules/.vite/deps/vue.js?v=d6b745c5:7662:11)
+    at ReactiveEffect.componentUpdateFn [as fn] (http://127.0.0.1:5173/node_modules/.vite/deps/vue.js?v=d6b745c5:8405:9)
+    at ReactiveEffect.run (http://127.0.0.1:5173/node_modules/.vite/deps/vue.js?v=d6b745c5:530:19)
+[42219143ms] [WARNING] [Vue warn]: Unhandled error during execution of component update 
+  at <App> @ http://127.0.0.1:5173/node_modules/.vite/deps/vue.js?v=d6b745c5:2226
+[42219146ms] TypeError: Cannot read properties of null (reading 'emitsOptions')
+    at shouldUpdateComponent (http://127.0.0.1:5173/node_modules/.vite/deps/vue.js?v=d6b745c5:6921:27)
+    at updateComponent (http://127.0.0.1:5173/node_modules/.vite/deps/vue.js?v=d6b745c5:8242:9)
+    at processComponent (http://127.0.0.1:5173/node_modules/.vite/deps/vue.js?v=d6b745c5:8188:7)
+    at patch (http://127.0.0.1:5173/node_modules/.vite/deps/vue.js?v=d6b745c5:7674:11)
+    at patchBlockChildren (http://127.0.0.1:5173/node_modules/.vite/deps/vue.js?v=d6b745c5:8047:7)
+    at patchElement (http://127.0.0.1:5173/node_modules/.vite/deps/vue.js?v=d6b745c5:7965:7)
+    at processElement (http://127.0.0.1:5173/node_modules/.vite/deps/vue.js?v=d6b745c5:7812:9)
+    at patch (http://127.0.0.1:5173/node_modules/.vite/deps/vue.js?v=d6b745c5:7662:11)
+    at ReactiveEffect.componentUpdateFn [as fn] (http://127.0.0.1:5173/node_modules/.vite/deps/vue.js?v=d6b745c5:8405:9)
+    at ReactiveEffect.run (http://127.0.0.1:5173/node_modules/.vite/deps/vue.js?v=d6b745c5:530:19)
+[42219215ms] [WARNING] [Vue warn]: Unhandled error during execution of component update 
+  at <App> @ http://127.0.0.1:5173/node_modules/.vite/deps/vue.js?v=d6b745c5:2226
+[42219224ms] TypeError: Cannot read properties of null (reading 'emitsOptions')
+    at shouldUpdateComponent (http://127.0.0.1:5173/node_modules/.vite/deps/vue.js?v=d6b745c5:6921:27)
+    at updateComponent (http://127.0.0.1:5173/node_modules/.vite/deps/vue.js?v=d6b745c5:8242:9)
+    at processComponent (http://127.0.0.1:5173/node_modules/.vite/deps/vue.js?v=d6b745c5:8188:7)
+    at patch (http://127.0.0.1:5173/node_modules/.vite/deps/vue.js?v=d6b745c5:7674:11)
+    at patchBlockChildren (http://127.0.0.1:5173/node_modules/.vite/deps/vue.js?v=d6b745c5:8047:7)
+    at patchElement (http://127.0.0.1:5173/node_modules/.vite/deps/vue.js?v=d6b745c5:7965:7)
+    at processElement (http://127.0.0.1:5173/node_modules/.vite/deps/vue.js?v=d6b745c5:7812:9)
+    at patch (http://127.0.0.1:5173/node_modules/.vite/deps/vue.js?v=d6b745c5:7662:11)
+    at ReactiveEffect.componentUpdateFn [as fn] (http://127.0.0.1:5173/node_modules/.vite/deps/vue.js?v=d6b745c5:8405:9)
+    at ReactiveEffect.run (http://127.0.0.1:5173/node_modules/.vite/deps/vue.js?v=d6b745c5:530:19)
+[42219291ms] [WARNING] [Vue warn]: Unhandled error during execution of component update 
+  at <App> @ http://127.0.0.1:5173/node_modules/.vite/deps/vue.js?v=d6b745c5:2226
+[42219293ms] TypeError: Cannot read properties of null (reading 'emitsOptions')
+    at shouldUpdateComponent (http://127.0.0.1:5173/node_modules/.vite/deps/vue.js?v=d6b745c5:6921:27)
+    at updateComponent (http://127.0.0.1:5173/node_modules/.vite/deps/vue.js?v=d6b745c5:8242:9)
+    at processComponent (http://127.0.0.1:5173/node_modules/.vite/deps/vue.js?v=d6b745c5:8188:7)
+    at patch (http://127.0.0.1:5173/node_modules/.vite/deps/vue.js?v=d6b745c5:7674:11)
+    at patchBlockChildren (http://127.0.0.1:5173/node_modules/.vite/deps/vue.js?v=d6b745c5:8047:7)
+    at patchElement (http://127.0.0.1:5173/node_modules/.vite/deps/vue.js?v=d6b745c5:7965:7)
+    at processElement (http://127.0.0.1:5173/node_modules/.vite/deps/vue.js?v=d6b745c5:7812:9)
+    at patch (http://127.0.0.1:5173/node_modules/.vite/deps/vue.js?v=d6b745c5:7662:11)
+    at ReactiveEffect.componentUpdateFn [as fn] (http://127.0.0.1:5173/node_modules/.vite/deps/vue.js?v=d6b745c5:8405:9)
+    at ReactiveEffect.run (http://127.0.0.1:5173/node_modules/.vite/deps/vue.js?v=d6b745c5:530:19)
+[42219362ms] [WARNING] [Vue warn]: Unhandled error during execution of component update 
+  at <App> @ http://127.0.0.1:5173/node_modules/.vite/deps/vue.js?v=d6b745c5:2226
+[42219370ms] TypeError: Cannot read properties of null (reading 'emitsOptions')
+    at shouldUpdateComponent (http://127.0.0.1:5173/node_modules/.vite/deps/vue.js?v=d6b745c5:6921:27)
+    at updateComponent (http://127.0.0.1:5173/node_modules/.vite/deps/vue.js?v=d6b745c5:8242:9)
+    at processComponent (http://127.0.0.1:5173/node_modules/.vite/deps/vue.js?v=d6b745c5:8188:7)
+    at patch (http://127.0.0.1:5173/node_modules/.vite/deps/vue.js?v=d6b745c5:7674:11)
+    at patchBlockChildren (http://127.0.0.1:5173/node_modules/.vite/deps/vue.js?v=d6b745c5:8047:7)
+    at patchElement (http://127.0.0.1:5173/node_modules/.vite/deps/vue.js?v=d6b745c5:7965:7)
+    at processElement (http://127.0.0.1:5173/node_modules/.vite/deps/vue.js?v=d6b745c5:7812:9)
+    at patch (http://127.0.0.1:5173/node_modules/.vite/deps/vue.js?v=d6b745c5:7662:11)
+    at ReactiveEffect.componentUpdateFn [as fn] (http://127.0.0.1:5173/node_modules/.vite/deps/vue.js?v=d6b745c5:8405:9)
+    at ReactiveEffect.run (http://127.0.0.1:5173/node_modules/.vite/deps/vue.js?v=d6b745c5:530:19)
+[42219450ms] [WARNING] [Vue warn]: Unhandled error during execution of component update 
+  at <App> @ http://127.0.0.1:5173/node_modules/.vite/deps/vue.js?v=d6b745c5:2226
+[42219454ms] TypeError: Cannot read properties of null (reading 'emitsOptions')
+    at shouldUpdateComponent (http://127.0.0.1:5173/node_modules/.vite/deps/vue.js?v=d6b745c5:6921:27)
+    at updateComponent (http://127.0.0.1:5173/node_modules/.vite/deps/vue.js?v=d6b745c5:8242:9)
+    at processComponent (http://127.0.0.1:5173/node_modules/.vite/deps/vue.js?v=d6b745c5:8188:7)
+    at patch (http://127.0.0.1:5173/node_modules/.vite/deps/vue.js?v=d6b745c5:7674:11)
+    at patchBlockChildren (http://127.0.0.1:5173/node_modules/.vite/deps/vue.js?v=d6b745c5:8047:7)
+    at patchElement (http://127.0.0.1:5173/node_modules/.vite/deps/vue.js?v=d6b745c5:7965:7)
+    at processElement (http://127.0.0.1:5173/node_modules/.vite/deps/vue.js?v=d6b745c5:7812:9)
+    at patch (http://127.0.0.1:5173/node_modules/.vite/deps/vue.js?v=d6b745c5:7662:11)
+    at ReactiveEffect.componentUpdateFn [as fn] (http://127.0.0.1:5173/node_modules/.vite/deps/vue.js?v=d6b745c5:8405:9)
+    at ReactiveEffect.run (http://127.0.0.1:5173/node_modules/.vite/deps/vue.js?v=d6b745c5:530:19)
+[42219537ms] [WARNING] [Vue warn]: Unhandled error during execution of component update 
+  at <App> @ http://127.0.0.1:5173/node_modules/.vite/deps/vue.js?v=d6b745c5:2226
+[42219546ms] TypeError: Cannot read properties of null (reading 'emitsOptions')
+    at shouldUpdateComponent (http://127.0.0.1:5173/node_modules/.vite/deps/vue.js?v=d6b745c5:6921:27)
+    at updateComponent (http://127.0.0.1:5173/node_modules/.vite/deps/vue.js?v=d6b745c5:8242:9)
+    at processComponent (http://127.0.0.1:5173/node_modules/.vite/deps/vue.js?v=d6b745c5:8188:7)
+    at patch (http://127.0.0.1:5173/node_modules/.vite/deps/vue.js?v=d6b745c5:7674:11)
+    at patchBlockChildren (http://127.0.0.1:5173/node_modules/.vite/deps/vue.js?v=d6b745c5:8047:7)
+    at patchElement (http://127.0.0.1:5173/node_modules/.vite/deps/vue.js?v=d6b745c5:7965:7)
+    at processElement (http://127.0.0.1:5173/node_modules/.vite/deps/vue.js?v=d6b745c5:7812:9)
+    at patch (http://127.0.0.1:5173/node_modules/.vite/deps/vue.js?v=d6b745c5:7662:11)
+    at ReactiveEffect.componentUpdateFn [as fn] (http://127.0.0.1:5173/node_modules/.vite/deps/vue.js?v=d6b745c5:8405:9)
+    at ReactiveEffect.run (http://127.0.0.1:5173/node_modules/.vite/deps/vue.js?v=d6b745c5:530:19)
+[42219632ms] [WARNING] [Vue warn]: Unhandled error during execution of component update 
+  at <App> @ http://127.0.0.1:5173/node_modules/.vite/deps/vue.js?v=d6b745c5:2226
+[42219634ms] TypeError: Cannot read properties of null (reading 'emitsOptions')
+    at shouldUpdateComponent (http://127.0.0.1:5173/node_modules/.vite/deps/vue.js?v=d6b745c5:6921:27)
+    at updateComponent (http://127.0.0.1:5173/node_modules/.vite/deps/vue.js?v=d6b745c5:8242:9)
+    at processComponent (http://127.0.0.1:5173/node_modules/.vite/deps/vue.js?v=d6b745c5:8188:7)
+    at patch (http://127.0.0.1:5173/node_modules/.vite/deps/vue.js?v=d6b745c5:7674:11)
+    at patchBlockChildren (http://127.0.0.1:5173/node_modules/.vite/deps/vue.js?v=d6b745c5:8047:7)
+    at patchElement (http://127.0.0.1:5173/node_modules/.vite/deps/vue.js?v=d6b745c5:7965:7)
+    at processElement (http://127.0.0.1:5173/node_modules/.vite/deps/vue.js?v=d6b745c5:7812:9)
+    at patch (http://127.0.0.1:5173/node_modules/.vite/deps/vue.js?v=d6b745c5:7662:11)
+    at ReactiveEffect.componentUpdateFn [as fn] (http://127.0.0.1:5173/node_modules/.vite/deps/vue.js?v=d6b745c5:8405:9)
+    at ReactiveEffect.run (http://127.0.0.1:5173/node_modules/.vite/deps/vue.js?v=d6b745c5:530:19)
+[42219634ms] TypeError: Cannot read properties of null (reading 'emitsOptions')
+    at shouldUpdateComponent (http://127.0.0.1:5173/node_modules/.vite/deps/vue.js?v=d6b745c5:6921:27)
+    at updateComponent (http://127.0.0.1:5173/node_modules/.vite/deps/vue.js?v=d6b745c5:8242:9)
+    at processComponent (http://127.0.0.1:5173/node_modules/.vite/deps/vue.js?v=d6b745c5:8188:7)
+    at patch (http://127.0.0.1:5173/node_modules/.vite/deps/vue.js?v=d6b745c5:7674:11)
+    at patchBlockChildren (http://127.0.0.1:5173/node_modules/.vite/deps/vue.js?v=d6b745c5:8047:7)
+    at patchElement (http://127.0.0.1:5173/node_modules/.vite/deps/vue.js?v=d6b745c5:7965:7)
+    at processElement (http://127.0.0.1:5173/node_modules/.vite/deps/vue.js?v=d6b745c5:7812:9)
+    at patch (http://127.0.0.1:5173/node_modules/.vite/deps/vue.js?v=d6b745c5:7662:11)
+    at ReactiveEffect.componentUpdateFn [as fn] (http://127.0.0.1:5173/node_modules/.vite/deps/vue.js?v=d6b745c5:8405:9)
+    at ReactiveEffect.run (http://127.0.0.1:5173/node_modules/.vite/deps/vue.js?v=d6b745c5:530:19)
+[42219721ms] [WARNING] [Vue warn]: Unhandled error during execution of component update 
+  at <App> @ http://127.0.0.1:5173/node_modules/.vite/deps/vue.js?v=d6b745c5:2226
+[42219730ms] TypeError: Cannot read properties of null (reading 'emitsOptions')
+    at shouldUpdateComponent (http://127.0.0.1:5173/node_modules/.vite/deps/vue.js?v=d6b745c5:6921:27)
+    at updateComponent (http://127.0.0.1:5173/node_modules/.vite/deps/vue.js?v=d6b745c5:8242:9)
+    at processComponent (http://127.0.0.1:5173/node_modules/.vite/deps/vue.js?v=d6b745c5:8188:7)
+    at patch (http://127.0.0.1:5173/node_modules/.vite/deps/vue.js?v=d6b745c5:7674:11)
+    at patchBlockChildren (http://127.0.0.1:5173/node_modules/.vite/deps/vue.js?v=d6b745c5:8047:7)
+    at patchElement (http://127.0.0.1:5173/node_modules/.vite/deps/vue.js?v=d6b745c5:7965:7)
+    at processElement (http://127.0.0.1:5173/node_modules/.vite/deps/vue.js?v=d6b745c5:7812:9)
+    at patch (http://127.0.0.1:5173/node_modules/.vite/deps/vue.js?v=d6b745c5:7662:11)
+    at ReactiveEffect.componentUpdateFn [as fn] (http://127.0.0.1:5173/node_modules/.vite/deps/vue.js?v=d6b745c5:8405:9)
+    at ReactiveEffect.run (http://127.0.0.1:5173/node_modules/.vite/deps/vue.js?v=d6b745c5:530:19)
+[42219815ms] [WARNING] [Vue warn]: Unhandled error during execution of component update 
+  at <App> @ http://127.0.0.1:5173/node_modules/.vite/deps/vue.js?v=d6b745c5:2226
+[42219817ms] TypeError: Cannot read properties of null (reading 'emitsOptions')
+    at shouldUpdateComponent (http://127.0.0.1:5173/node_modules/.vite/deps/vue.js?v=d6b745c5:6921:27)
+    at updateComponent (http://127.0.0.1:5173/node_modules/.vite/deps/vue.js?v=d6b745c5:8242:9)
+    at processComponent (http://127.0.0.1:5173/node_modules/.vite/deps/vue.js?v=d6b745c5:8188:7)
+    at patch (http://127.0.0.1:5173/node_modules/.vite/deps/vue.js?v=d6b745c5:7674:11)
+    at patchBlockChildren (http://127.0.0.1:5173/node_modules/.vite/deps/vue.js?v=d6b745c5:8047:7)
+    at patchElement (http://127.0.0.1:5173/node_modules/.vite/deps/vue.js?v=d6b745c5:7965:7)
+    at processElement (http://127.0.0.1:5173/node_modules/.vite/deps/vue.js?v=d6b745c5:7812:9)
+    at patch (http://127.0.0.1:5173/node_modules/.vite/deps/vue.js?v=d6b745c5:7662:11)
+    at ReactiveEffect.componentUpdateFn [as fn] (http://127.0.0.1:5173/node_modules/.vite/deps/vue.js?v=d6b745c5:8405:9)
+    at ReactiveEffect.run (http://127.0.0.1:5173/node_modules/.vite/deps/vue.js?v=d6b745c5:530:19)
+[42219896ms] [WARNING] [Vue warn]: Unhandled error during execution of component update 
+  at <App> @ http://127.0.0.1:5173/node_modules/.vite/deps/vue.js?v=d6b745c5:2226
+[42219905ms] TypeError: Cannot read properties of null (reading 'emitsOptions')
+    at shouldUpdateComponent (http://127.0.0.1:5173/node_modules/.vite/deps/vue.js?v=d6b745c5:6921:27)
+    at updateComponent (http://127.0.0.1:5173/node_modules/.vite/deps/vue.js?v=d6b745c5:8242:9)
+    at processComponent (http://127.0.0.1:5173/node_modules/.vite/deps/vue.js?v=d6b745c5:8188:7)
+    at patch (http://127.0.0.1:5173/node_modules/.vite/deps/vue.js?v=d6b745c5:7674:11)
+    at patchBlockChildren (http://127.0.0.1:5173/node_modules/.vite/deps/vue.js?v=d6b745c5:8047:7)
+    at patchElement (http://127.0.0.1:5173/node_modules/.vite/deps/vue.js?v=d6b745c5:7965:7)
+    at processElement (http://127.0.0.1:5173/node_modules/.vite/deps/vue.js?v=d6b745c5:7812:9)
+    at patch (http://127.0.0.1:5173/node_modules/.vite/deps/vue.js?v=d6b745c5:7662:11)
+    at ReactiveEffect.componentUpdateFn [as fn] (http://127.0.0.1:5173/node_modules/.vite/deps/vue.js?v=d6b745c5:8405:9)
+    at ReactiveEffect.run (http://127.0.0.1:5173/node_modules/.vite/deps/vue.js?v=d6b745c5:530:19)
+[42220010ms] [WARNING] [Vue warn]: Unhandled error during execution of component update 
+  at <App> @ http://127.0.0.1:5173/node_modules/.vite/deps/vue.js?v=d6b745c5:2226
+[42220018ms] TypeError: Cannot read properties of null (reading 'emitsOptions')
+    at shouldUpdateComponent (http://127.0.0.1:5173/node_modules/.vite/deps/vue.js?v=d6b745c5:6921:27)
+    at updateComponent (http://127.0.0.1:5173/node_modules/.vite/deps/vue.js?v=d6b745c5:8242:9)
+    at processComponent (http://127.0.0.1:5173/node_modules/.vite/deps/vue.js?v=d6b745c5:8188:7)
+    at patch (http://127.0.0.1:5173/node_modules/.vite/deps/vue.js?v=d6b745c5:7674:11)
+    at patchBlockChildren (http://127.0.0.1:5173/node_modules/.vite/deps/vue.js?v=d6b745c5:8047:7)
+    at patchElement (http://127.0.0.1:5173/node_modules/.vite/deps/vue.js?v=d6b745c5:7965:7)
+    at processElement (http://127.0.0.1:5173/node_modules/.vite/deps/vue.js?v=d6b745c5:7812:9)
+    at patch (http://127.0.0.1:5173/node_modules/.vite/deps/vue.js?v=d6b745c5:7662:11)
+    at ReactiveEffect.componentUpdateFn [as fn] (http://127.0.0.1:5173/node_modules/.vite/deps/vue.js?v=d6b745c5:8405:9)
+    at ReactiveEffect.run (http://127.0.0.1:5173/node_modules/.vite/deps/vue.js?v=d6b745c5:530:19)
+[42220110ms] [WARNING] [Vue warn]: Unhandled error during execution of component update 
+  at <App> @ http://127.0.0.1:5173/node_modules/.vite/deps/vue.js?v=d6b745c5:2226
+[42220113ms] TypeError: Cannot read properties of null (reading 'emitsOptions')
+    at shouldUpdateComponent (http://127.0.0.1:5173/node_modules/.vite/deps/vue.js?v=d6b745c5:6921:27)
+    at updateComponent (http://127.0.0.1:5173/node_modules/.vite/deps/vue.js?v=d6b745c5:8242:9)
+    at processComponent (http://127.0.0.1:5173/node_modules/.vite/deps/vue.js?v=d6b745c5:8188:7)
+    at patch (http://127.0.0.1:5173/node_modules/.vite/deps/vue.js?v=d6b745c5:7674:11)
+    at patchBlockChildren (http://127.0.0.1:5173/node_modules/.vite/deps/vue.js?v=d6b745c5:8047:7)
+    at patchElement (http://127.0.0.1:5173/node_modules/.vite/deps/vue.js?v=d6b745c5:7965:7)
+    at processElement (http://127.0.0.1:5173/node_modules/.vite/deps/vue.js?v=d6b745c5:7812:9)
+    at patch (http://127.0.0.1:5173/node_modules/.vite/deps/vue.js?v=d6b745c5:7662:11)
+    at ReactiveEffect.componentUpdateFn [as fn] (http://127.0.0.1:5173/node_modules/.vite/deps/vue.js?v=d6b745c5:8405:9)
+    at ReactiveEffect.run (http://127.0.0.1:5173/node_modules/.vite/deps/vue.js?v=d6b745c5:530:19)
+[42220213ms] [WARNING] [Vue warn]: Unhandled error during execution of component update 
+  at <App> @ http://127.0.0.1:5173/node_modules/.vite/deps/vue.js?v=d6b745c5:2226
+[42220222ms] TypeError: Cannot read properties of null (reading 'emitsOptions')
+    at shouldUpdateComponent (http://127.0.0.1:5173/node_modules/.vite/deps/vue.js?v=d6b745c5:6921:27)
+    at updateComponent (http://127.0.0.1:5173/node_modules/.vite/deps/vue.js?v=d6b745c5:8242:9)
+    at processComponent (http://127.0.0.1:5173/node_modules/.vite/deps/vue.js?v=d6b745c5:8188:7)
+    at patch (http://127.0.0.1:5173/node_modules/.vite/deps/vue.js?v=d6b745c5:7674:11)
+    at patchBlockChildren (http://127.0.0.1:5173/node_modules/.vite/deps/vue.js?v=d6b745c5:8047:7)
+    at patchElement (http://127.0.0.1:5173/node_modules/.vite/deps/vue.js?v=d6b745c5:7965:7)
+    at processElement (http://127.0.0.1:5173/node_modules/.vite/deps/vue.js?v=d6b745c5:7812:9)
+    at patch (http://127.0.0.1:5173/node_modules/.vite/deps/vue.js?v=d6b745c5:7662:11)
+    at ReactiveEffect.componentUpdateFn [as fn] (http://127.0.0.1:5173/node_modules/.vite/deps/vue.js?v=d6b745c5:8405:9)
+    at ReactiveEffect.run (http://127.0.0.1:5173/node_modules/.vite/deps/vue.js?v=d6b745c5:530:19)
+[42220344ms] [WARNING] [Vue warn]: Unhandled error during execution of component update 
+  at <App> @ http://127.0.0.1:5173/node_modules/.vite/deps/vue.js?v=d6b745c5:2226
+[42220352ms] TypeError: Cannot read properties of null (reading 'emitsOptions')
+    at shouldUpdateComponent (http://127.0.0.1:5173/node_modules/.vite/deps/vue.js?v=d6b745c5:6921:27)
+    at updateComponent (http://127.0.0.1:5173/node_modules/.vite/deps/vue.js?v=d6b745c5:8242:9)
+    at processComponent (http://127.0.0.1:5173/node_modules/.vite/deps/vue.js?v=d6b745c5:8188:7)
+    at patch (http://127.0.0.1:5173/node_modules/.vite/deps/vue.js?v=d6b745c5:7674:11)
+    at patchBlockChildren (http://127.0.0.1:5173/node_modules/.vite/deps/vue.js?v=d6b745c5:8047:7)
+    at patchElement (http://127.0.0.1:5173/node_modules/.vite/deps/vue.js?v=d6b745c5:7965:7)
+    at processElement (http://127.0.0.1:5173/node_modules/.vite/deps/vue.js?v=d6b745c5:7812:9)
+    at patch (http://127.0.0.1:5173/node_modules/.vite/deps/vue.js?v=d6b745c5:7662:11)
+    at ReactiveEffect.componentUpdateFn [as fn] (http://127.0.0.1:5173/node_modules/.vite/deps/vue.js?v=d6b745c5:8405:9)
+    at ReactiveEffect.run (http://127.0.0.1:5173/node_modules/.vite/deps/vue.js?v=d6b745c5:530:19)
+[42220456ms] [WARNING] [Vue warn]: Unhandled error during execution of component update 
+  at <App> @ http://127.0.0.1:5173/node_modules/.vite/deps/vue.js?v=d6b745c5:2226
+[42220465ms] TypeError: Cannot read properties of null (reading 'emitsOptions')
+    at shouldUpdateComponent (http://127.0.0.1:5173/node_modules/.vite/deps/vue.js?v=d6b745c5:6921:27)
+    at updateComponent (http://127.0.0.1:5173/node_modules/.vite/deps/vue.js?v=d6b745c5:8242:9)
+    at processComponent (http://127.0.0.1:5173/node_modules/.vite/deps/vue.js?v=d6b745c5:8188:7)
+    at patch (http://127.0.0.1:5173/node_modules/.vite/deps/vue.js?v=d6b745c5:7674:11)
+    at patchBlockChildren (http://127.0.0.1:5173/node_modules/.vite/deps/vue.js?v=d6b745c5:8047:7)
+    at patchElement (http://127.0.0.1:5173/node_modules/.vite/deps/vue.js?v=d6b745c5:7965:7)
+    at processElement (http://127.0.0.1:5173/node_modules/.vite/deps/vue.js?v=d6b745c5:7812:9)
+    at patch (http://127.0.0.1:5173/node_modules/.vite/deps/vue.js?v=d6b745c5:7662:11)
+    at ReactiveEffect.componentUpdateFn [as fn] (http://127.0.0.1:5173/node_modules/.vite/deps/vue.js?v=d6b745c5:8405:9)
+    at ReactiveEffect.run (http://127.0.0.1:5173/node_modules/.vite/deps/vue.js?v=d6b745c5:530:19)
+[42220583ms] [WARNING] [Vue warn]: Unhandled error during execution of component update 
+  at <App> @ http://127.0.0.1:5173/node_modules/.vite/deps/vue.js?v=d6b745c5:2226
+[42220592ms] TypeError: Cannot read properties of null (reading 'emitsOptions')
+    at shouldUpdateComponent (http://127.0.0.1:5173/node_modules/.vite/deps/vue.js?v=d6b745c5:6921:27)
+    at updateComponent (http://127.0.0.1:5173/node_modules/.vite/deps/vue.js?v=d6b745c5:8242:9)
+    at processComponent (http://127.0.0.1:5173/node_modules/.vite/deps/vue.js?v=d6b745c5:8188:7)
+    at patch (http://127.0.0.1:5173/node_modules/.vite/deps/vue.js?v=d6b745c5:7674:11)
+    at patchBlockChildren (http://127.0.0.1:5173/node_modules/.vite/deps/vue.js?v=d6b745c5:8047:7)
+    at patchElement (http://127.0.0.1:5173/node_modules/.vite/deps/vue.js?v=d6b745c5:7965:7)
+    at processElement (http://127.0.0.1:5173/node_modules/.vite/deps/vue.js?v=d6b745c5:7812:9)
+    at patch (http://127.0.0.1:5173/node_modules/.vite/deps/vue.js?v=d6b745c5:7662:11)
+    at ReactiveEffect.componentUpdateFn [as fn] (http://127.0.0.1:5173/node_modules/.vite/deps/vue.js?v=d6b745c5:8405:9)
+    at ReactiveEffect.run (http://127.0.0.1:5173/node_modules/.vite/deps/vue.js?v=d6b745c5:530:19)
+[42220747ms] [WARNING] [Vue warn]: Unhandled error during execution of component update 
+  at <App> @ http://127.0.0.1:5173/node_modules/.vite/deps/vue.js?v=d6b745c5:2226
+[42220757ms] TypeError: Cannot read properties of null (reading 'emitsOptions')
+    at shouldUpdateComponent (http://127.0.0.1:5173/node_modules/.vite/deps/vue.js?v=d6b745c5:6921:27)
+    at updateComponent (http://127.0.0.1:5173/node_modules/.vite/deps/vue.js?v=d6b745c5:8242:9)
+    at processComponent (http://127.0.0.1:5173/node_modules/.vite/deps/vue.js?v=d6b745c5:8188:7)
+    at patch (http://127.0.0.1:5173/node_modules/.vite/deps/vue.js?v=d6b745c5:7674:11)
+    at patchBlockChildren (http://127.0.0.1:5173/node_modules/.vite/deps/vue.js?v=d6b745c5:8047:7)
+    at patchElement (http://127.0.0.1:5173/node_modules/.vite/deps/vue.js?v=d6b745c5:7965:7)
+    at processElement (http://127.0.0.1:5173/node_modules/.vite/deps/vue.js?v=d6b745c5:7812:9)
+    at patch (http://127.0.0.1:5173/node_modules/.vite/deps/vue.js?v=d6b745c5:7662:11)
+    at ReactiveEffect.componentUpdateFn [as fn] (http://127.0.0.1:5173/node_modules/.vite/deps/vue.js?v=d6b745c5:8405:9)
+    at ReactiveEffect.run (http://127.0.0.1:5173/node_modules/.vite/deps/vue.js?v=d6b745c5:530:19)
+[42220899ms] [WARNING] [Vue warn]: Unhandled error during execution of component update 
+  at <App> @ http://127.0.0.1:5173/node_modules/.vite/deps/vue.js?v=d6b745c5:2226
+[42220907ms] TypeError: Cannot read properties of null (reading 'emitsOptions')
+    at shouldUpdateComponent (http://127.0.0.1:5173/node_modules/.vite/deps/vue.js?v=d6b745c5:6921:27)
+    at updateComponent (http://127.0.0.1:5173/node_modules/.vite/deps/vue.js?v=d6b745c5:8242:9)
+    at processComponent (http://127.0.0.1:5173/node_modules/.vite/deps/vue.js?v=d6b745c5:8188:7)
+    at patch (http://127.0.0.1:5173/node_modules/.vite/deps/vue.js?v=d6b745c5:7674:11)
+    at patchBlockChildren (http://127.0.0.1:5173/node_modules/.vite/deps/vue.js?v=d6b745c5:8047:7)
+    at patchElement (http://127.0.0.1:5173/node_modules/.vite/deps/vue.js?v=d6b745c5:7965:7)
+    at processElement (http://127.0.0.1:5173/node_modules/.vite/deps/vue.js?v=d6b745c5:7812:9)
+    at patch (http://127.0.0.1:5173/node_modules/.vite/deps/vue.js?v=d6b745c5:7662:11)
+    at ReactiveEffect.componentUpdateFn [as fn] (http://127.0.0.1:5173/node_modules/.vite/deps/vue.js?v=d6b745c5:8405:9)
+    at ReactiveEffect.run (http://127.0.0.1:5173/node_modules/.vite/deps/vue.js?v=d6b745c5:530:19)
+[42221026ms] [WARNING] [Vue warn]: Unhandled error during execution of component update 
+  at <App> @ http://127.0.0.1:5173/node_modules/.vite/deps/vue.js?v=d6b745c5:2226
+[42221036ms] TypeError: Cannot read properties of null (reading 'emitsOptions')
+    at shouldUpdateComponent (http://127.0.0.1:5173/node_modules/.vite/deps/vue.js?v=d6b745c5:6921:27)
+    at updateComponent (http://127.0.0.1:5173/node_modules/.vite/deps/vue.js?v=d6b745c5:8242:9)
+    at processComponent (http://127.0.0.1:5173/node_modules/.vite/deps/vue.js?v=d6b745c5:8188:7)
+    at patch (http://127.0.0.1:5173/node_modules/.vite/deps/vue.js?v=d6b745c5:7674:11)
+    at patchBlockChildren (http://127.0.0.1:5173/node_modules/.vite/deps/vue.js?v=d6b745c5:8047:7)
+    at patchElement (http://127.0.0.1:5173/node_modules/.vite/deps/vue.js?v=d6b745c5:7965:7)
+    at processElement (http://127.0.0.1:5173/node_modules/.vite/deps/vue.js?v=d6b745c5:7812:9)
+    at patch (http://127.0.0.1:5173/node_modules/.vite/deps/vue.js?v=d6b745c5:7662:11)
+    at ReactiveEffect.componentUpdateFn [as fn] (http://127.0.0.1:5173/node_modules/.vite/deps/vue.js?v=d6b745c5:8405:9)
+    at ReactiveEffect.run (http://127.0.0.1:5173/node_modules/.vite/deps/vue.js?v=d6b745c5:530:19)
+[42221261ms] [WARNING] [Vue warn]: Unhandled error during execution of component update 
+  at <App> @ http://127.0.0.1:5173/node_modules/.vite/deps/vue.js?v=d6b745c5:2226
+[42221270ms] TypeError: Cannot read properties of null (reading 'emitsOptions')
+    at shouldUpdateComponent (http://127.0.0.1:5173/node_modules/.vite/deps/vue.js?v=d6b745c5:6921:27)
+    at updateComponent (http://127.0.0.1:5173/node_modules/.vite/deps/vue.js?v=d6b745c5:8242:9)
+    at processComponent (http://127.0.0.1:5173/node_modules/.vite/deps/vue.js?v=d6b745c5:8188:7)
+    at patch (http://127.0.0.1:5173/node_modules/.vite/deps/vue.js?v=d6b745c5:7674:11)
+    at patchBlockChildren (http://127.0.0.1:5173/node_modules/.vite/deps/vue.js?v=d6b745c5:8047:7)
+    at patchElement (http://127.0.0.1:5173/node_modules/.vite/deps/vue.js?v=d6b745c5:7965:7)
+    at processElement (http://127.0.0.1:5173/node_modules/.vite/deps/vue.js?v=d6b745c5:7812:9)
+    at patch (http://127.0.0.1:5173/node_modules/.vite/deps/vue.js?v=d6b745c5:7662:11)
+    at ReactiveEffect.componentUpdateFn [as fn] (http://127.0.0.1:5173/node_modules/.vite/deps/vue.js?v=d6b745c5:8405:9)
+    at ReactiveEffect.run (http://127.0.0.1:5173/node_modules/.vite/deps/vue.js?v=d6b745c5:530:19)
+[42221272ms] TypeError: Cannot read properties of null (reading 'emitsOptions')
+    at shouldUpdateComponent (http://127.0.0.1:5173/node_modules/.vite/deps/vue.js?v=d6b745c5:6921:27)
+    at updateComponent (http://127.0.0.1:5173/node_modules/.vite/deps/vue.js?v=d6b745c5:8242:9)
+    at processComponent (http://127.0.0.1:5173/node_modules/.vite/deps/vue.js?v=d6b745c5:8188:7)
+    at patch (http://127.0.0.1:5173/node_modules/.vite/deps/vue.js?v=d6b745c5:7674:11)
+    at patchBlockChildren (http://127.0.0.1:5173/node_modules/.vite/deps/vue.js?v=d6b745c5:8047:7)
+    at patchElement (http://127.0.0.1:5173/node_modules/.vite/deps/vue.js?v=d6b745c5:7965:7)
+    at processElement (http://127.0.0.1:5173/node_modules/.vite/deps/vue.js?v=d6b745c5:7812:9)
+    at patch (http://127.0.0.1:5173/node_modules/.vite/deps/vue.js?v=d6b745c5:7662:11)
+    at ReactiveEffect.componentUpdateFn [as fn] (http://127.0.0.1:5173/node_modules/.vite/deps/vue.js?v=d6b745c5:8405:9)
+    at ReactiveEffect.run (http://127.0.0.1:5173/node_modules/.vite/deps/vue.js?v=d6b745c5:530:19)
+[42221423ms] [WARNING] [Vue warn]: Unhandled error during execution of component update 
+  at <App> @ http://127.0.0.1:5173/node_modules/.vite/deps/vue.js?v=d6b745c5:2226
+[42221594ms] [WARNING] [Vue warn]: Unhandled error during execution of component update 
+  at <App> @ http://127.0.0.1:5173/node_modules/.vite/deps/vue.js?v=d6b745c5:2226
+[42221607ms] TypeError: Cannot read properties of null (reading 'emitsOptions')
+    at shouldUpdateComponent (http://127.0.0.1:5173/node_modules/.vite/deps/vue.js?v=d6b745c5:6921:27)
+    at updateComponent (http://127.0.0.1:5173/node_modules/.vite/deps/vue.js?v=d6b745c5:8242:9)
+    at processComponent (http://127.0.0.1:5173/node_modules/.vite/deps/vue.js?v=d6b745c5:8188:7)
+    at patch (http://127.0.0.1:5173/node_modules/.vite/deps/vue.js?v=d6b745c5:7674:11)
+    at patchBlockChildren (http://127.0.0.1:5173/node_modules/.vite/deps/vue.js?v=d6b745c5:8047:7)
+    at patchElement (http://127.0.0.1:5173/node_modules/.vite/deps/vue.js?v=d6b745c5:7965:7)
+    at processElement (http://127.0.0.1:5173/node_modules/.vite/deps/vue.js?v=d6b745c5:7812:9)
+    at patch (http://127.0.0.1:5173/node_modules/.vite/deps/vue.js?v=d6b745c5:7662:11)
+    at ReactiveEffect.componentUpdateFn [as fn] (http://127.0.0.1:5173/node_modules/.vite/deps/vue.js?v=d6b745c5:8405:9)
+    at ReactiveEffect.run (http://127.0.0.1:5173/node_modules/.vite/deps/vue.js?v=d6b745c5:530:19)
+[42221609ms] TypeError: Cannot read properties of null (reading 'emitsOptions')
+    at shouldUpdateComponent (http://127.0.0.1:5173/node_modules/.vite/deps/vue.js?v=d6b745c5:6921:27)
+    at updateComponent (http://127.0.0.1:5173/node_modules/.vite/deps/vue.js?v=d6b745c5:8242:9)
+    at processComponent (http://127.0.0.1:5173/node_modules/.vite/deps/vue.js?v=d6b745c5:8188:7)
+    at patch (http://127.0.0.1:5173/node_modules/.vite/deps/vue.js?v=d6b745c5:7674:11)
+    at patchBlockChildren (http://127.0.0.1:5173/node_modules/.vite/deps/vue.js?v=d6b745c5:8047:7)
+    at patchElement (http://127.0.0.1:5173/node_modules/.vite/deps/vue.js?v=d6b745c5:7965:7)
+    at processElement (http://127.0.0.1:5173/node_modules/.vite/deps/vue.js?v=d6b745c5:7812:9)
+    at patch (http://127.0.0.1:5173/node_modules/.vite/deps/vue.js?v=d6b745c5:7662:11)
+    at ReactiveEffect.componentUpdateFn [as fn] (http://127.0.0.1:5173/node_modules/.vite/deps/vue.js?v=d6b745c5:8405:9)
+    at ReactiveEffect.run (http://127.0.0.1:5173/node_modules/.vite/deps/vue.js?v=d6b745c5:530:19)
+[42221783ms] [WARNING] [Vue warn]: Unhandled error during execution of component update 
+  at <App> @ http://127.0.0.1:5173/node_modules/.vite/deps/vue.js?v=d6b745c5:2226
+[42221957ms] [WARNING] [Vue warn]: Unhandled error during execution of component update 
+  at <App> @ http://127.0.0.1:5173/node_modules/.vite/deps/vue.js?v=d6b745c5:2226
+[42221969ms] TypeError: Cannot read properties of null (reading 'emitsOptions')
+    at shouldUpdateComponent (http://127.0.0.1:5173/node_modules/.vite/deps/vue.js?v=d6b745c5:6921:27)
+    at updateComponent (http://127.0.0.1:5173/node_modules/.vite/deps/vue.js?v=d6b745c5:8242:9)
+    at processComponent (http://127.0.0.1:5173/node_modules/.vite/deps/vue.js?v=d6b745c5:8188:7)
+    at patch (http://127.0.0.1:5173/node_modules/.vite/deps/vue.js?v=d6b745c5:7674:11)
+    at patchBlockChildren (http://127.0.0.1:5173/node_modules/.vite/deps/vue.js?v=d6b745c5:8047:7)
+    at patchElement (http://127.0.0.1:5173/node_modules/.vite/deps/vue.js?v=d6b745c5:7965:7)
+    at processElement (http://127.0.0.1:5173/node_modules/.vite/deps/vue.js?v=d6b745c5:7812:9)
+    at patch (http://127.0.0.1:5173/node_modules/.vite/deps/vue.js?v=d6b745c5:7662:11)
+    at ReactiveEffect.componentUpdateFn [as fn] (http://127.0.0.1:5173/node_modules/.vite/deps/vue.js?v=d6b745c5:8405:9)
+    at ReactiveEffect.run (http://127.0.0.1:5173/node_modules/.vite/deps/vue.js?v=d6b745c5:530:19)
+[42221970ms] TypeError: Cannot read properties of null (reading 'emitsOptions')
+    at shouldUpdateComponent (http://127.0.0.1:5173/node_modules/.vite/deps/vue.js?v=d6b745c5:6921:27)
+    at updateComponent (http://127.0.0.1:5173/node_modules/.vite/deps/vue.js?v=d6b745c5:8242:9)
+    at processComponent (http://127.0.0.1:5173/node_modules/.vite/deps/vue.js?v=d6b745c5:8188:7)
+    at patch (http://127.0.0.1:5173/node_modules/.vite/deps/vue.js?v=d6b745c5:7674:11)
+    at patchBlockChildren (http://127.0.0.1:5173/node_modules/.vite/deps/vue.js?v=d6b745c5:8047:7)
+    at patchElement (http://127.0.0.1:5173/node_modules/.vite/deps/vue.js?v=d6b745c5:7965:7)
+    at processElement (http://127.0.0.1:5173/node_modules/.vite/deps/vue.js?v=d6b745c5:7812:9)
+    at patch (http://127.0.0.1:5173/node_modules/.vite/deps/vue.js?v=d6b745c5:7662:11)
+    at ReactiveEffect.componentUpdateFn [as fn] (http://127.0.0.1:5173/node_modules/.vite/deps/vue.js?v=d6b745c5:8405:9)
+    at ReactiveEffect.run (http://127.0.0.1:5173/node_modules/.vite/deps/vue.js?v=d6b745c5:530:19)
+[42222135ms] [WARNING] [Vue warn]: Unhandled error during execution of component update 
+  at <App> @ http://127.0.0.1:5173/node_modules/.vite/deps/vue.js?v=d6b745c5:2226
+[42222312ms] [WARNING] [Vue warn]: Unhandled error during execution of component update 
+  at <App> @ http://127.0.0.1:5173/node_modules/.vite/deps/vue.js?v=d6b745c5:2226
+[42222323ms] TypeError: Cannot read properties of null (reading 'emitsOptions')
+    at shouldUpdateComponent (http://127.0.0.1:5173/node_modules/.vite/deps/vue.js?v=d6b745c5:6921:27)
+    at updateComponent (http://127.0.0.1:5173/node_modules/.vite/deps/vue.js?v=d6b745c5:8242:9)
+    at processComponent (http://127.0.0.1:5173/node_modules/.vite/deps/vue.js?v=d6b745c5:8188:7)
+    at patch (http://127.0.0.1:5173/node_modules/.vite/deps/vue.js?v=d6b745c5:7674:11)
+    at patchBlockChildren (http://127.0.0.1:5173/node_modules/.vite/deps/vue.js?v=d6b745c5:8047:7)
+    at patchElement (http://127.0.0.1:5173/node_modules/.vite/deps/vue.js?v=d6b745c5:7965:7)
+    at processElement (http://127.0.0.1:5173/node_modules/.vite/deps/vue.js?v=d6b745c5:7812:9)
+    at patch (http://127.0.0.1:5173/node_modules/.vite/deps/vue.js?v=d6b745c5:7662:11)
+    at ReactiveEffect.componentUpdateFn [as fn] (http://127.0.0.1:5173/node_modules/.vite/deps/vue.js?v=d6b745c5:8405:9)
+    at ReactiveEffect.run (http://127.0.0.1:5173/node_modules/.vite/deps/vue.js?v=d6b745c5:530:19)
+[42222323ms] TypeError: Cannot read properties of null (reading 'emitsOptions')
+    at shouldUpdateComponent (http://127.0.0.1:5173/node_modules/.vite/deps/vue.js?v=d6b745c5:6921:27)
+    at updateComponent (http://127.0.0.1:5173/node_modules/.vite/deps/vue.js?v=d6b745c5:8242:9)
+    at processComponent (http://127.0.0.1:5173/node_modules/.vite/deps/vue.js?v=d6b745c5:8188:7)
+    at patch (http://127.0.0.1:5173/node_modules/.vite/deps/vue.js?v=d6b745c5:7674:11)
+    at patchBlockChildren (http://127.0.0.1:5173/node_modules/.vite/deps/vue.js?v=d6b745c5:8047:7)
+    at patchElement (http://127.0.0.1:5173/node_modules/.vite/deps/vue.js?v=d6b745c5:7965:7)
+    at processElement (http://127.0.0.1:5173/node_modules/.vite/deps/vue.js?v=d6b745c5:7812:9)
+    at patch (http://127.0.0.1:5173/node_modules/.vite/deps/vue.js?v=d6b745c5:7662:11)
+    at ReactiveEffect.componentUpdateFn [as fn] (http://127.0.0.1:5173/node_modules/.vite/deps/vue.js?v=d6b745c5:8405:9)
+    at ReactiveEffect.run (http://127.0.0.1:5173/node_modules/.vite/deps/vue.js?v=d6b745c5:530:19)
+[42222476ms] [WARNING] [Vue warn]: Unhandled error during execution of component update 
+  at <App> @ http://127.0.0.1:5173/node_modules/.vite/deps/vue.js?v=d6b745c5:2226
+[42222666ms] [WARNING] [Vue warn]: Unhandled error during execution of component update 
+  at <App> @ http://127.0.0.1:5173/node_modules/.vite/deps/vue.js?v=d6b745c5:2226
+[42222677ms] TypeError: Cannot read properties of null (reading 'emitsOptions')
+    at shouldUpdateComponent (http://127.0.0.1:5173/node_modules/.vite/deps/vue.js?v=d6b745c5:6921:27)
+    at updateComponent (http://127.0.0.1:5173/node_modules/.vite/deps/vue.js?v=d6b745c5:8242:9)
+    at processComponent (http://127.0.0.1:5173/node_modules/.vite/deps/vue.js?v=d6b745c5:8188:7)
+    at patch (http://127.0.0.1:5173/node_modules/.vite/deps/vue.js?v=d6b745c5:7674:11)
+    at patchBlockChildren (http://127.0.0.1:5173/node_modules/.vite/deps/vue.js?v=d6b745c5:8047:7)
+    at patchElement (http://127.0.0.1:5173/node_modules/.vite/deps/vue.js?v=d6b745c5:7965:7)
+    at processElement (http://127.0.0.1:5173/node_modules/.vite/deps/vue.js?v=d6b745c5:7812:9)
+    at patch (http://127.0.0.1:5173/node_modules/.vite/deps/vue.js?v=d6b745c5:7662:11)
+    at ReactiveEffect.componentUpdateFn [as fn] (http://127.0.0.1:5173/node_modules/.vite/deps/vue.js?v=d6b745c5:8405:9)
+    at ReactiveEffect.run (http://127.0.0.1:5173/node_modules/.vite/deps/vue.js?v=d6b745c5:530:19)
+[42222678ms] TypeError: Cannot read properties of null (reading 'emitsOptions')
+    at shouldUpdateComponent (http://127.0.0.1:5173/node_modules/.vite/deps/vue.js?v=d6b745c5:6921:27)
+    at updateComponent (http://127.0.0.1:5173/node_modules/.vite/deps/vue.js?v=d6b745c5:8242:9)
+    at processComponent (http://127.0.0.1:5173/node_modules/.vite/deps/vue.js?v=d6b745c5:8188:7)
+    at patch (http://127.0.0.1:5173/node_modules/.vite/deps/vue.js?v=d6b745c5:7674:11)
+    at patchBlockChildren (http://127.0.0.1:5173/node_modules/.vite/deps/vue.js?v=d6b745c5:8047:7)
+    at patchElement (http://127.0.0.1:5173/node_modules/.vite/deps/vue.js?v=d6b745c5:7965:7)
+    at processElement (http://127.0.0.1:5173/node_modules/.vite/deps/vue.js?v=d6b745c5:7812:9)
+    at patch (http://127.0.0.1:5173/node_modules/.vite/deps/vue.js?v=d6b745c5:7662:11)
+    at ReactiveEffect.componentUpdateFn [as fn] (http://127.0.0.1:5173/node_modules/.vite/deps/vue.js?v=d6b745c5:8405:9)
+    at ReactiveEffect.run (http://127.0.0.1:5173/node_modules/.vite/deps/vue.js?v=d6b745c5:530:19)
+[42222862ms] [WARNING] [Vue warn]: Unhandled error during execution of component update 
+  at <App> @ http://127.0.0.1:5173/node_modules/.vite/deps/vue.js?v=d6b745c5:2226
+[42223026ms] [WARNING] [Vue warn]: Unhandled error during execution of component update 
+  at <App> @ http://127.0.0.1:5173/node_modules/.vite/deps/vue.js?v=d6b745c5:2226
+[42223034ms] TypeError: Cannot read properties of null (reading 'emitsOptions')
+    at shouldUpdateComponent (http://127.0.0.1:5173/node_modules/.vite/deps/vue.js?v=d6b745c5:6921:27)
+    at updateComponent (http://127.0.0.1:5173/node_modules/.vite/deps/vue.js?v=d6b745c5:8242:9)
+    at processComponent (http://127.0.0.1:5173/node_modules/.vite/deps/vue.js?v=d6b745c5:8188:7)
+    at patch (http://127.0.0.1:5173/node_modules/.vite/deps/vue.js?v=d6b745c5:7674:11)
+    at patchBlockChildren (http://127.0.0.1:5173/node_modules/.vite/deps/vue.js?v=d6b745c5:8047:7)
+    at patchElement (http://127.0.0.1:5173/node_modules/.vite/deps/vue.js?v=d6b745c5:7965:7)
+    at processElement (http://127.0.0.1:5173/node_modules/.vite/deps/vue.js?v=d6b745c5:7812:9)
+    at patch (http://127.0.0.1:5173/node_modules/.vite/deps/vue.js?v=d6b745c5:7662:11)
+    at ReactiveEffect.componentUpdateFn [as fn] (http://127.0.0.1:5173/node_modules/.vite/deps/vue.js?v=d6b745c5:8405:9)
+    at ReactiveEffect.run (http://127.0.0.1:5173/node_modules/.vite/deps/vue.js?v=d6b745c5:530:19)
+[42223035ms] TypeError: Cannot read properties of null (reading 'emitsOptions')
+    at shouldUpdateComponent (http://127.0.0.1:5173/node_modules/.vite/deps/vue.js?v=d6b745c5:6921:27)
+    at updateComponent (http://127.0.0.1:5173/node_modules/.vite/deps/vue.js?v=d6b745c5:8242:9)
+    at processComponent (http://127.0.0.1:5173/node_modules/.vite/deps/vue.js?v=d6b745c5:8188:7)
+    at patch (http://127.0.0.1:5173/node_modules/.vite/deps/vue.js?v=d6b745c5:7674:11)
+    at patchBlockChildren (http://127.0.0.1:5173/node_modules/.vite/deps/vue.js?v=d6b745c5:8047:7)
+    at patchElement (http://127.0.0.1:5173/node_modules/.vite/deps/vue.js?v=d6b745c5:7965:7)
+    at processElement (http://127.0.0.1:5173/node_modules/.vite/deps/vue.js?v=d6b745c5:7812:9)
+    at patch (http://127.0.0.1:5173/node_modules/.vite/deps/vue.js?v=d6b745c5:7662:11)
+    at ReactiveEffect.componentUpdateFn [as fn] (http://127.0.0.1:5173/node_modules/.vite/deps/vue.js?v=d6b745c5:8405:9)
+    at ReactiveEffect.run (http://127.0.0.1:5173/node_modules/.vite/deps/vue.js?v=d6b745c5:530:19)
+[42223169ms] [WARNING] [Vue warn]: Unhandled error during execution of component update 
+  at <App> @ http://127.0.0.1:5173/node_modules/.vite/deps/vue.js?v=d6b745c5:2226
+[42223366ms] [WARNING] [Vue warn]: Unhandled error during execution of component update 
+  at <App> @ http://127.0.0.1:5173/node_modules/.vite/deps/vue.js?v=d6b745c5:2226
+[42223375ms] TypeError: Cannot read properties of null (reading 'emitsOptions')
+    at shouldUpdateComponent (http://127.0.0.1:5173/node_modules/.vite/deps/vue.js?v=d6b745c5:6921:27)
+    at updateComponent (http://127.0.0.1:5173/node_modules/.vite/deps/vue.js?v=d6b745c5:8242:9)
+    at processComponent (http://127.0.0.1:5173/node_modules/.vite/deps/vue.js?v=d6b745c5:8188:7)
+    at patch (http://127.0.0.1:5173/node_modules/.vite/deps/vue.js?v=d6b745c5:7674:11)
+    at patchBlockChildren (http://127.0.0.1:5173/node_modules/.vite/deps/vue.js?v=d6b745c5:8047:7)
+    at patchElement (http://127.0.0.1:5173/node_modules/.vite/deps/vue.js?v=d6b745c5:7965:7)
+    at processElement (http://127.0.0.1:5173/node_modules/.vite/deps/vue.js?v=d6b745c5:7812:9)
+    at patch (http://127.0.0.1:5173/node_modules/.vite/deps/vue.js?v=d6b745c5:7662:11)
+    at ReactiveEffect.componentUpdateFn [as fn] (http://127.0.0.1:5173/node_modules/.vite/deps/vue.js?v=d6b745c5:8405:9)
+    at ReactiveEffect.run (http://127.0.0.1:5173/node_modules/.vite/deps/vue.js?v=d6b745c5:530:19)
+[42223376ms] TypeError: Cannot read properties of null (reading 'emitsOptions')
+    at shouldUpdateComponent (http://127.0.0.1:5173/node_modules/.vite/deps/vue.js?v=d6b745c5:6921:27)
+    at updateComponent (http://127.0.0.1:5173/node_modules/.vite/deps/vue.js?v=d6b745c5:8242:9)
+    at processComponent (http://127.0.0.1:5173/node_modules/.vite/deps/vue.js?v=d6b745c5:8188:7)
+    at patch (http://127.0.0.1:5173/node_modules/.vite/deps/vue.js?v=d6b745c5:7674:11)
+    at patchBlockChildren (http://127.0.0.1:5173/node_modules/.vite/deps/vue.js?v=d6b745c5:8047:7)
+    at patchElement (http://127.0.0.1:5173/node_modules/.vite/deps/vue.js?v=d6b745c5:7965:7)
+    at processElement (http://127.0.0.1:5173/node_modules/.vite/deps/vue.js?v=d6b745c5:7812:9)
+    at patch (http://127.0.0.1:5173/node_modules/.vite/deps/vue.js?v=d6b745c5:7662:11)
+    at ReactiveEffect.componentUpdateFn [as fn] (http://127.0.0.1:5173/node_modules/.vite/deps/vue.js?v=d6b745c5:8405:9)
+    at ReactiveEffect.run (http://127.0.0.1:5173/node_modules/.vite/deps/vue.js?v=d6b745c5:530:19)
+[42223541ms] [WARNING] [Vue warn]: Unhandled error during execution of component update 
+  at <App> @ http://127.0.0.1:5173/node_modules/.vite/deps/vue.js?v=d6b745c5:2226
+[42223712ms] [WARNING] [Vue warn]: Unhandled error during execution of component update 
+  at <App> @ http://127.0.0.1:5173/node_modules/.vite/deps/vue.js?v=d6b745c5:2226
+[42223727ms] TypeError: Cannot read properties of null (reading 'emitsOptions')
+    at shouldUpdateComponent (http://127.0.0.1:5173/node_modules/.vite/deps/vue.js?v=d6b745c5:6921:27)
+    at updateComponent (http://127.0.0.1:5173/node_modules/.vite/deps/vue.js?v=d6b745c5:8242:9)
+    at processComponent (http://127.0.0.1:5173/node_modules/.vite/deps/vue.js?v=d6b745c5:8188:7)
+    at patch (http://127.0.0.1:5173/node_modules/.vite/deps/vue.js?v=d6b745c5:7674:11)
+    at patchBlockChildren (http://127.0.0.1:5173/node_modules/.vite/deps/vue.js?v=d6b745c5:8047:7)
+    at patchElement (http://127.0.0.1:5173/node_modules/.vite/deps/vue.js?v=d6b745c5:7965:7)
+    at processElement (http://127.0.0.1:5173/node_modules/.vite/deps/vue.js?v=d6b745c5:7812:9)
+    at patch (http://127.0.0.1:5173/node_modules/.vite/deps/vue.js?v=d6b745c5:7662:11)
+    at ReactiveEffect.componentUpdateFn [as fn] (http://127.0.0.1:5173/node_modules/.vite/deps/vue.js?v=d6b745c5:8405:9)
+    at ReactiveEffect.run (http://127.0.0.1:5173/node_modules/.vite/deps/vue.js?v=d6b745c5:530:19)
+[42223727ms] TypeError: Cannot read properties of null (reading 'emitsOptions')
+    at shouldUpdateComponent (http://127.0.0.1:5173/node_modules/.vite/deps/vue.js?v=d6b745c5:6921:27)
+    at updateComponent (http://127.0.0.1:5173/node_modules/.vite/deps/vue.js?v=d6b745c5:8242:9)
+    at processComponent (http://127.0.0.1:5173/node_modules/.vite/deps/vue.js?v=d6b745c5:8188:7)
+    at patch (http://127.0.0.1:5173/node_modules/.vite/deps/vue.js?v=d6b745c5:7674:11)
+    at patchBlockChildren (http://127.0.0.1:5173/node_modules/.vite/deps/vue.js?v=d6b745c5:8047:7)
+    at patchElement (http://127.0.0.1:5173/node_modules/.vite/deps/vue.js?v=d6b745c5:7965:7)
+    at processElement (http://127.0.0.1:5173/node_modules/.vite/deps/vue.js?v=d6b745c5:7812:9)
+    at patch (http://127.0.0.1:5173/node_modules/.vite/deps/vue.js?v=d6b745c5:7662:11)
+    at ReactiveEffect.componentUpdateFn [as fn] (http://127.0.0.1:5173/node_modules/.vite/deps/vue.js?v=d6b745c5:8405:9)
+    at ReactiveEffect.run (http://127.0.0.1:5173/node_modules/.vite/deps/vue.js?v=d6b745c5:530:19)
+[42223891ms] [WARNING] [Vue warn]: Unhandled error during execution of component update 
+  at <App> @ http://127.0.0.1:5173/node_modules/.vite/deps/vue.js?v=d6b745c5:2226
+[42224097ms] [WARNING] [Vue warn]: Unhandled error during execution of component update 
+  at <App> @ http://127.0.0.1:5173/node_modules/.vite/deps/vue.js?v=d6b745c5:2226
+[42224113ms] TypeError: Cannot read properties of null (reading 'emitsOptions')
+    at shouldUpdateComponent (http://127.0.0.1:5173/node_modules/.vite/deps/vue.js?v=d6b745c5:6921:27)
+    at updateComponent (http://127.0.0.1:5173/node_modules/.vite/deps/vue.js?v=d6b745c5:8242:9)
+    at processComponent (http://127.0.0.1:5173/node_modules/.vite/deps/vue.js?v=d6b745c5:8188:7)
+    at patch (http://127.0.0.1:5173/node_modules/.vite/deps/vue.js?v=d6b745c5:7674:11)
+    at patchBlockChildren (http://127.0.0.1:5173/node_modules/.vite/deps/vue.js?v=d6b745c5:8047:7)
+    at patchElement (http://127.0.0.1:5173/node_modules/.vite/deps/vue.js?v=d6b745c5:7965:7)
+    at processElement (http://127.0.0.1:5173/node_modules/.vite/deps/vue.js?v=d6b745c5:7812:9)
+    at patch (http://127.0.0.1:5173/node_modules/.vite/deps/vue.js?v=d6b745c5:7662:11)
+    at ReactiveEffect.componentUpdateFn [as fn] (http://127.0.0.1:5173/node_modules/.vite/deps/vue.js?v=d6b745c5:8405:9)
+    at ReactiveEffect.run (http://127.0.0.1:5173/node_modules/.vite/deps/vue.js?v=d6b745c5:530:19)
+[42224116ms] TypeError: Cannot read properties of null (reading 'emitsOptions')
+    at shouldUpdateComponent (http://127.0.0.1:5173/node_modules/.vite/deps/vue.js?v=d6b745c5:6921:27)
+    at updateComponent (http://127.0.0.1:5173/node_modules/.vite/deps/vue.js?v=d6b745c5:8242:9)
+    at processComponent (http://127.0.0.1:5173/node_modules/.vite/deps/vue.js?v=d6b745c5:8188:7)
+    at patch (http://127.0.0.1:5173/node_modules/.vite/deps/vue.js?v=d6b745c5:7674:11)
+    at patchBlockChildren (http://127.0.0.1:5173/node_modules/.vite/deps/vue.js?v=d6b745c5:8047:7)
+    at patchElement (http://127.0.0.1:5173/node_modules/.vite/deps/vue.js?v=d6b745c5:7965:7)
+    at processElement (http://127.0.0.1:5173/node_modules/.vite/deps/vue.js?v=d6b745c5:7812:9)
+    at patch (http://127.0.0.1:5173/node_modules/.vite/deps/vue.js?v=d6b745c5:7662:11)
+    at ReactiveEffect.componentUpdateFn [as fn] (http://127.0.0.1:5173/node_modules/.vite/deps/vue.js?v=d6b745c5:8405:9)
+    at ReactiveEffect.run (http://127.0.0.1:5173/node_modules/.vite/deps/vue.js?v=d6b745c5:530:19)
+[42224424ms] [WARNING] [Vue warn]: Unhandled error during execution of component update 
+  at <App> @ http://127.0.0.1:5173/node_modules/.vite/deps/vue.js?v=d6b745c5:2226
+[42224448ms] [WARNING] [Vue warn]: Unhandled error during execution of watcher callback 
+  at <MapDisplay frame= {simulationId: 73eb9b4b-add0-420c-9bc0-46cd282ba1b4, timeS: 2160, phase: ATTACK_SOLUTION, missionOutcome: RUNNING, detectBoat: Object} show-truth=true > 
+  at <App> @ http://127.0.0.1:5173/node_modules/.vite/deps/vue.js?v=d6b745c5:2226
+[42224450ms] [WARNING] [Vue warn]: Unhandled error during execution of component update 
+  at <App> @ http://127.0.0.1:5173/node_modules/.vite/deps/vue.js?v=d6b745c5:2226
+[42224468ms] TypeError: Cannot read properties of null (reading 'emitsOptions')
+    at shouldUpdateComponent (http://127.0.0.1:5173/node_modules/.vite/deps/vue.js?v=d6b745c5:6921:27)
+    at updateComponent (http://127.0.0.1:5173/node_modules/.vite/deps/vue.js?v=d6b745c5:8242:9)
+    at processComponent (http://127.0.0.1:5173/node_modules/.vite/deps/vue.js?v=d6b745c5:8188:7)
+    at patch (http://127.0.0.1:5173/node_modules/.vite/deps/vue.js?v=d6b745c5:7674:11)
+    at patchBlockChildren (http://127.0.0.1:5173/node_modules/.vite/deps/vue.js?v=d6b745c5:8047:7)
+    at patchElement (http://127.0.0.1:5173/node_modules/.vite/deps/vue.js?v=d6b745c5:7965:7)
+    at processElement (http://127.0.0.1:5173/node_modules/.vite/deps/vue.js?v=d6b745c5:7812:9)
+    at patch (http://127.0.0.1:5173/node_modules/.vite/deps/vue.js?v=d6b745c5:7662:11)
+    at ReactiveEffect.componentUpdateFn [as fn] (http://127.0.0.1:5173/node_modules/.vite/deps/vue.js?v=d6b745c5:8405:9)
+    at ReactiveEffect.run (http://127.0.0.1:5173/node_modules/.vite/deps/vue.js?v=d6b745c5:530:19)
+[42224477ms] TypeError: Cannot read properties of null (reading 'latLngToLayerPoint')
+    at Proxy._updatePosition (http://127.0.0.1:5173/node_modules/.vite/deps/leaflet.js?v=d6b745c5:6998:31)
+    at Proxy.fire (http://127.0.0.1:5173/node_modules/.vite/deps/leaflet.js?v=d6b745c5:387:20)
+    at Proxy._move (http://127.0.0.1:5173/node_modules/.vite/deps/leaflet.js?v=d6b745c5:2809:20)
+    at Proxy._resetView (http://127.0.0.1:5173/node_modules/.vite/deps/leaflet.js?v=d6b745c5:2784:53)
+    at Proxy.setView (http://127.0.0.1:5173/node_modules/.vite/deps/leaflet.js?v=d6b745c5:2072:16)
+    at Proxy.fitBounds (http://127.0.0.1:5173/node_modules/.vite/deps/leaflet.js?v=d6b745c5:2132:23)
+    at focusPositions (http://127.0.0.1:5173/src/components/MapDisplay.vue?t=1781281685143:73:13)
+    at updateAttackFocus (http://127.0.0.1:5173/src/components/MapDisplay.vue?t=1781281685143:100:5)
+    at callWithErrorHandling (http://127.0.0.1:5173/node_modules/.vite/deps/vue.js?v=d6b745c5:2374:19)
+    at callWithAsyncErrorHandling (http://127.0.0.1:5173/node_modules/.vite/deps/vue.js?v=d6b745c5:2381:17)
+[42224713ms] [WARNING] [Vue warn]: Unhandled error during execution of component update 
+  at <App> @ http://127.0.0.1:5173/node_modules/.vite/deps/vue.js?v=d6b745c5:2226
+[42224739ms] TypeError: Cannot read properties of null (reading 'emitsOptions')
+    at shouldUpdateComponent (http://127.0.0.1:5173/node_modules/.vite/deps/vue.js?v=d6b745c5:6921:27)
+    at updateComponent (http://127.0.0.1:5173/node_modules/.vite/deps/vue.js?v=d6b745c5:8242:9)
+    at processComponent (http://127.0.0.1:5173/node_modules/.vite/deps/vue.js?v=d6b745c5:8188:7)
+    at patch (http://127.0.0.1:5173/node_modules/.vite/deps/vue.js?v=d6b745c5:7674:11)
+    at patchBlockChildren (http://127.0.0.1:5173/node_modules/.vite/deps/vue.js?v=d6b745c5:8047:7)
+    at patchElement (http://127.0.0.1:5173/node_modules/.vite/deps/vue.js?v=d6b745c5:7965:7)
+    at processElement (http://127.0.0.1:5173/node_modules/.vite/deps/vue.js?v=d6b745c5:7812:9)
+    at patch (http://127.0.0.1:5173/node_modules/.vite/deps/vue.js?v=d6b745c5:7662:11)
+    at ReactiveEffect.componentUpdateFn [as fn] (http://127.0.0.1:5173/node_modules/.vite/deps/vue.js?v=d6b745c5:8405:9)
+    at ReactiveEffect.run (http://127.0.0.1:5173/node_modules/.vite/deps/vue.js?v=d6b745c5:530:19)
+[42225019ms] [WARNING] [Vue warn]: Unhandled error during execution of component update 
+  at <App> @ http://127.0.0.1:5173/node_modules/.vite/deps/vue.js?v=d6b745c5:2226
+[42225061ms] TypeError: Cannot read properties of null (reading 'emitsOptions')
+    at shouldUpdateComponent (http://127.0.0.1:5173/node_modules/.vite/deps/vue.js?v=d6b745c5:6921:27)
+    at updateComponent (http://127.0.0.1:5173/node_modules/.vite/deps/vue.js?v=d6b745c5:8242:9)
+    at processComponent (http://127.0.0.1:5173/node_modules/.vite/deps/vue.js?v=d6b745c5:8188:7)
+    at patch (http://127.0.0.1:5173/node_modules/.vite/deps/vue.js?v=d6b745c5:7674:11)
+    at patchBlockChildren (http://127.0.0.1:5173/node_modules/.vite/deps/vue.js?v=d6b745c5:8047:7)
+    at patchElement (http://127.0.0.1:5173/node_modules/.vite/deps/vue.js?v=d6b745c5:7965:7)
+    at processElement (http://127.0.0.1:5173/node_modules/.vite/deps/vue.js?v=d6b745c5:7812:9)
+    at patch (http://127.0.0.1:5173/node_modules/.vite/deps/vue.js?v=d6b745c5:7662:11)
+    at ReactiveEffect.componentUpdateFn [as fn] (http://127.0.0.1:5173/node_modules/.vite/deps/vue.js?v=d6b745c5:8405:9)
+    at ReactiveEffect.run (http://127.0.0.1:5173/node_modules/.vite/deps/vue.js?v=d6b745c5:530:19)
+[42225289ms] [WARNING] [Vue warn]: Unhandled error during execution of component update 
+  at <App> @ http://127.0.0.1:5173/node_modules/.vite/deps/vue.js?v=d6b745c5:2226
+[42225308ms] TypeError: Cannot read properties of null (reading 'emitsOptions')
+    at shouldUpdateComponent (http://127.0.0.1:5173/node_modules/.vite/deps/vue.js?v=d6b745c5:6921:27)
+    at updateComponent (http://127.0.0.1:5173/node_modules/.vite/deps/vue.js?v=d6b745c5:8242:9)
+    at processComponent (http://127.0.0.1:5173/node_modules/.vite/deps/vue.js?v=d6b745c5:8188:7)
+    at patch (http://127.0.0.1:5173/node_modules/.vite/deps/vue.js?v=d6b745c5:7674:11)
+    at patchBlockChildren (http://127.0.0.1:5173/node_modules/.vite/deps/vue.js?v=d6b745c5:8047:7)
+    at patchElement (http://127.0.0.1:5173/node_modules/.vite/deps/vue.js?v=d6b745c5:7965:7)
+    at processElement (http://127.0.0.1:5173/node_modules/.vite/deps/vue.js?v=d6b745c5:7812:9)
+    at patch (http://127.0.0.1:5173/node_modules/.vite/deps/vue.js?v=d6b745c5:7662:11)
+    at ReactiveEffect.componentUpdateFn [as fn] (http://127.0.0.1:5173/node_modules/.vite/deps/vue.js?v=d6b745c5:8405:9)
+    at ReactiveEffect.run (http://127.0.0.1:5173/node_modules/.vite/deps/vue.js?v=d6b745c5:530:19)
+[42225522ms] [WARNING] [Vue warn]: Unhandled error during execution of component update 
+  at <App> @ http://127.0.0.1:5173/node_modules/.vite/deps/vue.js?v=d6b745c5:2226
+[42225534ms] TypeError: Cannot read properties of null (reading 'emitsOptions')
+    at shouldUpdateComponent (http://127.0.0.1:5173/node_modules/.vite/deps/vue.js?v=d6b745c5:6921:27)
+    at updateComponent (http://127.0.0.1:5173/node_modules/.vite/deps/vue.js?v=d6b745c5:8242:9)
+    at processComponent (http://127.0.0.1:5173/node_modules/.vite/deps/vue.js?v=d6b745c5:8188:7)
+    at patch (http://127.0.0.1:5173/node_modules/.vite/deps/vue.js?v=d6b745c5:7674:11)
+    at patchBlockChildren (http://127.0.0.1:5173/node_modules/.vite/deps/vue.js?v=d6b745c5:8047:7)
+    at patchElement (http://127.0.0.1:5173/node_modules/.vite/deps/vue.js?v=d6b745c5:7965:7)
+    at processElement (http://127.0.0.1:5173/node_modules/.vite/deps/vue.js?v=d6b745c5:7812:9)
+    at patch (http://127.0.0.1:5173/node_modules/.vite/deps/vue.js?v=d6b745c5:7662:11)
+    at ReactiveEffect.componentUpdateFn [as fn] (http://127.0.0.1:5173/node_modules/.vite/deps/vue.js?v=d6b745c5:8405:9)
+    at ReactiveEffect.run (http://127.0.0.1:5173/node_modules/.vite/deps/vue.js?v=d6b745c5:530:19)
+[42225813ms] [WARNING] [Vue warn]: Unhandled error during execution of component update 
+  at <App> @ http://127.0.0.1:5173/node_modules/.vite/deps/vue.js?v=d6b745c5:2226
+[42225828ms] [WARNING] [Vue warn]: Unhandled error during execution of component update 
+  at <App> @ http://127.0.0.1:5173/node_modules/.vite/deps/vue.js?v=d6b745c5:2226
+[42225831ms] TypeError: Cannot read properties of null (reading 'emitsOptions')
+    at shouldUpdateComponent (http://127.0.0.1:5173/node_modules/.vite/deps/vue.js?v=d6b745c5:6921:27)
+    at updateComponent (http://127.0.0.1:5173/node_modules/.vite/deps/vue.js?v=d6b745c5:8242:9)
+    at processComponent (http://127.0.0.1:5173/node_modules/.vite/deps/vue.js?v=d6b745c5:8188:7)
+    at patch (http://127.0.0.1:5173/node_modules/.vite/deps/vue.js?v=d6b745c5:7674:11)
+    at patchBlockChildren (http://127.0.0.1:5173/node_modules/.vite/deps/vue.js?v=d6b745c5:8047:7)
+    at patchElement (http://127.0.0.1:5173/node_modules/.vite/deps/vue.js?v=d6b745c5:7965:7)
+    at processElement (http://127.0.0.1:5173/node_modules/.vite/deps/vue.js?v=d6b745c5:7812:9)
+    at patch (http://127.0.0.1:5173/node_modules/.vite/deps/vue.js?v=d6b745c5:7662:11)
+    at ReactiveEffect.componentUpdateFn [as fn] (http://127.0.0.1:5173/node_modules/.vite/deps/vue.js?v=d6b745c5:8405:9)
+    at ReactiveEffect.run (http://127.0.0.1:5173/node_modules/.vite/deps/vue.js?v=d6b745c5:530:19)
+[42225832ms] TypeError: Cannot read properties of null (reading 'emitsOptions')
+    at shouldUpdateComponent (http://127.0.0.1:5173/node_modules/.vite/deps/vue.js?v=d6b745c5:6921:27)
+    at updateComponent (http://127.0.0.1:5173/node_modules/.vite/deps/vue.js?v=d6b745c5:8242:9)
+    at processComponent (http://127.0.0.1:5173/node_modules/.vite/deps/vue.js?v=d6b745c5:8188:7)
+    at patch (http://127.0.0.1:5173/node_modules/.vite/deps/vue.js?v=d6b745c5:7674:11)
+    at patchBlockChildren (http://127.0.0.1:5173/node_modules/.vite/deps/vue.js?v=d6b745c5:8047:7)
+    at patchElement (http://127.0.0.1:5173/node_modules/.vite/deps/vue.js?v=d6b745c5:7965:7)
+    at processElement (http://127.0.0.1:5173/node_modules/.vite/deps/vue.js?v=d6b745c5:7812:9)
+    at patch (http://127.0.0.1:5173/node_modules/.vite/deps/vue.js?v=d6b745c5:7662:11)
+    at ReactiveEffect.componentUpdateFn [as fn] (http://127.0.0.1:5173/node_modules/.vite/deps/vue.js?v=d6b745c5:8405:9)
+    at ReactiveEffect.run (http://127.0.0.1:5173/node_modules/.vite/deps/vue.js?v=d6b745c5:530:19)
+[42310085ms] [WARNING] [Vue warn]: Unhandled error during execution of scheduler flush 
+  at <App> @ http://127.0.0.1:5173/node_modules/.vite/deps/vue.js?v=d6b745c5:2226
+[42310087ms] TypeError: Cannot set properties of null (setting '__vnode')
+    at patchElement (http://127.0.0.1:5173/node_modules/.vite/deps/vue.js?v=d6b745c5:7941:18)
+    at processElement (http://127.0.0.1:5173/node_modules/.vite/deps/vue.js?v=d6b745c5:7812:9)
+    at patch (http://127.0.0.1:5173/node_modules/.vite/deps/vue.js?v=d6b745c5:7662:11)
+    at patchKeyedChildren (http://127.0.0.1:5173/node_modules/.vite/deps/vue.js?v=d6b745c5:8596:9)
+    at patchChildren (http://127.0.0.1:5173/node_modules/.vite/deps/vue.js?v=d6b745c5:8510:11)
+    at patchElement (http://127.0.0.1:5173/node_modules/.vite/deps/vue.js?v=d6b745c5:7978:7)
+    at processElement (http://127.0.0.1:5173/node_modules/.vite/deps/vue.js?v=d6b745c5:7812:9)
+    at patch (http://127.0.0.1:5173/node_modules/.vite/deps/vue.js?v=d6b745c5:7662:11)
+    at ReactiveEffect.componentUpdateFn [as fn] (http://127.0.0.1:5173/node_modules/.vite/deps/vue.js?v=d6b745c5:8405:9)
+    at ReactiveEffect.run (http://127.0.0.1:5173/node_modules/.vite/deps/vue.js?v=d6b745c5:530:19)
+[42371514ms] TypeError: Cannot read properties of null (reading 'latLngToLayerPoint')
+    at Proxy._updatePosition (http://127.0.0.1:5173/node_modules/.vite/deps/leaflet.js?v=d6b745c5:6998:31)
+    at Proxy.fire (http://127.0.0.1:5173/node_modules/.vite/deps/leaflet.js?v=d6b745c5:387:20)
+    at Proxy._move (http://127.0.0.1:5173/node_modules/.vite/deps/leaflet.js?v=d6b745c5:2809:20)
+    at Proxy._resetView (http://127.0.0.1:5173/node_modules/.vite/deps/leaflet.js?v=d6b745c5:2784:53)
+    at Proxy.setView (http://127.0.0.1:5173/node_modules/.vite/deps/leaflet.js?v=d6b745c5:2072:16)
+    at Proxy.fitBounds (http://127.0.0.1:5173/node_modules/.vite/deps/leaflet.js?v=d6b745c5:2132:23)
+    at focusPositions (http://127.0.0.1:5173/src/components/MapDisplay.vue?t=1781281989184:75:13)
+    at http://127.0.0.1:5173/src/components/MapDisplay.vue?t=1781281989184:86:40
+[42385681ms] TypeError: Cannot read properties of null (reading 'latLngToLayerPoint')
+    at Proxy._updatePosition (http://127.0.0.1:5173/node_modules/.vite/deps/leaflet.js?v=d6b745c5:6998:31)
+    at Proxy.fire (http://127.0.0.1:5173/node_modules/.vite/deps/leaflet.js?v=d6b745c5:387:20)
+    at Proxy._move (http://127.0.0.1:5173/node_modules/.vite/deps/leaflet.js?v=d6b745c5:2809:20)
+    at Proxy._resetView (http://127.0.0.1:5173/node_modules/.vite/deps/leaflet.js?v=d6b745c5:2784:53)
+    at Proxy.setView (http://127.0.0.1:5173/node_modules/.vite/deps/leaflet.js?v=d6b745c5:2072:16)
+    at Proxy.fitBounds (http://127.0.0.1:5173/node_modules/.vite/deps/leaflet.js?v=d6b745c5:2132:23)
+    at focusPositions (http://127.0.0.1:5173/src/components/MapDisplay.vue?t=1781281989184:75:13)
+    at http://127.0.0.1:5173/src/components/MapDisplay.vue?t=1781281989184:86:40
+[55789604ms] [LOG] [vite] server connection lost. Polling for restart... @ http://127.0.0.1:5173/@vite/client:963
+[55789611ms] [ERROR] WebSocket connection to 'ws://127.0.0.1:5173/' failed: Error in connection establishment: net::ERR_NETWORK_IO_SUSPENDED @ http://127.0.0.1:5173/@vite/client:1034
+[80168938ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_CLOSED @ https://a.tile.openstreetmap.org/10/863/442.png:0
+[80168938ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_CLOSED @ https://b.tile.openstreetmap.org/10/863/443.png:0
+[80169231ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_CLOSED @ https://b.tile.openstreetmap.org/10/863/440.png:0
+[85572197ms] [LOG] [vite] server connection lost. Polling for restart... @ http://127.0.0.1:5173/@vite/client:963
+[85578353ms] [ERROR] WebSocket connection to 'ws://127.0.0.1:5173/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://127.0.0.1:5173/@vite/client:1034
+[90526073ms] [LOG] [vite] server connection lost. Polling for restart... @ http://127.0.0.1:5173/@vite/client:963
+[90528099ms] [ERROR] WebSocket connection to 'ws://127.0.0.1:5173/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://127.0.0.1:5173/@vite/client:1034
+[90540432ms] [ERROR] WebSocket connection to 'ws://127.0.0.1:5173/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://127.0.0.1:5173/@vite/client:1034
+[90552800ms] [ERROR] WebSocket connection to 'ws://127.0.0.1:5173/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://127.0.0.1:5173/@vite/client:1034
+[90565150ms] [ERROR] WebSocket connection to 'ws://127.0.0.1:5173/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://127.0.0.1:5173/@vite/client:1034
+[90577495ms] [ERROR] WebSocket connection to 'ws://127.0.0.1:5173/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://127.0.0.1:5173/@vite/client:1034
+[90589833ms] [ERROR] WebSocket connection to 'ws://127.0.0.1:5173/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://127.0.0.1:5173/@vite/client:1034
+[90602145ms] [ERROR] WebSocket connection to 'ws://127.0.0.1:5173/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://127.0.0.1:5173/@vite/client:1034
+[90614487ms] [ERROR] WebSocket connection to 'ws://127.0.0.1:5173/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://127.0.0.1:5173/@vite/client:1034
+[90626848ms] [ERROR] WebSocket connection to 'ws://127.0.0.1:5173/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://127.0.0.1:5173/@vite/client:1034
+[90639211ms] [ERROR] WebSocket connection to 'ws://127.0.0.1:5173/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://127.0.0.1:5173/@vite/client:1034
+[90651567ms] [ERROR] WebSocket connection to 'ws://127.0.0.1:5173/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://127.0.0.1:5173/@vite/client:1034
+[90663841ms] [ERROR] WebSocket connection to 'ws://127.0.0.1:5173/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://127.0.0.1:5173/@vite/client:1034
+[90676165ms] [ERROR] WebSocket connection to 'ws://127.0.0.1:5173/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://127.0.0.1:5173/@vite/client:1034
+[90688525ms] [ERROR] WebSocket connection to 'ws://127.0.0.1:5173/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://127.0.0.1:5173/@vite/client:1034
+[90700824ms] [ERROR] WebSocket connection to 'ws://127.0.0.1:5173/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://127.0.0.1:5173/@vite/client:1034
+[90713137ms] [ERROR] WebSocket connection to 'ws://127.0.0.1:5173/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://127.0.0.1:5173/@vite/client:1034
+[90725467ms] [ERROR] WebSocket connection to 'ws://127.0.0.1:5173/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://127.0.0.1:5173/@vite/client:1034
+[90737798ms] [ERROR] WebSocket connection to 'ws://127.0.0.1:5173/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://127.0.0.1:5173/@vite/client:1034
+[90750112ms] [ERROR] WebSocket connection to 'ws://127.0.0.1:5173/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://127.0.0.1:5173/@vite/client:1034
+[90764501ms] [ERROR] WebSocket connection to 'ws://127.0.0.1:5173/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://127.0.0.1:5173/@vite/client:1034
+[90778812ms] [ERROR] WebSocket connection to 'ws://127.0.0.1:5173/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://127.0.0.1:5173/@vite/client:1034
+[90791127ms] [ERROR] WebSocket connection to 'ws://127.0.0.1:5173/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://127.0.0.1:5173/@vite/client:1034
+[90803447ms] [ERROR] WebSocket connection to 'ws://127.0.0.1:5173/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://127.0.0.1:5173/@vite/client:1034
+[90815741ms] [ERROR] WebSocket connection to 'ws://127.0.0.1:5173/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://127.0.0.1:5173/@vite/client:1034
+[90828055ms] [ERROR] WebSocket connection to 'ws://127.0.0.1:5173/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://127.0.0.1:5173/@vite/client:1034
+[90840383ms] [ERROR] WebSocket connection to 'ws://127.0.0.1:5173/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://127.0.0.1:5173/@vite/client:1034
+[90852698ms] [ERROR] WebSocket connection to 'ws://127.0.0.1:5173/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://127.0.0.1:5173/@vite/client:1034
+[90865047ms] [ERROR] WebSocket connection to 'ws://127.0.0.1:5173/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://127.0.0.1:5173/@vite/client:1034
+[90877362ms] [ERROR] WebSocket connection to 'ws://127.0.0.1:5173/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://127.0.0.1:5173/@vite/client:1034
+[90889685ms] [ERROR] WebSocket connection to 'ws://127.0.0.1:5173/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://127.0.0.1:5173/@vite/client:1034
+[90902030ms] [ERROR] WebSocket connection to 'ws://127.0.0.1:5173/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://127.0.0.1:5173/@vite/client:1034
+[90914375ms] [ERROR] WebSocket connection to 'ws://127.0.0.1:5173/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://127.0.0.1:5173/@vite/client:1034
+[90926746ms] [ERROR] WebSocket connection to 'ws://127.0.0.1:5173/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://127.0.0.1:5173/@vite/client:1034
+[90939114ms] [ERROR] WebSocket connection to 'ws://127.0.0.1:5173/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://127.0.0.1:5173/@vite/client:1034
+[90951404ms] [ERROR] WebSocket connection to 'ws://127.0.0.1:5173/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://127.0.0.1:5173/@vite/client:1034
+[90963736ms] [ERROR] WebSocket connection to 'ws://127.0.0.1:5173/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://127.0.0.1:5173/@vite/client:1034
+[90974021ms] [ERROR] WebSocket connection to 'ws://127.0.0.1:5173/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://127.0.0.1:5173/@vite/client:1034
+[90988397ms] [ERROR] WebSocket connection to 'ws://127.0.0.1:5173/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://127.0.0.1:5173/@vite/client:1034
+[91000755ms] [ERROR] WebSocket connection to 'ws://127.0.0.1:5173/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://127.0.0.1:5173/@vite/client:1034
+[91013083ms] [ERROR] WebSocket connection to 'ws://127.0.0.1:5173/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://127.0.0.1:5173/@vite/client:1034
+[91025447ms] [ERROR] WebSocket connection to 'ws://127.0.0.1:5173/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://127.0.0.1:5173/@vite/client:1034
+[91037784ms] [ERROR] WebSocket connection to 'ws://127.0.0.1:5173/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://127.0.0.1:5173/@vite/client:1034
+[91050117ms] [ERROR] WebSocket connection to 'ws://127.0.0.1:5173/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://127.0.0.1:5173/@vite/client:1034
+[91062456ms] [ERROR] WebSocket connection to 'ws://127.0.0.1:5173/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://127.0.0.1:5173/@vite/client:1034
+[91074767ms] [ERROR] WebSocket connection to 'ws://127.0.0.1:5173/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://127.0.0.1:5173/@vite/client:1034
+[91087093ms] [ERROR] WebSocket connection to 'ws://127.0.0.1:5173/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://127.0.0.1:5173/@vite/client:1034
+[91099427ms] [ERROR] WebSocket connection to 'ws://127.0.0.1:5173/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://127.0.0.1:5173/@vite/client:1034
+[91113820ms] [ERROR] WebSocket connection to 'ws://127.0.0.1:5173/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://127.0.0.1:5173/@vite/client:1034
+[91126168ms] [ERROR] WebSocket connection to 'ws://127.0.0.1:5173/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://127.0.0.1:5173/@vite/client:1034
+[91136437ms] [ERROR] WebSocket connection to 'ws://127.0.0.1:5173/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://127.0.0.1:5173/@vite/client:1034
+[91148796ms] [ERROR] WebSocket connection to 'ws://127.0.0.1:5173/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://127.0.0.1:5173/@vite/client:1034
+[91161146ms] [ERROR] WebSocket connection to 'ws://127.0.0.1:5173/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://127.0.0.1:5173/@vite/client:1034
+[91173488ms] [ERROR] WebSocket connection to 'ws://127.0.0.1:5173/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://127.0.0.1:5173/@vite/client:1034
+[91185849ms] [ERROR] WebSocket connection to 'ws://127.0.0.1:5173/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://127.0.0.1:5173/@vite/client:1034
+[91198197ms] [ERROR] WebSocket connection to 'ws://127.0.0.1:5173/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://127.0.0.1:5173/@vite/client:1034
+[91210566ms] [ERROR] WebSocket connection to 'ws://127.0.0.1:5173/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://127.0.0.1:5173/@vite/client:1034
+[91224993ms] [ERROR] WebSocket connection to 'ws://127.0.0.1:5173/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://127.0.0.1:5173/@vite/client:1034
+[91237341ms] [ERROR] WebSocket connection to 'ws://127.0.0.1:5173/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://127.0.0.1:5173/@vite/client:1034
+[91251746ms] [ERROR] WebSocket connection to 'ws://127.0.0.1:5173/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://127.0.0.1:5173/@vite/client:1034
+[91264055ms] [ERROR] WebSocket connection to 'ws://127.0.0.1:5173/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://127.0.0.1:5173/@vite/client:1034
+[91276357ms] [ERROR] WebSocket connection to 'ws://127.0.0.1:5173/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://127.0.0.1:5173/@vite/client:1034
+[91288747ms] [ERROR] WebSocket connection to 'ws://127.0.0.1:5173/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://127.0.0.1:5173/@vite/client:1034
+[91301080ms] [ERROR] WebSocket connection to 'ws://127.0.0.1:5173/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://127.0.0.1:5173/@vite/client:1034
+[91315486ms] [ERROR] WebSocket connection to 'ws://127.0.0.1:5173/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://127.0.0.1:5173/@vite/client:1034
+[91327803ms] [ERROR] WebSocket connection to 'ws://127.0.0.1:5173/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://127.0.0.1:5173/@vite/client:1034
+[91340100ms] [ERROR] WebSocket connection to 'ws://127.0.0.1:5173/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://127.0.0.1:5173/@vite/client:1034
+[92159682ms] [LOG] [vite] server connection lost. Polling for restart... @ http://127.0.0.1:5173/@vite/client:963
+[92270446ms] [LOG] [vite] server connection lost. Polling for restart... @ http://127.0.0.1:5173/@vite/client:963
+[92274540ms] [ERROR] WebSocket connection to 'ws://127.0.0.1:5173/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://127.0.0.1:5173/@vite/client:1034
+[92286916ms] [ERROR] WebSocket connection to 'ws://127.0.0.1:5173/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://127.0.0.1:5173/@vite/client:1034
+[92299233ms] [ERROR] WebSocket connection to 'ws://127.0.0.1:5173/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://127.0.0.1:5173/@vite/client:1034
+[92903047ms] [LOG] [vite] server connection lost. Polling for restart... @ http://127.0.0.1:5173/@vite/client:963
+[92907127ms] [ERROR] WebSocket connection to 'ws://127.0.0.1:5173/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://127.0.0.1:5173/@vite/client:1034
+[92919472ms] [ERROR] WebSocket connection to 'ws://127.0.0.1:5173/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://127.0.0.1:5173/@vite/client:1034
+[92931779ms] [ERROR] WebSocket connection to 'ws://127.0.0.1:5173/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://127.0.0.1:5173/@vite/client:1034
+[92944113ms] [ERROR] WebSocket connection to 'ws://127.0.0.1:5173/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://127.0.0.1:5173/@vite/client:1034
+[92956458ms] [ERROR] WebSocket connection to 'ws://127.0.0.1:5173/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://127.0.0.1:5173/@vite/client:1034
+[92968784ms] [ERROR] WebSocket connection to 'ws://127.0.0.1:5173/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://127.0.0.1:5173/@vite/client:1034
+[92981117ms] [ERROR] WebSocket connection to 'ws://127.0.0.1:5173/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://127.0.0.1:5173/@vite/client:1034
+[92993485ms] [ERROR] WebSocket connection to 'ws://127.0.0.1:5173/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://127.0.0.1:5173/@vite/client:1034
+[93005830ms] [ERROR] WebSocket connection to 'ws://127.0.0.1:5173/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://127.0.0.1:5173/@vite/client:1034
+[93018182ms] [ERROR] WebSocket connection to 'ws://127.0.0.1:5173/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://127.0.0.1:5173/@vite/client:1034
+[93030490ms] [ERROR] WebSocket connection to 'ws://127.0.0.1:5173/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://127.0.0.1:5173/@vite/client:1034
+[93042827ms] [ERROR] WebSocket connection to 'ws://127.0.0.1:5173/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://127.0.0.1:5173/@vite/client:1034
+[93055174ms] [ERROR] WebSocket connection to 'ws://127.0.0.1:5173/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://127.0.0.1:5173/@vite/client:1034
+[93067521ms] [ERROR] WebSocket connection to 'ws://127.0.0.1:5173/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://127.0.0.1:5173/@vite/client:1034
+[93079858ms] [ERROR] WebSocket connection to 'ws://127.0.0.1:5173/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://127.0.0.1:5173/@vite/client:1034
+[93092220ms] [ERROR] WebSocket connection to 'ws://127.0.0.1:5173/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://127.0.0.1:5173/@vite/client:1034
+[93106587ms] [ERROR] WebSocket connection to 'ws://127.0.0.1:5173/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://127.0.0.1:5173/@vite/client:1034
+[93120975ms] [ERROR] WebSocket connection to 'ws://127.0.0.1:5173/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://127.0.0.1:5173/@vite/client:1034
+[93133334ms] [ERROR] WebSocket connection to 'ws://127.0.0.1:5173/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://127.0.0.1:5173/@vite/client:1034
+[93145663ms] [ERROR] WebSocket connection to 'ws://127.0.0.1:5173/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://127.0.0.1:5173/@vite/client:1034
+[93155961ms] [ERROR] WebSocket connection to 'ws://127.0.0.1:5173/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://127.0.0.1:5173/@vite/client:1034
+[93168249ms] [ERROR] WebSocket connection to 'ws://127.0.0.1:5173/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://127.0.0.1:5173/@vite/client:1034
+[93180600ms] [ERROR] WebSocket connection to 'ws://127.0.0.1:5173/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://127.0.0.1:5173/@vite/client:1034
+[93192937ms] [ERROR] WebSocket connection to 'ws://127.0.0.1:5173/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://127.0.0.1:5173/@vite/client:1034
+[93205247ms] [ERROR] WebSocket connection to 'ws://127.0.0.1:5173/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://127.0.0.1:5173/@vite/client:1034
+[93217553ms] [ERROR] WebSocket connection to 'ws://127.0.0.1:5173/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://127.0.0.1:5173/@vite/client:1034
+[103800517ms] [LOG] [vite] server connection lost. Polling for restart... @ http://127.0.0.1:5175/@vite/client:963
+[103802558ms] [ERROR] WebSocket connection to 'ws://127.0.0.1:5175/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://127.0.0.1:5175/@vite/client:1034

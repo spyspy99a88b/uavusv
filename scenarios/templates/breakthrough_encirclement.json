@@ -1,0 +1,63 @@
+{
+  "scenario": {
+    "id": "breakthrough_encirclement",
+    "name": "目标突防围捕",
+    "description": "目标从封控线南侧近距突防，三艇快速形成半包围并以无人机补测修正攻击解。",
+    "strategy": "breakthrough_encirclement"
+  },
+  "area": {
+    "width_km": 80,
+    "height_km": 80,
+    "blockade_line_y_m": 40000,
+    "blockade_line_lat": 23.80
+  },
+  "detect_usv": {
+    "initial_positions_normalized": null,
+    "count": 2,
+    "initial_positions_m": [[26000, 44000], [54000, 44000]],
+    "patrol_segments_m": [
+      [[16000, 44000], [36000, 44000]],
+      [[44000, 44000], [64000, 44000]]
+    ],
+    "patrol_mode": "line",
+    "contact_formation": "breakthrough_half_encirclement",
+    "sonar_speed_kn": 6
+  },
+  "attack_usv": {
+    "initial_position_normalized": null,
+    "initial_position_m": [40000, 60000],
+    "standby_area_m": {
+      "x": [32000, 48000],
+      "y": [56000, 66000]
+    },
+    "activation_condition": "confirmed"
+  },
+  "submarine": {
+    "initial_position_normalized": null,
+    "x_range_m": [30000, 50000],
+    "y_range_m": [25000, 35000],
+    "heading_deg": [350, 10],
+    "speed_kn": [6, 6],
+    "escape_mode": false,
+    "maneuver": {
+      "maxTurnDeg": 5,
+      "intervalSRange": [180, 320]
+    }
+  },
+  "fusion": {
+    "confirmation_confidence_threshold": 0.50,
+    "tracking_confidence_threshold": 0.50,
+    "attack_solution_confidence_threshold": 0.50,
+    "max_position_error_for_attack_m": 900
+  },
+  "attack_solution": {
+    "attack_confidence_threshold": 0.50,
+    "max_position_error_for_attack_m": 900
+  },
+  "sweep": {
+    "coarse_sweep_area_radius_m": 3500,
+    "fine_sweep_area_radius_m": 1200,
+    "supplement_sweep_area_radius_m": 2600,
+    "supplement_line_spacing_m": 420
+  }
+}

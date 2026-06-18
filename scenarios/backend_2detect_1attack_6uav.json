@@ -1,0 +1,54 @@
+{
+  "seed": 20260614,
+  "duration_s": 7200,
+  "step_s": 5,
+  "coordinate_bounds": [-3.3, 3.3],
+  "initial_positions": {
+    "submarine": [1.5, 2.0],
+    "attack": [0.0, -3.0]
+  },
+  "detect_initial_random": {
+    "x_range": [-2.0, 2.0],
+    "detect_1_y": -1.0,
+    "detect_2_y": -2.0
+  },
+  "speeds_per_s": {
+    "submarine": 0.00042,
+    "detect": 0.00055,
+    "attack": 0.0008,
+    "uav": 0.00135
+  },
+  "search": {
+    "x_min": -2.0,
+    "x_max": 2.0,
+    "y_min": -2.35,
+    "y_max": 2.25,
+    "uav_ingress_start_x": -1.65,
+    "uav_ingress_end_x": -0.35,
+    "uav_target_y_min": -0.65,
+    "uav_target_y_max": 1.75,
+    "detect_patrol_x_min": -2.0,
+    "detect_patrol_x_max": 2.0,
+    "detect_zigzag_half_height": 0.24,
+    "detect_zigzag_columns": 11,
+    "uav_zigzag_columns": 13,
+    "uav_lane_half_width": 0.18,
+    "detect_radius": 0.48,
+    "uav_radius": 0.32,
+    "contact_probability": 0.82,
+    "contact_error": 0.07
+  },
+  "submarine_evasion": {
+    "breakthrough_target": [0.0, -3.2],
+    "initial_heading_deg": 254,
+    "turn_interval_s": [140, 300],
+    "max_turn_deg": 24,
+    "breakthrough_steering": 0.16,
+    "boundary_margin": 0.12
+  },
+  "suspected_area": {
+    "base_radius": 0.09,
+    "max_radius": 1.1,
+    "age_growth_factor": 1.25
+  }
+}

@@ -1,0 +1,203 @@
+{
+  "seed": 20260612,
+  "coordinate_mode": "geodetic",
+  "area": {
+    "name": "西太平洋虚拟外海训练区",
+    "center": { "lat": 23.80, "lon": 122.257278 },
+    "width_km": 80,
+    "height_km": 80,
+    "bounds": {
+      "south": 23.44,
+      "west": 121.867278,
+      "north": 24.16,
+      "east": 122.647278
+    },
+    "water_bounds": {
+      "south": 23.38,
+      "west": 121.807278,
+      "north": 24.22,
+      "east": 122.747278
+    },
+    "blockade_line_lat": 23.75
+  },
+  "detect_usv": {
+    "count": 2,
+    "initial_positions_normalized": [[-0.28, -0.25], [0.28, -0.25]],
+    "initial_distance_m": [23000, 30000],
+    "search_circle_radius_m": 9000,
+    "search_circle_period_s": 10800,
+    "default_speed_kn": 10,
+    "sonar_speed_kn": 6,
+    "max_speed_kn": 18,
+    "speed_kn": [10, 10],
+    "role": "search_track_encircle"
+  },
+  "attack_usv": {
+    "initial_position_normalized": [1.00, 1.00],
+    "initial_distance_m": [18000, 26000],
+    "default_speed_kn": 18,
+    "sonar_speed_kn": 6,
+    "max_speed_kn": 28,
+    "speed_kn": [18, 18],
+    "role": "standby_uav_support_attack"
+  },
+  "submarine": {
+    "initial_position_normalized": [0.00, -1.00],
+    "speed_kn": [6, 6],
+    "heading_deg": [350, 10],
+    "role": "northbound_penetration_and_evasion",
+    "escape_mode": true,
+    "escape_speed_kn": 6,
+    "evasion_probability": 0.25,
+    "stealth": 0.66,
+    "maneuver": {
+      "evasiveTurnDeg": 36,
+      "evasiveIntervalSRange": [80, 180],
+      "maxTurnDeg": 12,
+      "intervalSRange": [150, 300],
+      "speedMpsRange": [3.0867, 3.0867]
+    }
+  },
+  "sonar": {
+    "coarse_towed_array": {
+      "max_detection_range_m": 15000,
+      "effective_detection_range_m": 10000,
+      "stable_tracking_range_m": 8000,
+      "bearing_error_deg": 5,
+      "range_error_m": 800,
+      "detection_probability": 0.58,
+      "tracking_probability": 0.68
+    },
+    "fine_towed_array": {
+      "max_detection_range_m": 22000,
+      "effective_detection_range_m": 16000,
+      "stable_tracking_range_m": 10000,
+      "bearing_error_deg": 2,
+      "range_error_m": 350,
+      "detection_probability": 0.58,
+      "tracking_probability": 0.82
+    }
+  },
+  "uav": {
+    "number": 4,
+    "first_wave_number": 4,
+    "platform_loadouts": {
+      "detect_boat_1": { "type": "medium", "count": 2 },
+      "detect_boat_2": { "type": "small", "count": 1 },
+      "attack_boat": { "type": "small", "count": 1 }
+    },
+    "shore_support_count": 0,
+    "launch_duration_sec": 20,
+    "landing_duration_sec": 30,
+    "legs": 7,
+    "types": {
+      "small": {
+        "label": "小型一次性磁探无人机",
+        "recoverable": false,
+        "cruise_speed_mps": 35,
+        "sweep_speed_mps": 22,
+        "altitude_m": 100,
+        "max_flight_time_sec": 1800,
+        "max_magnetic_work_time_sec": 800,
+        "sensor_radius_m": 650,
+        "strong_anomaly_radius_m": 250,
+        "communication_range_m": 30000
+      },
+      "medium": {
+        "label": "中型可回收多旋翼无人机",
+        "recoverable": true,
+        "cruise_speed_mps": 25,
+        "sweep_speed_mps": 15,
+        "altitude_m": 80,
+        "max_flight_time_sec": 4800,
+        "max_magnetic_work_time_sec": 1800,
+        "sensor_radius_m": 550,
+        "strong_anomaly_radius_m": 220,
+        "communication_range_m": 20000,
+        "charge_time_sec": 1800
+      },
+      "large": {
+        "label": "大型岸基固定翼支援无人机",
+        "recoverable": true,
+        "cruise_speed_mps": 55,
+        "sweep_speed_mps": 45,
+        "altitude_m": 300,
+        "max_flight_time_sec": 10800,
+        "max_magnetic_work_time_sec": 7200,
+        "sensor_radius_m": 900,
+        "strong_anomaly_radius_m": 300,
+        "communication_range_m": 150000,
+        "charge_time_sec": 3600
+      }
+    }
+  },
+  "sweep": {
+    "coarse_sweep_area_radius_m": 4500,
+    "coarse_line_spacing_m": 900,
+    "fine_sweep_area_radius_m": 1400,
+    "fine_line_spacing_m": 350,
+    "supplement_sweep_area_radius_m": 2200,
+    "supplement_line_spacing_m": 500,
+    "sweep_pattern_type": "parallel_lines"
+  },
+  "cooperative_search": {
+    "baseRadiusM": 1200,
+    "maxRadiusM": 12000,
+    "minimumEscapeSpeedMps": 2.5,
+    "maneuverGrowthMps": 2.0,
+    "predictionFactor": 0.75,
+    "confidencePenaltyM": 1800,
+    "confidenceHalfLifeS": 300,
+    "contactFreshnessS": 120,
+    "replanIntervalS": 240,
+    "usvLineSpacingM": 900,
+    "usvSeparationM": 1800,
+    "minimumUsvSeparationM": 900,
+    "arrivalToleranceM": 450,
+    "uavLeadDistanceM": 2500,
+    "confirmationPattern": "expanding_square",
+    "confirmationRadiusM": 900,
+    "confirmationResponseRadiusM": 45000,
+    "confirmationHoldS": 1500
+  },
+  "magnetic": {
+    "effective_detection_radius_m": 650,
+    "strong_anomaly_radius_m": 250,
+    "noise_std_nT": 3,
+    "anomaly_threshold_nT": 8,
+    "strong_anomaly_threshold_nT": 20,
+    "false_alarm_probability": 0.05,
+    "miss_detection_probability": 0.12
+  },
+  "fusion": {
+    "confirmation_confidence_threshold": 0.8,
+    "tracking_confidence_threshold": 0.65,
+    "attack_solution_confidence_threshold": 0.85,
+    "initial_probability_area_radius_m": 5000,
+    "confirmed_probability_area_radius_m": 800,
+    "max_position_error_for_confirmation_m": 800,
+    "max_position_error_for_attack_m": 500,
+    "reacquireRadiusM": 4200
+  },
+  "attack_solution": {
+    "attack_solution_range_m": 8000,
+    "recommended_attack_distance_m": 6000,
+    "max_position_error_for_attack_m": 500,
+    "attack_confidence_threshold": 0.85
+  },
+  "mission": {
+    "max_mission_time_sec": 10800,
+    "required_tracking_time_sec": 300,
+    "max_tracking_loss_sec": 300,
+    "min_valid_anomaly_points": 1
+  },
+  "simulation": {
+    "stepS": 40,
+    "maxTimeS": 10800,
+    "pushIntervalS": 0.18,
+    "fastPushIntervalS": 0.01,
+    "uavPushIntervalS": 0.06,
+    "attackPushIntervalS": 0.35,
+    "realtime": false
+  }
+}

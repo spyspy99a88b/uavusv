@@ -1,0 +1,2086 @@
+- main [ref=e3]:
+  - generic [ref=e6]:
+    - generic:
+      - generic:
+        - img
+      - generic [ref=e2061]:
+        - button "探潜艇1" [ref=e2062] [cursor=pointer]:
+          - generic [ref=e2064]: 探潜艇1
+        - button "探潜艇2" [ref=e2065] [cursor=pointer]:
+          - generic [ref=e2067]: 探潜艇2
+        - button "探潜艇3" [ref=e2068] [cursor=pointer]:
+          - generic [ref=e2070]: 探潜艇3
+        - button "攻潜艇" [ref=e2071] [cursor=pointer]:
+          - generic [ref=e2073]: 攻潜艇
+        - button "无人机1-1" [ref=e2074] [cursor=pointer]:
+          - generic [ref=e2076]: 无人机1-1
+        - button "无人机1-2" [ref=e2077] [cursor=pointer]:
+          - generic [ref=e2079]: 无人机1-2
+        - button "无人机1-3" [ref=e2080] [cursor=pointer]:
+          - generic [ref=e2082]: 无人机1-3
+        - button "无人机2-1" [ref=e2083] [cursor=pointer]:
+          - generic [ref=e2085]: 无人机2-1
+        - button "无人机2-2" [ref=e2086] [cursor=pointer]:
+          - generic [ref=e2088]: 无人机2-2
+        - button "敌方潜艇" [ref=e2089] [cursor=pointer]:
+          - generic [ref=e2091]: 敌方潜艇
+        - button "估计目标" [ref=e2092] [cursor=pointer]:
+          - generic [ref=e2094]: 估计目标
+      - generic:
+        - img
+      - generic:
+        - img
+    - generic [ref=e9]:
+      - button "Zoom in" [ref=e10] [cursor=pointer]: +
+      - button "Zoom out" [ref=e11] [cursor=pointer]: −
+  - complementary [ref=e12]:
+    - generic [ref=e13]:
+      - generic [ref=e14]:
+        - generic [ref=e15]:
+          - paragraph [ref=e16]: 任务控制台
+          - heading "艇机协同反潜推演" [level=2] [ref=e17]
+        - generic [ref=e18]: 已连接
+      - generic [ref=e19]:
+        - generic [ref=e20]:
+          - generic [ref=e21]: 仿真时间
+          - strong [ref=e22]: 1640 s
+        - generic [ref=e23]:
+          - generic [ref=e24]: 推进步长
+          - strong [ref=e25]: 40 s
+        - generic [ref=e26]:
+          - generic [ref=e27]: 任务时长
+          - strong [ref=e28]: 10800 s
+        - generic [ref=e29]:
+          - generic [ref=e30]: 状态帧
+          - strong [ref=e31]: 5353756c
+      - generic [ref=e32]:
+        - button "开始仿真" [disabled] [ref=e33]
+        - button "一键重启" [ref=e34] [cursor=pointer]
+        - button "停止" [ref=e35] [cursor=pointer]
+      - group [ref=e36]:
+        - generic "艇 探潜艇编队 · 3 艘 封控巡逻 · 每艇 3 架一次性磁探无人机" [ref=e37] [cursor=pointer]:
+          - generic [ref=e38]: 艇
+          - generic [ref=e39]:
+            - generic [ref=e40]: 探潜艇编队 · 3 艘
+            - generic [ref=e41]: 封控巡逻 · 每艇 3 架一次性磁探无人机
+        - generic [ref=e42]:
+          - generic [ref=e43]:
+            - text: 编队航速 kn
+            - spinbutton "编队航速 kn" [disabled] [ref=e44]: "10"
+          - generic [ref=e45]:
+            - text: 单艇无人机
+            - spinbutton "单艇无人机" [disabled] [ref=e46]: "3"
+      - group [ref=e47]:
+        - generic "艇 攻潜艇 · 1 艘 右上角外侧待机 · 首次声纳接触后行动" [ref=e48] [cursor=pointer]:
+          - generic [ref=e49]: 艇
+          - generic [ref=e50]:
+            - generic [ref=e51]: 攻潜艇 · 1 艘
+            - generic [ref=e52]: 右上角外侧待机 · 首次声纳接触后行动
+        - generic [ref=e53]:
+          - generic [ref=e54]:
+            - text: 航速 kn
+            - spinbutton "航速 kn" [disabled] [ref=e55]: "18"
+          - generic [ref=e56]:
+            - text: 攻击距离 km
+            - spinbutton "攻击距离 km" [disabled] [ref=e57]: "8"
+          - generic [ref=e58]:
+            - text: 占位距离 km
+            - spinbutton "占位距离 km" [disabled] [ref=e59]: "6"
+          - generic [ref=e60]:
+            - text: 可回收无人机
+            - spinbutton "可回收无人机" [disabled] [ref=e61]: "3"
+          - generic [ref=e62]:
+            - text: 攻击误差上限 m
+            - spinbutton "攻击误差上限 m" [disabled] [ref=e63]: "150"
+          - generic [ref=e64]:
+            - text: 攻击置信度
+            - spinbutton "攻击置信度" [disabled] [ref=e65]: "0.85"
+      - group [ref=e66]:
+        - generic "潜 目标潜艇 6 kn 逃逸、随机规避机动" [ref=e67] [cursor=pointer]:
+          - generic [ref=e68]: 潜
+          - generic [ref=e69]:
+            - generic [ref=e70]: 目标潜艇
+            - generic [ref=e71]: 6 kn 逃逸、随机规避机动
+      - group [ref=e72]:
+        - generic "机 无人机装备参数 探潜艇各 3 架一次性，攻潜艇 3 架可回收" [ref=e73] [cursor=pointer]:
+          - generic [ref=e74]: 机
+          - generic [ref=e75]:
+            - generic [ref=e76]: 无人机装备参数
+            - generic [ref=e77]: 探潜艇各 3 架一次性，攻潜艇 3 架可回收
+        - generic [ref=e78]:
+          - generic [ref=e79]: 一次性 3 × 3
+          - generic [ref=e80]: 可回收 1 × 3
+          - strong [ref=e81]: 共 12 架
+        - generic [ref=e82]:
+          - article [ref=e83]:
+            - generic [ref=e84]: 小型一次性无人机
+            - generic [ref=e85]:
+              - text: 探测半径 m
+              - spinbutton "探测半径 m" [disabled] [ref=e86]: "650"
+            - generic [ref=e87]:
+              - text: 巡航 m/s
+              - spinbutton "巡航 m/s" [disabled] [ref=e88]: "18"
+            - generic [ref=e89]:
+              - text: 扫掠 m/s
+              - spinbutton "扫掠 m/s" [disabled] [ref=e90]: "12"
+            - generic [ref=e91]:
+              - text: 航时 s
+              - spinbutton "航时 s" [disabled] [ref=e92]: "1200"
+            - generic [ref=e93]:
+              - text: 磁探 s
+              - spinbutton "磁探 s" [disabled] [ref=e94]: "800"
+          - article [ref=e95]:
+            - generic [ref=e96]: 中型可回收无人机
+            - generic [ref=e97]:
+              - text: 探测半径 m
+              - spinbutton "探测半径 m" [disabled] [ref=e98]: "550"
+            - generic [ref=e99]:
+              - text: 巡航 m/s
+              - spinbutton "巡航 m/s" [disabled] [ref=e100]: "10"
+            - generic [ref=e101]:
+              - text: 扫掠 m/s
+              - spinbutton "扫掠 m/s" [disabled] [ref=e102]: "7"
+            - generic [ref=e103]:
+              - text: 航时 s
+              - spinbutton "航时 s" [disabled] [ref=e104]: "2400"
+            - generic [ref=e105]:
+              - text: 磁探 s
+              - spinbutton "磁探 s" [disabled] [ref=e106]: "1800"
+        - generic [ref=e107]:
+          - generic [ref=e108]:
+            - text: 磁探半径 m
+            - spinbutton "磁探半径 m" [disabled] [ref=e109]: "650"
+          - generic [ref=e110]:
+            - text: 强异常半径 m
+            - spinbutton "强异常半径 m" [disabled] [ref=e111]: "250"
+          - generic [ref=e112]:
+            - text: 异常阈值 nT
+            - spinbutton "异常阈值 nT" [disabled] [ref=e113]: "8"
+          - generic [ref=e114]:
+            - text: 虚警概率
+            - spinbutton "虚警概率" [disabled] [ref=e115]: "0.05"
+      - group [ref=e116]:
+        - generic "参 仿真与判定 步长、时长、确潜与跟踪阈值" [ref=e117] [cursor=pointer]:
+          - generic [ref=e118]: 参
+          - generic [ref=e119]:
+            - generic [ref=e120]: 仿真与判定
+            - generic [ref=e121]: 步长、时长、确潜与跟踪阈值
+    - generic [ref=e122]:
+      - heading "艇机协同反潜推演" [level=1] [ref=e125]
+      - generic [ref=e126]:
+        - generic [ref=e127]:
+          - term [ref=e128]: 仿真时间
+          - definition [ref=e129]: 27分20秒
+        - generic [ref=e130]:
+          - term [ref=e131]: 任务阶段
+          - definition [ref=e132]: SUPPLEMENT_SWEEP
+        - generic [ref=e133]:
+          - term [ref=e134]: 声纳接触
+          - definition [ref=e135]: "1"
+        - generic [ref=e136]:
+          - term [ref=e137]: 磁异常点
+          - definition [ref=e138]: "0"
+        - generic [ref=e139]:
+          - term [ref=e140]: 概率区半径
+          - definition [ref=e141]: 650 m
+        - generic [ref=e142]:
+          - term [ref=e143]: 无人机资源
+          - definition [ref=e144]: 5 任务 / 0 充电 / 0 消耗 / 7 待命
+        - generic [ref=e145]:
+          - term [ref=e146]: 水面编队
+          - definition [ref=e147]: 3 探潜 + 1 攻潜
+    - heading "跟踪置信度" [level=2] [ref=e149]
+    - generic [ref=e151]:
+      - heading "效能评估" [level=2] [ref=e152]
+      - generic [ref=e153]:
+        - generic [ref=e154]:
+          - term [ref=e155]: 探测成功率
+          - definition [ref=e156]: 100%
+        - generic [ref=e157]:
+          - term [ref=e158]: 确潜成功率
+          - definition [ref=e159]: 0%
+        - generic [ref=e160]:
+          - term [ref=e161]: 跟踪保持率
+          - definition [ref=e162]: 0%
+        - generic [ref=e163]:
+          - term [ref=e164]: 攻击解生成率
+          - definition [ref=e165]: 0%
+        - generic [ref=e166]:
+          - term [ref=e167]: 打击成功率
+          - definition [ref=e168]: 0%
+        - generic [ref=e169]:
+          - term [ref=e170]: 任务成功率
+          - definition [ref=e171]: 0%
+        - generic [ref=e172]:
+          - term [ref=e173]: 发现时间
+          - definition [ref=e174]: 1200 s
+        - generic [ref=e175]:
+          - term [ref=e176]: 确潜时间
+          - definition [ref=e177]: "--"
+        - generic [ref=e178]:
+          - term [ref=e179]: 打击时间
+          - definition [ref=e180]: "--"
+        - generic [ref=e181]:
+          - term [ref=e182]: 估计置信度
+          - definition [ref=e183]: 50%
+        - generic [ref=e184]:
+          - term [ref=e185]: 估计航向
+          - definition [ref=e186]: 302.4°
+        - generic [ref=e187]:
+          - term [ref=e188]: 估计航速
+          - definition [ref=e189]: 1.7 kn
+        - generic [ref=e190]:
+          - term [ref=e191]: 位置误差
+          - definition [ref=e192]: 703.4 m
+    - generic [ref=e193]:
+      - generic [ref=e194]:
+        - heading "仿真记录" [level=2] [ref=e195]
+        - button "刷新" [ref=e196] [cursor=pointer]
+      - article [ref=e198]:
+        - generic [ref=e199]:
+          - strong [ref=e200]: Run d5bbff42
+          - generic [ref=e201]: 2026-06-12T08:44:07+08:00
+        - generic [ref=e202]:
+          - generic [ref=e203]:
+            - term [ref=e204]: 成功
+            - definition [ref=e205]: 否
+          - generic [ref=e206]:
+            - term [ref=e207]: 确潜
+            - definition [ref=e208]: 0%
+          - generic [ref=e209]:
+            - term [ref=e210]: 打击
+            - definition [ref=e211]: 0%
+        - paragraph [ref=e212]: auto saved
+        - group [ref=e213]:
+          - generic "参数" [ref=e214]
+        - generic [ref=e215]:
+          - button "查看" [ref=e216] [cursor=pointer]
+          - button "编辑" [ref=e217] [cursor=pointer]
+          - button "删除" [ref=e218] [cursor=pointer]
+      - article [ref=e219]:
+        - generic [ref=e220]:
+          - strong [ref=e221]: Run 0a126424
+          - generic [ref=e222]: 2026-06-12T08:43:42+08:00
+        - generic [ref=e223]:
+          - generic [ref=e224]:
+            - term [ref=e225]: 成功
+            - definition [ref=e226]: 否
+          - generic [ref=e227]:
+            - term [ref=e228]: 确潜
+            - definition [ref=e229]: 0%
+          - generic [ref=e230]:
+            - term [ref=e231]: 打击
+            - definition [ref=e232]: 0%
+        - paragraph [ref=e233]: auto saved
+        - group [ref=e234]:
+          - generic "参数" [ref=e235]
+        - generic [ref=e236]:
+          - button "查看" [ref=e237] [cursor=pointer]
+          - button "编辑" [ref=e238] [cursor=pointer]
+          - button "删除" [ref=e239] [cursor=pointer]
+      - article [ref=e240]:
+        - generic [ref=e241]:
+          - strong [ref=e242]: Run 110b8382
+          - generic [ref=e243]: 2026-06-12T08:43:11+08:00
+        - generic [ref=e244]:
+          - generic [ref=e245]:
+            - term [ref=e246]: 成功
+            - definition [ref=e247]: 否
+          - generic [ref=e248]:
+            - term [ref=e249]: 确潜
+            - definition [ref=e250]: 0%
+          - generic [ref=e251]:
+            - term [ref=e252]: 打击
+            - definition [ref=e253]: 0%
+        - paragraph [ref=e254]: auto saved
+        - group [ref=e255]:
+          - generic "参数" [ref=e256]
+        - generic [ref=e257]:
+          - button "查看" [ref=e258] [cursor=pointer]
+          - button "编辑" [ref=e259] [cursor=pointer]
+          - button "删除" [ref=e260] [cursor=pointer]
+      - article [ref=e261]:
+        - generic [ref=e262]:
+          - strong [ref=e263]: Run c62e8992
+          - generic [ref=e264]: 2026-06-12T07:39:17+08:00
+        - generic [ref=e265]:
+          - generic [ref=e266]:
+            - term [ref=e267]: 成功
+            - definition [ref=e268]: 否
+          - generic [ref=e269]:
+            - term [ref=e270]: 确潜
+            - definition [ref=e271]: 0%
+          - generic [ref=e272]:
+            - term [ref=e273]: 打击
+            - definition [ref=e274]: 0%
+        - paragraph [ref=e275]: auto saved
+        - group [ref=e276]:
+          - generic "参数" [ref=e277]
+        - generic [ref=e278]:
+          - button "查看" [ref=e279] [cursor=pointer]
+          - button "编辑" [ref=e280] [cursor=pointer]
+          - button "删除" [ref=e281] [cursor=pointer]
+      - article [ref=e282]:
+        - generic [ref=e283]:
+          - strong [ref=e284]: Manual restart 2026/6/12 02:02:21
+          - generic [ref=e285]: 2026-06-12T02:02:21+08:00
+        - generic [ref=e286]:
+          - generic [ref=e287]:
+            - term [ref=e288]: 成功
+            - definition [ref=e289]: 否
+          - generic [ref=e290]:
+            - term [ref=e291]: 确潜
+            - definition [ref=e292]: 0%
+          - generic [ref=e293]:
+            - term [ref=e294]: 打击
+            - definition [ref=e295]: 0%
+        - paragraph [ref=e296]: saved before restart
+        - group [ref=e297]:
+          - generic "参数" [ref=e298]
+        - generic [ref=e299]:
+          - button "查看" [ref=e300] [cursor=pointer]
+          - button "编辑" [ref=e301] [cursor=pointer]
+          - button "删除" [ref=e302] [cursor=pointer]
+      - article [ref=e303]:
+        - generic [ref=e304]:
+          - strong [ref=e305]: Run 4f8af597
+          - generic [ref=e306]: 2026-06-12T01:43:56+08:00
+        - generic [ref=e307]:
+          - generic [ref=e308]:
+            - term [ref=e309]: 成功
+            - definition [ref=e310]: 否
+          - generic [ref=e311]:
+            - term [ref=e312]: 确潜
+            - definition [ref=e313]: 0%
+          - generic [ref=e314]:
+            - term [ref=e315]: 打击
+            - definition [ref=e316]: 0%
+        - paragraph [ref=e317]: auto saved
+        - group [ref=e318]:
+          - generic "参数" [ref=e319]
+        - generic [ref=e320]:
+          - button "查看" [ref=e321] [cursor=pointer]
+          - button "编辑" [ref=e322] [cursor=pointer]
+          - button "删除" [ref=e323] [cursor=pointer]
+      - article [ref=e324]:
+        - generic [ref=e325]:
+          - strong [ref=e326]: Manual restart 2026/6/12 01:42:06
+          - generic [ref=e327]: 2026-06-12T01:42:06+08:00
+        - generic [ref=e328]:
+          - generic [ref=e329]:
+            - term [ref=e330]: 成功
+            - definition [ref=e331]: 否
+          - generic [ref=e332]:
+            - term [ref=e333]: 确潜
+            - definition [ref=e334]: 0%
+          - generic [ref=e335]:
+            - term [ref=e336]: 打击
+            - definition [ref=e337]: 0%
+        - paragraph [ref=e338]: saved before restart
+        - group [ref=e339]:
+          - generic "参数" [ref=e340]
+        - generic [ref=e341]:
+          - button "查看" [ref=e342] [cursor=pointer]
+          - button "编辑" [ref=e343] [cursor=pointer]
+          - button "删除" [ref=e344] [cursor=pointer]
+      - article [ref=e345]:
+        - generic [ref=e346]:
+          - strong [ref=e347]: Run 4e243a60
+          - generic [ref=e348]: 2026-06-12T01:42:00+08:00
+        - generic [ref=e349]:
+          - generic [ref=e350]:
+            - term [ref=e351]: 成功
+            - definition [ref=e352]: 否
+          - generic [ref=e353]:
+            - term [ref=e354]: 确潜
+            - definition [ref=e355]: 0%
+          - generic [ref=e356]:
+            - term [ref=e357]: 打击
+            - definition [ref=e358]: 0%
+        - paragraph [ref=e359]: auto saved
+        - group [ref=e360]:
+          - generic "参数" [ref=e361]
+        - generic [ref=e362]:
+          - button "查看" [ref=e363] [cursor=pointer]
+          - button "编辑" [ref=e364] [cursor=pointer]
+          - button "删除" [ref=e365] [cursor=pointer]
+      - article [ref=e366]:
+        - generic [ref=e367]:
+          - strong [ref=e368]: Run d86f53f6
+          - generic [ref=e369]: 2026-06-12T01:39:53+08:00
+        - generic [ref=e370]:
+          - generic [ref=e371]:
+            - term [ref=e372]: 成功
+            - definition [ref=e373]: 否
+          - generic [ref=e374]:
+            - term [ref=e375]: 确潜
+            - definition [ref=e376]: 0%
+          - generic [ref=e377]:
+            - term [ref=e378]: 打击
+            - definition [ref=e379]: 0%
+        - paragraph [ref=e380]: auto saved
+        - group [ref=e381]:
+          - generic "参数" [ref=e382]
+        - generic [ref=e383]:
+          - button "查看" [ref=e384] [cursor=pointer]
+          - button "编辑" [ref=e385] [cursor=pointer]
+          - button "删除" [ref=e386] [cursor=pointer]
+      - article [ref=e387]:
+        - generic [ref=e388]:
+          - strong [ref=e389]: Run 14f5698e
+          - generic [ref=e390]: 2026-06-12T01:39:31+08:00
+        - generic [ref=e391]:
+          - generic [ref=e392]:
+            - term [ref=e393]: 成功
+            - definition [ref=e394]: 否
+          - generic [ref=e395]:
+            - term [ref=e396]: 确潜
+            - definition [ref=e397]: 0%
+          - generic [ref=e398]:
+            - term [ref=e399]: 打击
+            - definition [ref=e400]: 0%
+        - paragraph [ref=e401]: auto saved
+        - group [ref=e402]:
+          - generic "参数" [ref=e403]
+        - generic [ref=e404]:
+          - button "查看" [ref=e405] [cursor=pointer]
+          - button "编辑" [ref=e406] [cursor=pointer]
+          - button "删除" [ref=e407] [cursor=pointer]
+      - article [ref=e408]:
+        - generic [ref=e409]:
+          - strong [ref=e410]: Manual restart 2026/6/12 01:38:28
+          - generic [ref=e411]: 2026-06-12T01:38:28+08:00
+        - generic [ref=e412]:
+          - generic [ref=e413]:
+            - term [ref=e414]: 成功
+            - definition [ref=e415]: 否
+          - generic [ref=e416]:
+            - term [ref=e417]: 确潜
+            - definition [ref=e418]: 0%
+          - generic [ref=e419]:
+            - term [ref=e420]: 打击
+            - definition [ref=e421]: 0%
+        - paragraph [ref=e422]: saved before restart
+        - group [ref=e423]:
+          - generic "参数" [ref=e424]
+        - generic [ref=e425]:
+          - button "查看" [ref=e426] [cursor=pointer]
+          - button "编辑" [ref=e427] [cursor=pointer]
+          - button "删除" [ref=e428] [cursor=pointer]
+      - article [ref=e429]:
+        - generic [ref=e430]:
+          - strong [ref=e431]: Run 80c0fc1e
+          - generic [ref=e432]: 2026-06-12T01:36:53+08:00
+        - generic [ref=e433]:
+          - generic [ref=e434]:
+            - term [ref=e435]: 成功
+            - definition [ref=e436]: 否
+          - generic [ref=e437]:
+            - term [ref=e438]: 确潜
+            - definition [ref=e439]: 0%
+          - generic [ref=e440]:
+            - term [ref=e441]: 打击
+            - definition [ref=e442]: 0%
+        - paragraph [ref=e443]: auto saved
+        - group [ref=e444]:
+          - generic "参数" [ref=e445]
+        - generic [ref=e446]:
+          - button "查看" [ref=e447] [cursor=pointer]
+          - button "编辑" [ref=e448] [cursor=pointer]
+          - button "删除" [ref=e449] [cursor=pointer]
+      - article [ref=e450]:
+        - generic [ref=e451]:
+          - strong [ref=e452]: Run a5c93eea
+          - generic [ref=e453]: 2026-06-12T01:35:49+08:00
+        - generic [ref=e454]:
+          - generic [ref=e455]:
+            - term [ref=e456]: 成功
+            - definition [ref=e457]: 否
+          - generic [ref=e458]:
+            - term [ref=e459]: 确潜
+            - definition [ref=e460]: 0%
+          - generic [ref=e461]:
+            - term [ref=e462]: 打击
+            - definition [ref=e463]: 0%
+        - paragraph [ref=e464]: auto saved
+        - group [ref=e465]:
+          - generic "参数" [ref=e466]
+        - generic [ref=e467]:
+          - button "查看" [ref=e468] [cursor=pointer]
+          - button "编辑" [ref=e469] [cursor=pointer]
+          - button "删除" [ref=e470] [cursor=pointer]
+      - article [ref=e471]:
+        - generic [ref=e472]:
+          - strong [ref=e473]: Manual restart 2026/6/12 01:34:59
+          - generic [ref=e474]: 2026-06-12T01:35:01+08:00
+        - generic [ref=e475]:
+          - generic [ref=e476]:
+            - term [ref=e477]: 成功
+            - definition [ref=e478]: 否
+          - generic [ref=e479]:
+            - term [ref=e480]: 确潜
+            - definition [ref=e481]: 0%
+          - generic [ref=e482]:
+            - term [ref=e483]: 打击
+            - definition [ref=e484]: 0%
+        - paragraph [ref=e485]: saved before restart
+        - group [ref=e486]:
+          - generic "参数" [ref=e487]
+        - generic [ref=e488]:
+          - button "查看" [ref=e489] [cursor=pointer]
+          - button "编辑" [ref=e490] [cursor=pointer]
+          - button "删除" [ref=e491] [cursor=pointer]
+      - article [ref=e492]:
+        - generic [ref=e493]:
+          - strong [ref=e494]: Manual restart 2026/6/12 01:34:59
+          - generic [ref=e495]: 2026-06-12T01:34:59+08:00
+        - generic [ref=e496]:
+          - generic [ref=e497]:
+            - term [ref=e498]: 成功
+            - definition [ref=e499]: 否
+          - generic [ref=e500]:
+            - term [ref=e501]: 确潜
+            - definition [ref=e502]: 0%
+          - generic [ref=e503]:
+            - term [ref=e504]: 打击
+            - definition [ref=e505]: 0%
+        - paragraph [ref=e506]: saved before restart
+        - group [ref=e507]:
+          - generic "参数" [ref=e508]
+        - generic [ref=e509]:
+          - button "查看" [ref=e510] [cursor=pointer]
+          - button "编辑" [ref=e511] [cursor=pointer]
+          - button "删除" [ref=e512] [cursor=pointer]
+      - article [ref=e513]:
+        - generic [ref=e514]:
+          - strong [ref=e515]: Manual restart 2026/6/12 01:34:59
+          - generic [ref=e516]: 2026-06-12T01:34:59+08:00
+        - generic [ref=e517]:
+          - generic [ref=e518]:
+            - term [ref=e519]: 成功
+            - definition [ref=e520]: 否
+          - generic [ref=e521]:
+            - term [ref=e522]: 确潜
+            - definition [ref=e523]: 0%
+          - generic [ref=e524]:
+            - term [ref=e525]: 打击
+            - definition [ref=e526]: 0%
+        - paragraph [ref=e527]: saved before restart
+        - group [ref=e528]:
+          - generic "参数" [ref=e529]
+        - generic [ref=e530]:
+          - button "查看" [ref=e531] [cursor=pointer]
+          - button "编辑" [ref=e532] [cursor=pointer]
+          - button "删除" [ref=e533] [cursor=pointer]
+      - article [ref=e534]:
+        - generic [ref=e535]:
+          - strong [ref=e536]: Manual restart 2026/6/12 01:34:58
+          - generic [ref=e537]: 2026-06-12T01:34:58+08:00
+        - generic [ref=e538]:
+          - generic [ref=e539]:
+            - term [ref=e540]: 成功
+            - definition [ref=e541]: 否
+          - generic [ref=e542]:
+            - term [ref=e543]: 确潜
+            - definition [ref=e544]: 0%
+          - generic [ref=e545]:
+            - term [ref=e546]: 打击
+            - definition [ref=e547]: 0%
+        - paragraph [ref=e548]: saved before restart
+        - group [ref=e549]:
+          - generic "参数" [ref=e550]
+        - generic [ref=e551]:
+          - button "查看" [ref=e552] [cursor=pointer]
+          - button "编辑" [ref=e553] [cursor=pointer]
+          - button "删除" [ref=e554] [cursor=pointer]
+      - article [ref=e555]:
+        - generic [ref=e556]:
+          - strong [ref=e557]: Manual restart 2026/6/12 01:34:51
+          - generic [ref=e558]: 2026-06-12T01:34:51+08:00
+        - generic [ref=e559]:
+          - generic [ref=e560]:
+            - term [ref=e561]: 成功
+            - definition [ref=e562]: 否
+          - generic [ref=e563]:
+            - term [ref=e564]: 确潜
+            - definition [ref=e565]: 0%
+          - generic [ref=e566]:
+            - term [ref=e567]: 打击
+            - definition [ref=e568]: 0%
+        - paragraph [ref=e569]: saved before restart
+        - group [ref=e570]:
+          - generic "参数" [ref=e571]
+        - generic [ref=e572]:
+          - button "查看" [ref=e573] [cursor=pointer]
+          - button "编辑" [ref=e574] [cursor=pointer]
+          - button "删除" [ref=e575] [cursor=pointer]
+      - article [ref=e576]:
+        - generic [ref=e577]:
+          - strong [ref=e578]: Manual restart 2026/6/12 01:34:42
+          - generic [ref=e579]: 2026-06-12T01:34:42+08:00
+        - generic [ref=e580]:
+          - generic [ref=e581]:
+            - term [ref=e582]: 成功
+            - definition [ref=e583]: 否
+          - generic [ref=e584]:
+            - term [ref=e585]: 确潜
+            - definition [ref=e586]: 0%
+          - generic [ref=e587]:
+            - term [ref=e588]: 打击
+            - definition [ref=e589]: 0%
+        - paragraph [ref=e590]: saved before restart
+        - group [ref=e591]:
+          - generic "参数" [ref=e592]
+        - generic [ref=e593]:
+          - button "查看" [ref=e594] [cursor=pointer]
+          - button "编辑" [ref=e595] [cursor=pointer]
+          - button "删除" [ref=e596] [cursor=pointer]
+      - article [ref=e597]:
+        - generic [ref=e598]:
+          - strong [ref=e599]: Run 83d4bd45
+          - generic [ref=e600]: 2026-06-12T01:34:07+08:00
+        - generic [ref=e601]:
+          - generic [ref=e602]:
+            - term [ref=e603]: 成功
+            - definition [ref=e604]: 否
+          - generic [ref=e605]:
+            - term [ref=e606]: 确潜
+            - definition [ref=e607]: 0%
+          - generic [ref=e608]:
+            - term [ref=e609]: 打击
+            - definition [ref=e610]: 0%
+        - paragraph [ref=e611]: auto saved
+        - group [ref=e612]:
+          - generic "参数" [ref=e613]
+        - generic [ref=e614]:
+          - button "查看" [ref=e615] [cursor=pointer]
+          - button "编辑" [ref=e616] [cursor=pointer]
+          - button "删除" [ref=e617] [cursor=pointer]
+      - article [ref=e618]:
+        - generic [ref=e619]:
+          - strong [ref=e620]: Run cc000925
+          - generic [ref=e621]: 2026-06-12T01:34:06+08:00
+        - generic [ref=e622]:
+          - generic [ref=e623]:
+            - term [ref=e624]: 成功
+            - definition [ref=e625]: 否
+          - generic [ref=e626]:
+            - term [ref=e627]: 确潜
+            - definition [ref=e628]: 0%
+          - generic [ref=e629]:
+            - term [ref=e630]: 打击
+            - definition [ref=e631]: 0%
+        - paragraph [ref=e632]: auto saved
+        - group [ref=e633]:
+          - generic "参数" [ref=e634]
+        - generic [ref=e635]:
+          - button "查看" [ref=e636] [cursor=pointer]
+          - button "编辑" [ref=e637] [cursor=pointer]
+          - button "删除" [ref=e638] [cursor=pointer]
+      - article [ref=e639]:
+        - generic [ref=e640]:
+          - strong [ref=e641]: Manual restart 2026/6/12 01:34:04
+          - generic [ref=e642]: 2026-06-12T01:34:04+08:00
+        - generic [ref=e643]:
+          - generic [ref=e644]:
+            - term [ref=e645]: 成功
+            - definition [ref=e646]: 否
+          - generic [ref=e647]:
+            - term [ref=e648]: 确潜
+            - definition [ref=e649]: 0%
+          - generic [ref=e650]:
+            - term [ref=e651]: 打击
+            - definition [ref=e652]: 0%
+        - paragraph [ref=e653]: saved before restart
+        - group [ref=e654]:
+          - generic "参数" [ref=e655]
+        - generic [ref=e656]:
+          - button "查看" [ref=e657] [cursor=pointer]
+          - button "编辑" [ref=e658] [cursor=pointer]
+          - button "删除" [ref=e659] [cursor=pointer]
+      - article [ref=e660]:
+        - generic [ref=e661]:
+          - strong [ref=e662]: Manual restart 2026/6/12 01:34:04
+          - generic [ref=e663]: 2026-06-12T01:34:04+08:00
+        - generic [ref=e664]:
+          - generic [ref=e665]:
+            - term [ref=e666]: 成功
+            - definition [ref=e667]: 否
+          - generic [ref=e668]:
+            - term [ref=e669]: 确潜
+            - definition [ref=e670]: 0%
+          - generic [ref=e671]:
+            - term [ref=e672]: 打击
+            - definition [ref=e673]: 0%
+        - paragraph [ref=e674]: saved before restart
+        - group [ref=e675]:
+          - generic "参数" [ref=e676]
+        - generic [ref=e677]:
+          - button "查看" [ref=e678] [cursor=pointer]
+          - button "编辑" [ref=e679] [cursor=pointer]
+          - button "删除" [ref=e680] [cursor=pointer]
+      - article [ref=e681]:
+        - generic [ref=e682]:
+          - strong [ref=e683]: Manual restart 2026/6/12 01:34:03
+          - generic [ref=e684]: 2026-06-12T01:34:03+08:00
+        - generic [ref=e685]:
+          - generic [ref=e686]:
+            - term [ref=e687]: 成功
+            - definition [ref=e688]: 否
+          - generic [ref=e689]:
+            - term [ref=e690]: 确潜
+            - definition [ref=e691]: 0%
+          - generic [ref=e692]:
+            - term [ref=e693]: 打击
+            - definition [ref=e694]: 0%
+        - paragraph [ref=e695]: saved before restart
+        - group [ref=e696]:
+          - generic "参数" [ref=e697]
+        - generic [ref=e698]:
+          - button "查看" [ref=e699] [cursor=pointer]
+          - button "编辑" [ref=e700] [cursor=pointer]
+          - button "删除" [ref=e701] [cursor=pointer]
+      - article [ref=e702]:
+        - generic [ref=e703]:
+          - strong [ref=e704]: Run af1e1ac5
+          - generic [ref=e705]: 2026-06-12T01:33:57+08:00
+        - generic [ref=e706]:
+          - generic [ref=e707]:
+            - term [ref=e708]: 成功
+            - definition [ref=e709]: 否
+          - generic [ref=e710]:
+            - term [ref=e711]: 确潜
+            - definition [ref=e712]: 0%
+          - generic [ref=e713]:
+            - term [ref=e714]: 打击
+            - definition [ref=e715]: 0%
+        - paragraph [ref=e716]: auto saved
+        - group [ref=e717]:
+          - generic "参数" [ref=e718]
+        - generic [ref=e719]:
+          - button "查看" [ref=e720] [cursor=pointer]
+          - button "编辑" [ref=e721] [cursor=pointer]
+          - button "删除" [ref=e722] [cursor=pointer]
+      - article [ref=e723]:
+        - generic [ref=e724]:
+          - strong [ref=e725]: Run 21a35978
+          - generic [ref=e726]: 2026-06-12T01:33:48+08:00
+        - generic [ref=e727]:
+          - generic [ref=e728]:
+            - term [ref=e729]: 成功
+            - definition [ref=e730]: 否
+          - generic [ref=e731]:
+            - term [ref=e732]: 确潜
+            - definition [ref=e733]: 0%
+          - generic [ref=e734]:
+            - term [ref=e735]: 打击
+            - definition [ref=e736]: 0%
+        - paragraph [ref=e737]: auto saved
+        - group [ref=e738]:
+          - generic "参数" [ref=e739]
+        - generic [ref=e740]:
+          - button "查看" [ref=e741] [cursor=pointer]
+          - button "编辑" [ref=e742] [cursor=pointer]
+          - button "删除" [ref=e743] [cursor=pointer]
+      - article [ref=e744]:
+        - generic [ref=e745]:
+          - strong [ref=e746]: Run 1b3d4426
+          - generic [ref=e747]: 2026-06-12T01:33:48+08:00
+        - generic [ref=e748]:
+          - generic [ref=e749]:
+            - term [ref=e750]: 成功
+            - definition [ref=e751]: 否
+          - generic [ref=e752]:
+            - term [ref=e753]: 确潜
+            - definition [ref=e754]: 0%
+          - generic [ref=e755]:
+            - term [ref=e756]: 打击
+            - definition [ref=e757]: 0%
+        - paragraph [ref=e758]: auto saved
+        - group [ref=e759]:
+          - generic "参数" [ref=e760]
+        - generic [ref=e761]:
+          - button "查看" [ref=e762] [cursor=pointer]
+          - button "编辑" [ref=e763] [cursor=pointer]
+          - button "删除" [ref=e764] [cursor=pointer]
+      - article [ref=e765]:
+        - generic [ref=e766]:
+          - strong [ref=e767]: Manual restart 2026/6/12 01:33:45
+          - generic [ref=e768]: 2026-06-12T01:33:46+08:00
+        - generic [ref=e769]:
+          - generic [ref=e770]:
+            - term [ref=e771]: 成功
+            - definition [ref=e772]: 否
+          - generic [ref=e773]:
+            - term [ref=e774]: 确潜
+            - definition [ref=e775]: 0%
+          - generic [ref=e776]:
+            - term [ref=e777]: 打击
+            - definition [ref=e778]: 0%
+        - paragraph [ref=e779]: saved before restart
+        - group [ref=e780]:
+          - generic "参数" [ref=e781]
+        - generic [ref=e782]:
+          - button "查看" [ref=e783] [cursor=pointer]
+          - button "编辑" [ref=e784] [cursor=pointer]
+          - button "删除" [ref=e785] [cursor=pointer]
+      - article [ref=e786]:
+        - generic [ref=e787]:
+          - strong [ref=e788]: Manual restart 2026/6/12 01:33:44
+          - generic [ref=e789]: 2026-06-12T01:33:44+08:00
+        - generic [ref=e790]:
+          - generic [ref=e791]:
+            - term [ref=e792]: 成功
+            - definition [ref=e793]: 否
+          - generic [ref=e794]:
+            - term [ref=e795]: 确潜
+            - definition [ref=e796]: 0%
+          - generic [ref=e797]:
+            - term [ref=e798]: 打击
+            - definition [ref=e799]: 0%
+        - paragraph [ref=e800]: saved before restart
+        - group [ref=e801]:
+          - generic "参数" [ref=e802]
+        - generic [ref=e803]:
+          - button "查看" [ref=e804] [cursor=pointer]
+          - button "编辑" [ref=e805] [cursor=pointer]
+          - button "删除" [ref=e806] [cursor=pointer]
+      - article [ref=e807]:
+        - generic [ref=e808]:
+          - strong [ref=e809]: Run 512b3ad2
+          - generic [ref=e810]: 2026-06-12T01:33:19+08:00
+        - generic [ref=e811]:
+          - generic [ref=e812]:
+            - term [ref=e813]: 成功
+            - definition [ref=e814]: 否
+          - generic [ref=e815]:
+            - term [ref=e816]: 确潜
+            - definition [ref=e817]: 0%
+          - generic [ref=e818]:
+            - term [ref=e819]: 打击
+            - definition [ref=e820]: 0%
+        - paragraph [ref=e821]: auto saved
+        - group [ref=e822]:
+          - generic "参数" [ref=e823]
+        - generic [ref=e824]:
+          - button "查看" [ref=e825] [cursor=pointer]
+          - button "编辑" [ref=e826] [cursor=pointer]
+          - button "删除" [ref=e827] [cursor=pointer]
+      - article [ref=e828]:
+        - generic [ref=e829]:
+          - strong [ref=e830]: Run f27f5fa7
+          - generic [ref=e831]: 2026-06-12T01:33:09+08:00
+        - generic [ref=e832]:
+          - generic [ref=e833]:
+            - term [ref=e834]: 成功
+            - definition [ref=e835]: 否
+          - generic [ref=e836]:
+            - term [ref=e837]: 确潜
+            - definition [ref=e838]: 0%
+          - generic [ref=e839]:
+            - term [ref=e840]: 打击
+            - definition [ref=e841]: 0%
+        - paragraph [ref=e842]: auto saved
+        - group [ref=e843]:
+          - generic "参数" [ref=e844]
+        - generic [ref=e845]:
+          - button "查看" [ref=e846] [cursor=pointer]
+          - button "编辑" [ref=e847] [cursor=pointer]
+          - button "删除" [ref=e848] [cursor=pointer]
+      - article [ref=e849]:
+        - generic [ref=e850]:
+          - strong [ref=e851]: Manual restart 2026/6/12 01:33:08
+          - generic [ref=e852]: 2026-06-12T01:33:08+08:00
+        - generic [ref=e853]:
+          - generic [ref=e854]:
+            - term [ref=e855]: 成功
+            - definition [ref=e856]: 否
+          - generic [ref=e857]:
+            - term [ref=e858]: 确潜
+            - definition [ref=e859]: 0%
+          - generic [ref=e860]:
+            - term [ref=e861]: 打击
+            - definition [ref=e862]: 0%
+        - paragraph [ref=e863]: saved before restart
+        - group [ref=e864]:
+          - generic "参数" [ref=e865]
+        - generic [ref=e866]:
+          - button "查看" [ref=e867] [cursor=pointer]
+          - button "编辑" [ref=e868] [cursor=pointer]
+          - button "删除" [ref=e869] [cursor=pointer]
+      - article [ref=e870]:
+        - generic [ref=e871]:
+          - strong [ref=e872]: Run 566d39fb
+          - generic [ref=e873]: 2026-06-12T01:33:07+08:00
+        - generic [ref=e874]:
+          - generic [ref=e875]:
+            - term [ref=e876]: 成功
+            - definition [ref=e877]: 否
+          - generic [ref=e878]:
+            - term [ref=e879]: 确潜
+            - definition [ref=e880]: 0%
+          - generic [ref=e881]:
+            - term [ref=e882]: 打击
+            - definition [ref=e883]: 0%
+        - paragraph [ref=e884]: auto saved
+        - group [ref=e885]:
+          - generic "参数" [ref=e886]
+        - generic [ref=e887]:
+          - button "查看" [ref=e888] [cursor=pointer]
+          - button "编辑" [ref=e889] [cursor=pointer]
+          - button "删除" [ref=e890] [cursor=pointer]
+      - article [ref=e891]:
+        - generic [ref=e892]:
+          - strong [ref=e893]: Manual restart 2026/6/12 01:33:06
+          - generic [ref=e894]: 2026-06-12T01:33:06+08:00
+        - generic [ref=e895]:
+          - generic [ref=e896]:
+            - term [ref=e897]: 成功
+            - definition [ref=e898]: 否
+          - generic [ref=e899]:
+            - term [ref=e900]: 确潜
+            - definition [ref=e901]: 0%
+          - generic [ref=e902]:
+            - term [ref=e903]: 打击
+            - definition [ref=e904]: 0%
+        - paragraph [ref=e905]: saved before restart
+        - group [ref=e906]:
+          - generic "参数" [ref=e907]
+        - generic [ref=e908]:
+          - button "查看" [ref=e909] [cursor=pointer]
+          - button "编辑" [ref=e910] [cursor=pointer]
+          - button "删除" [ref=e911] [cursor=pointer]
+      - article [ref=e912]:
+        - generic [ref=e913]:
+          - strong [ref=e914]: Run b8889730
+          - generic [ref=e915]: 2026-06-12T01:33:06+08:00
+        - generic [ref=e916]:
+          - generic [ref=e917]:
+            - term [ref=e918]: 成功
+            - definition [ref=e919]: 否
+          - generic [ref=e920]:
+            - term [ref=e921]: 确潜
+            - definition [ref=e922]: 0%
+          - generic [ref=e923]:
+            - term [ref=e924]: 打击
+            - definition [ref=e925]: 0%
+        - paragraph [ref=e926]: auto saved
+        - group [ref=e927]:
+          - generic "参数" [ref=e928]
+        - generic [ref=e929]:
+          - button "查看" [ref=e930] [cursor=pointer]
+          - button "编辑" [ref=e931] [cursor=pointer]
+          - button "删除" [ref=e932] [cursor=pointer]
+      - article [ref=e933]:
+        - generic [ref=e934]:
+          - strong [ref=e935]: Manual restart 2026/6/12 01:33:05
+          - generic [ref=e936]: 2026-06-12T01:33:05+08:00
+        - generic [ref=e937]:
+          - generic [ref=e938]:
+            - term [ref=e939]: 成功
+            - definition [ref=e940]: 否
+          - generic [ref=e941]:
+            - term [ref=e942]: 确潜
+            - definition [ref=e943]: 0%
+          - generic [ref=e944]:
+            - term [ref=e945]: 打击
+            - definition [ref=e946]: 0%
+        - paragraph [ref=e947]: saved before restart
+        - group [ref=e948]:
+          - generic "参数" [ref=e949]
+        - generic [ref=e950]:
+          - button "查看" [ref=e951] [cursor=pointer]
+          - button "编辑" [ref=e952] [cursor=pointer]
+          - button "删除" [ref=e953] [cursor=pointer]
+      - article [ref=e954]:
+        - generic [ref=e955]:
+          - strong [ref=e956]: Run e360c1ca
+          - generic [ref=e957]: 2026-06-12T01:33:05+08:00
+        - generic [ref=e958]:
+          - generic [ref=e959]:
+            - term [ref=e960]: 成功
+            - definition [ref=e961]: 否
+          - generic [ref=e962]:
+            - term [ref=e963]: 确潜
+            - definition [ref=e964]: 0%
+          - generic [ref=e965]:
+            - term [ref=e966]: 打击
+            - definition [ref=e967]: 0%
+        - paragraph [ref=e968]: auto saved
+        - group [ref=e969]:
+          - generic "参数" [ref=e970]
+        - generic [ref=e971]:
+          - button "查看" [ref=e972] [cursor=pointer]
+          - button "编辑" [ref=e973] [cursor=pointer]
+          - button "删除" [ref=e974] [cursor=pointer]
+      - article [ref=e975]:
+        - generic [ref=e976]:
+          - strong [ref=e977]: Manual restart 2026/6/12 01:33:04
+          - generic [ref=e978]: 2026-06-12T01:33:04+08:00
+        - generic [ref=e979]:
+          - generic [ref=e980]:
+            - term [ref=e981]: 成功
+            - definition [ref=e982]: 否
+          - generic [ref=e983]:
+            - term [ref=e984]: 确潜
+            - definition [ref=e985]: 0%
+          - generic [ref=e986]:
+            - term [ref=e987]: 打击
+            - definition [ref=e988]: 0%
+        - paragraph [ref=e989]: saved before restart
+        - group [ref=e990]:
+          - generic "参数" [ref=e991]
+        - generic [ref=e992]:
+          - button "查看" [ref=e993] [cursor=pointer]
+          - button "编辑" [ref=e994] [cursor=pointer]
+          - button "删除" [ref=e995] [cursor=pointer]
+      - article [ref=e996]:
+        - generic [ref=e997]:
+          - strong [ref=e998]: Run f848aa2e
+          - generic [ref=e999]: 2026-06-12T01:32:59+08:00
+        - generic [ref=e1000]:
+          - generic [ref=e1001]:
+            - term [ref=e1002]: 成功
+            - definition [ref=e1003]: 否
+          - generic [ref=e1004]:
+            - term [ref=e1005]: 确潜
+            - definition [ref=e1006]: 0%
+          - generic [ref=e1007]:
+            - term [ref=e1008]: 打击
+            - definition [ref=e1009]: 0%
+        - paragraph [ref=e1010]: auto saved
+        - group [ref=e1011]:
+          - generic "参数" [ref=e1012]
+        - generic [ref=e1013]:
+          - button "查看" [ref=e1014] [cursor=pointer]
+          - button "编辑" [ref=e1015] [cursor=pointer]
+          - button "删除" [ref=e1016] [cursor=pointer]
+      - article [ref=e1017]:
+        - generic [ref=e1018]:
+          - strong [ref=e1019]: Manual restart 2026/6/12 01:32:57
+          - generic [ref=e1020]: 2026-06-12T01:32:57+08:00
+        - generic [ref=e1021]:
+          - generic [ref=e1022]:
+            - term [ref=e1023]: 成功
+            - definition [ref=e1024]: 否
+          - generic [ref=e1025]:
+            - term [ref=e1026]: 确潜
+            - definition [ref=e1027]: 0%
+          - generic [ref=e1028]:
+            - term [ref=e1029]: 打击
+            - definition [ref=e1030]: 0%
+        - paragraph [ref=e1031]: saved before restart
+        - group [ref=e1032]:
+          - generic "参数" [ref=e1033]
+        - generic [ref=e1034]:
+          - button "查看" [ref=e1035] [cursor=pointer]
+          - button "编辑" [ref=e1036] [cursor=pointer]
+          - button "删除" [ref=e1037] [cursor=pointer]
+      - article [ref=e1038]:
+        - generic [ref=e1039]:
+          - strong [ref=e1040]: Run 188e49e1
+          - generic [ref=e1041]: 2026-06-12T01:32:49+08:00
+        - generic [ref=e1042]:
+          - generic [ref=e1043]:
+            - term [ref=e1044]: 成功
+            - definition [ref=e1045]: 否
+          - generic [ref=e1046]:
+            - term [ref=e1047]: 确潜
+            - definition [ref=e1048]: 0%
+          - generic [ref=e1049]:
+            - term [ref=e1050]: 打击
+            - definition [ref=e1051]: 0%
+        - paragraph [ref=e1052]: auto saved
+        - group [ref=e1053]:
+          - generic "参数" [ref=e1054]
+        - generic [ref=e1055]:
+          - button "查看" [ref=e1056] [cursor=pointer]
+          - button "编辑" [ref=e1057] [cursor=pointer]
+          - button "删除" [ref=e1058] [cursor=pointer]
+      - article [ref=e1059]:
+        - generic [ref=e1060]:
+          - strong [ref=e1061]: Run 68bc864f
+          - generic [ref=e1062]: 2026-06-12T01:22:33+08:00
+        - generic [ref=e1063]:
+          - generic [ref=e1064]:
+            - term [ref=e1065]: 成功
+            - definition [ref=e1066]: 否
+          - generic [ref=e1067]:
+            - term [ref=e1068]: 确潜
+            - definition [ref=e1069]: 0%
+          - generic [ref=e1070]:
+            - term [ref=e1071]: 打击
+            - definition [ref=e1072]: 0%
+        - paragraph [ref=e1073]: auto saved
+        - group [ref=e1074]:
+          - generic "参数" [ref=e1075]
+        - generic [ref=e1076]:
+          - button "查看" [ref=e1077] [cursor=pointer]
+          - button "编辑" [ref=e1078] [cursor=pointer]
+          - button "删除" [ref=e1079] [cursor=pointer]
+      - article [ref=e1080]:
+        - generic [ref=e1081]:
+          - strong [ref=e1082]: Manual restart 2026/6/12 01:21:48
+          - generic [ref=e1083]: 2026-06-12T01:21:48+08:00
+        - generic [ref=e1084]:
+          - generic [ref=e1085]:
+            - term [ref=e1086]: 成功
+            - definition [ref=e1087]: 否
+          - generic [ref=e1088]:
+            - term [ref=e1089]: 确潜
+            - definition [ref=e1090]: 0%
+          - generic [ref=e1091]:
+            - term [ref=e1092]: 打击
+            - definition [ref=e1093]: 0%
+        - paragraph [ref=e1094]: saved before restart
+        - group [ref=e1095]:
+          - generic "参数" [ref=e1096]
+        - generic [ref=e1097]:
+          - button "查看" [ref=e1098] [cursor=pointer]
+          - button "编辑" [ref=e1099] [cursor=pointer]
+          - button "删除" [ref=e1100] [cursor=pointer]
+      - article [ref=e1101]:
+        - generic [ref=e1102]:
+          - strong [ref=e1103]: Manual restart 2026/6/12 01:21:47
+          - generic [ref=e1104]: 2026-06-12T01:21:47+08:00
+        - generic [ref=e1105]:
+          - generic [ref=e1106]:
+            - term [ref=e1107]: 成功
+            - definition [ref=e1108]: 否
+          - generic [ref=e1109]:
+            - term [ref=e1110]: 确潜
+            - definition [ref=e1111]: 0%
+          - generic [ref=e1112]:
+            - term [ref=e1113]: 打击
+            - definition [ref=e1114]: 0%
+        - paragraph [ref=e1115]: saved before restart
+        - group [ref=e1116]:
+          - generic "参数" [ref=e1117]
+        - generic [ref=e1118]:
+          - button "查看" [ref=e1119] [cursor=pointer]
+          - button "编辑" [ref=e1120] [cursor=pointer]
+          - button "删除" [ref=e1121] [cursor=pointer]
+      - article [ref=e1122]:
+        - generic [ref=e1123]:
+          - strong [ref=e1124]: Run ba9b2884
+          - generic [ref=e1125]: 2026-06-12T01:20:21+08:00
+        - generic [ref=e1126]:
+          - generic [ref=e1127]:
+            - term [ref=e1128]: 成功
+            - definition [ref=e1129]: 否
+          - generic [ref=e1130]:
+            - term [ref=e1131]: 确潜
+            - definition [ref=e1132]: 0%
+          - generic [ref=e1133]:
+            - term [ref=e1134]: 打击
+            - definition [ref=e1135]: 0%
+        - paragraph [ref=e1136]: auto saved
+        - group [ref=e1137]:
+          - generic "参数" [ref=e1138]
+        - generic [ref=e1139]:
+          - button "查看" [ref=e1140] [cursor=pointer]
+          - button "编辑" [ref=e1141] [cursor=pointer]
+          - button "删除" [ref=e1142] [cursor=pointer]
+      - article [ref=e1143]:
+        - generic [ref=e1144]:
+          - strong [ref=e1145]: Manual restart 2026/6/12 01:19:35
+          - generic [ref=e1146]: 2026-06-12T01:19:35+08:00
+        - generic [ref=e1147]:
+          - generic [ref=e1148]:
+            - term [ref=e1149]: 成功
+            - definition [ref=e1150]: 否
+          - generic [ref=e1151]:
+            - term [ref=e1152]: 确潜
+            - definition [ref=e1153]: 0%
+          - generic [ref=e1154]:
+            - term [ref=e1155]: 打击
+            - definition [ref=e1156]: 0%
+        - paragraph [ref=e1157]: saved before restart
+        - group [ref=e1158]:
+          - generic "参数" [ref=e1159]
+        - generic [ref=e1160]:
+          - button "查看" [ref=e1161] [cursor=pointer]
+          - button "编辑" [ref=e1162] [cursor=pointer]
+          - button "删除" [ref=e1163] [cursor=pointer]
+      - article [ref=e1164]:
+        - generic [ref=e1165]:
+          - strong [ref=e1166]: Run 50d437d5
+          - generic [ref=e1167]: 2026-06-12T01:17:41+08:00
+        - generic [ref=e1168]:
+          - generic [ref=e1169]:
+            - term [ref=e1170]: 成功
+            - definition [ref=e1171]: 否
+          - generic [ref=e1172]:
+            - term [ref=e1173]: 确潜
+            - definition [ref=e1174]: 0%
+          - generic [ref=e1175]:
+            - term [ref=e1176]: 打击
+            - definition [ref=e1177]: 0%
+        - paragraph [ref=e1178]: auto saved
+        - group [ref=e1179]:
+          - generic "参数" [ref=e1180]
+        - generic [ref=e1181]:
+          - button "查看" [ref=e1182] [cursor=pointer]
+          - button "编辑" [ref=e1183] [cursor=pointer]
+          - button "删除" [ref=e1184] [cursor=pointer]
+      - article [ref=e1185]:
+        - generic [ref=e1186]:
+          - strong [ref=e1187]: Manual restart 2026/6/12 00:28:02
+          - generic [ref=e1188]: 2026-06-12T00:28:02+08:00
+        - generic [ref=e1189]:
+          - generic [ref=e1190]:
+            - term [ref=e1191]: 成功
+            - definition [ref=e1192]: 否
+          - generic [ref=e1193]:
+            - term [ref=e1194]: 确潜
+            - definition [ref=e1195]: 0%
+          - generic [ref=e1196]:
+            - term [ref=e1197]: 打击
+            - definition [ref=e1198]: 0%
+        - paragraph [ref=e1199]: saved before restart
+        - group [ref=e1200]:
+          - generic "参数" [ref=e1201]
+        - generic [ref=e1202]:
+          - button "查看" [ref=e1203] [cursor=pointer]
+          - button "编辑" [ref=e1204] [cursor=pointer]
+          - button "删除" [ref=e1205] [cursor=pointer]
+      - article [ref=e1206]:
+        - generic [ref=e1207]:
+          - strong [ref=e1208]: Manual restart 2026/6/12 00:27:58
+          - generic [ref=e1209]: 2026-06-12T00:27:58+08:00
+        - generic [ref=e1210]:
+          - generic [ref=e1211]:
+            - term [ref=e1212]: 成功
+            - definition [ref=e1213]: 否
+          - generic [ref=e1214]:
+            - term [ref=e1215]: 确潜
+            - definition [ref=e1216]: 0%
+          - generic [ref=e1217]:
+            - term [ref=e1218]: 打击
+            - definition [ref=e1219]: 0%
+        - paragraph [ref=e1220]: saved before restart
+        - group [ref=e1221]:
+          - generic "参数" [ref=e1222]
+        - generic [ref=e1223]:
+          - button "查看" [ref=e1224] [cursor=pointer]
+          - button "编辑" [ref=e1225] [cursor=pointer]
+          - button "删除" [ref=e1226] [cursor=pointer]
+      - article [ref=e1227]:
+        - generic [ref=e1228]:
+          - strong [ref=e1229]: Manual restart 2026/6/12 00:27:53
+          - generic [ref=e1230]: 2026-06-12T00:27:53+08:00
+        - generic [ref=e1231]:
+          - generic [ref=e1232]:
+            - term [ref=e1233]: 成功
+            - definition [ref=e1234]: 否
+          - generic [ref=e1235]:
+            - term [ref=e1236]: 确潜
+            - definition [ref=e1237]: 0%
+          - generic [ref=e1238]:
+            - term [ref=e1239]: 打击
+            - definition [ref=e1240]: 0%
+        - paragraph [ref=e1241]: saved before restart
+        - group [ref=e1242]:
+          - generic "参数" [ref=e1243]
+        - generic [ref=e1244]:
+          - button "查看" [ref=e1245] [cursor=pointer]
+          - button "编辑" [ref=e1246] [cursor=pointer]
+          - button "删除" [ref=e1247] [cursor=pointer]
+      - article [ref=e1248]:
+        - generic [ref=e1249]:
+          - strong [ref=e1250]: Manual restart 2026/6/12 00:26:18
+          - generic [ref=e1251]: 2026-06-12T00:26:18+08:00
+        - generic [ref=e1252]:
+          - generic [ref=e1253]:
+            - term [ref=e1254]: 成功
+            - definition [ref=e1255]: 否
+          - generic [ref=e1256]:
+            - term [ref=e1257]: 确潜
+            - definition [ref=e1258]: 0%
+          - generic [ref=e1259]:
+            - term [ref=e1260]: 打击
+            - definition [ref=e1261]: 0%
+        - paragraph [ref=e1262]: saved before restart
+        - group [ref=e1263]:
+          - generic "参数" [ref=e1264]
+        - generic [ref=e1265]:
+          - button "查看" [ref=e1266] [cursor=pointer]
+          - button "编辑" [ref=e1267] [cursor=pointer]
+          - button "删除" [ref=e1268] [cursor=pointer]
+      - article [ref=e1269]:
+        - generic [ref=e1270]:
+          - strong [ref=e1271]: Run b85a6166
+          - generic [ref=e1272]: 2026-06-12T00:22:38+08:00
+        - generic [ref=e1273]:
+          - generic [ref=e1274]:
+            - term [ref=e1275]: 成功
+            - definition [ref=e1276]: 否
+          - generic [ref=e1277]:
+            - term [ref=e1278]: 确潜
+            - definition [ref=e1279]: 0%
+          - generic [ref=e1280]:
+            - term [ref=e1281]: 打击
+            - definition [ref=e1282]: 0%
+        - paragraph [ref=e1283]: auto saved
+        - group [ref=e1284]:
+          - generic "参数" [ref=e1285]
+        - generic [ref=e1286]:
+          - button "查看" [ref=e1287] [cursor=pointer]
+          - button "编辑" [ref=e1288] [cursor=pointer]
+          - button "删除" [ref=e1289] [cursor=pointer]
+      - article [ref=e1290]:
+        - generic [ref=e1291]:
+          - strong [ref=e1292]: Run f2b85855
+          - generic [ref=e1293]: 2026-06-11T14:01:38+08:00
+        - generic [ref=e1294]:
+          - generic [ref=e1295]:
+            - term [ref=e1296]: 成功
+            - definition [ref=e1297]: 否
+          - generic [ref=e1298]:
+            - term [ref=e1299]: 确潜
+            - definition [ref=e1300]: 0%
+          - generic [ref=e1301]:
+            - term [ref=e1302]: 打击
+            - definition [ref=e1303]: 0%
+        - paragraph [ref=e1304]: auto saved
+        - group [ref=e1305]:
+          - generic "参数" [ref=e1306]
+        - generic [ref=e1307]:
+          - button "查看" [ref=e1308] [cursor=pointer]
+          - button "编辑" [ref=e1309] [cursor=pointer]
+          - button "删除" [ref=e1310] [cursor=pointer]
+      - article [ref=e1311]:
+        - generic [ref=e1312]:
+          - strong [ref=e1313]: Run d76cab7c
+          - generic [ref=e1314]: 2026-06-11T13:59:32+08:00
+        - generic [ref=e1315]:
+          - generic [ref=e1316]:
+            - term [ref=e1317]: 成功
+            - definition [ref=e1318]: 否
+          - generic [ref=e1319]:
+            - term [ref=e1320]: 确潜
+            - definition [ref=e1321]: 0%
+          - generic [ref=e1322]:
+            - term [ref=e1323]: 打击
+            - definition [ref=e1324]: 0%
+        - paragraph [ref=e1325]: auto saved
+        - group [ref=e1326]:
+          - generic "参数" [ref=e1327]
+        - generic [ref=e1328]:
+          - button "查看" [ref=e1329] [cursor=pointer]
+          - button "编辑" [ref=e1330] [cursor=pointer]
+          - button "删除" [ref=e1331] [cursor=pointer]
+      - article [ref=e1332]:
+        - generic [ref=e1333]:
+          - strong [ref=e1334]: Run 4bb432c2
+          - generic [ref=e1335]: 2026-06-11T12:42:04+08:00
+        - generic [ref=e1336]:
+          - generic [ref=e1337]:
+            - term [ref=e1338]: 成功
+            - definition [ref=e1339]: 否
+          - generic [ref=e1340]:
+            - term [ref=e1341]: 确潜
+            - definition [ref=e1342]: 0%
+          - generic [ref=e1343]:
+            - term [ref=e1344]: 打击
+            - definition [ref=e1345]: 0%
+        - paragraph [ref=e1346]: auto saved
+        - group [ref=e1347]:
+          - generic "参数" [ref=e1348]
+        - generic [ref=e1349]:
+          - button "查看" [ref=e1350] [cursor=pointer]
+          - button "编辑" [ref=e1351] [cursor=pointer]
+          - button "删除" [ref=e1352] [cursor=pointer]
+      - article [ref=e1353]:
+        - generic [ref=e1354]:
+          - strong [ref=e1355]: Manual restart 2026/6/11 12:40:02
+          - generic [ref=e1356]: 2026-06-11T12:40:02+08:00
+        - generic [ref=e1357]:
+          - generic [ref=e1358]:
+            - term [ref=e1359]: 成功
+            - definition [ref=e1360]: 否
+          - generic [ref=e1361]:
+            - term [ref=e1362]: 确潜
+            - definition [ref=e1363]: 0%
+          - generic [ref=e1364]:
+            - term [ref=e1365]: 打击
+            - definition [ref=e1366]: 0%
+        - paragraph [ref=e1367]: saved before restart
+        - group [ref=e1368]:
+          - generic "参数" [ref=e1369]
+        - generic [ref=e1370]:
+          - button "查看" [ref=e1371] [cursor=pointer]
+          - button "编辑" [ref=e1372] [cursor=pointer]
+          - button "删除" [ref=e1373] [cursor=pointer]
+      - article [ref=e1374]:
+        - generic [ref=e1375]:
+          - strong [ref=e1376]: Manual restart 2026/6/11 12:39:55
+          - generic [ref=e1377]: 2026-06-11T12:39:55+08:00
+        - generic [ref=e1378]:
+          - generic [ref=e1379]:
+            - term [ref=e1380]: 成功
+            - definition [ref=e1381]: 否
+          - generic [ref=e1382]:
+            - term [ref=e1383]: 确潜
+            - definition [ref=e1384]: 0%
+          - generic [ref=e1385]:
+            - term [ref=e1386]: 打击
+            - definition [ref=e1387]: 0%
+        - paragraph [ref=e1388]: saved before restart
+        - group [ref=e1389]:
+          - generic "参数" [ref=e1390]
+        - generic [ref=e1391]:
+          - button "查看" [ref=e1392] [cursor=pointer]
+          - button "编辑" [ref=e1393] [cursor=pointer]
+          - button "删除" [ref=e1394] [cursor=pointer]
+      - article [ref=e1395]:
+        - generic [ref=e1396]:
+          - strong [ref=e1397]: Manual restart 2026/6/11 12:39:49
+          - generic [ref=e1398]: 2026-06-11T12:39:49+08:00
+        - generic [ref=e1399]:
+          - generic [ref=e1400]:
+            - term [ref=e1401]: 成功
+            - definition [ref=e1402]: 否
+          - generic [ref=e1403]:
+            - term [ref=e1404]: 确潜
+            - definition [ref=e1405]: 0%
+          - generic [ref=e1406]:
+            - term [ref=e1407]: 打击
+            - definition [ref=e1408]: 0%
+        - paragraph [ref=e1409]: saved before restart
+        - group [ref=e1410]:
+          - generic "参数" [ref=e1411]
+        - generic [ref=e1412]:
+          - button "查看" [ref=e1413] [cursor=pointer]
+          - button "编辑" [ref=e1414] [cursor=pointer]
+          - button "删除" [ref=e1415] [cursor=pointer]
+      - article [ref=e1416]:
+        - generic [ref=e1417]:
+          - strong [ref=e1418]: Manual restart 2026/6/11 12:39:39
+          - generic [ref=e1419]: 2026-06-11T12:39:39+08:00
+        - generic [ref=e1420]:
+          - generic [ref=e1421]:
+            - term [ref=e1422]: 成功
+            - definition [ref=e1423]: 否
+          - generic [ref=e1424]:
+            - term [ref=e1425]: 确潜
+            - definition [ref=e1426]: 0%
+          - generic [ref=e1427]:
+            - term [ref=e1428]: 打击
+            - definition [ref=e1429]: 0%
+        - paragraph [ref=e1430]: saved before restart
+        - group [ref=e1431]:
+          - generic "参数" [ref=e1432]
+        - generic [ref=e1433]:
+          - button "查看" [ref=e1434] [cursor=pointer]
+          - button "编辑" [ref=e1435] [cursor=pointer]
+          - button "删除" [ref=e1436] [cursor=pointer]
+      - article [ref=e1437]:
+        - generic [ref=e1438]:
+          - strong [ref=e1439]: Run b246b5c4
+          - generic [ref=e1440]: 2026-06-11T12:38:43+08:00
+        - generic [ref=e1441]:
+          - generic [ref=e1442]:
+            - term [ref=e1443]: 成功
+            - definition [ref=e1444]: 否
+          - generic [ref=e1445]:
+            - term [ref=e1446]: 确潜
+            - definition [ref=e1447]: 0%
+          - generic [ref=e1448]:
+            - term [ref=e1449]: 打击
+            - definition [ref=e1450]: 0%
+        - paragraph [ref=e1451]: auto saved
+        - group [ref=e1452]:
+          - generic "参数" [ref=e1453]
+        - generic [ref=e1454]:
+          - button "查看" [ref=e1455] [cursor=pointer]
+          - button "编辑" [ref=e1456] [cursor=pointer]
+          - button "删除" [ref=e1457] [cursor=pointer]
+      - article [ref=e1458]:
+        - generic [ref=e1459]:
+          - strong [ref=e1460]: Manual restart 2026/6/11 12:37:34
+          - generic [ref=e1461]: 2026-06-11T12:37:34+08:00
+        - generic [ref=e1462]:
+          - generic [ref=e1463]:
+            - term [ref=e1464]: 成功
+            - definition [ref=e1465]: 否
+          - generic [ref=e1466]:
+            - term [ref=e1467]: 确潜
+            - definition [ref=e1468]: 0%
+          - generic [ref=e1469]:
+            - term [ref=e1470]: 打击
+            - definition [ref=e1471]: 0%
+        - paragraph [ref=e1472]: saved before restart
+        - group [ref=e1473]:
+          - generic "参数" [ref=e1474]
+        - generic [ref=e1475]:
+          - button "查看" [ref=e1476] [cursor=pointer]
+          - button "编辑" [ref=e1477] [cursor=pointer]
+          - button "删除" [ref=e1478] [cursor=pointer]
+      - article [ref=e1479]:
+        - generic [ref=e1480]:
+          - strong [ref=e1481]: Manual restart 2026/6/11 12:37:29
+          - generic [ref=e1482]: 2026-06-11T12:37:29+08:00
+        - generic [ref=e1483]:
+          - generic [ref=e1484]:
+            - term [ref=e1485]: 成功
+            - definition [ref=e1486]: 否
+          - generic [ref=e1487]:
+            - term [ref=e1488]: 确潜
+            - definition [ref=e1489]: 0%
+          - generic [ref=e1490]:
+            - term [ref=e1491]: 打击
+            - definition [ref=e1492]: 0%
+        - paragraph [ref=e1493]: saved before restart
+        - group [ref=e1494]:
+          - generic "参数" [ref=e1495]
+        - generic [ref=e1496]:
+          - button "查看" [ref=e1497] [cursor=pointer]
+          - button "编辑" [ref=e1498] [cursor=pointer]
+          - button "删除" [ref=e1499] [cursor=pointer]
+      - article [ref=e1500]:
+        - generic [ref=e1501]:
+          - strong [ref=e1502]: Manual restart 2026/6/11 12:36:58
+          - generic [ref=e1503]: 2026-06-11T12:36:58+08:00
+        - generic [ref=e1504]:
+          - generic [ref=e1505]:
+            - term [ref=e1506]: 成功
+            - definition [ref=e1507]: 否
+          - generic [ref=e1508]:
+            - term [ref=e1509]: 确潜
+            - definition [ref=e1510]: 100%
+          - generic [ref=e1511]:
+            - term [ref=e1512]: 打击
+            - definition [ref=e1513]: 0%
+        - paragraph [ref=e1514]: saved before restart
+        - group [ref=e1515]:
+          - generic "参数" [ref=e1516]
+        - generic [ref=e1517]:
+          - button "查看" [ref=e1518] [cursor=pointer]
+          - button "编辑" [ref=e1519] [cursor=pointer]
+          - button "删除" [ref=e1520] [cursor=pointer]
+      - article [ref=e1521]:
+        - generic [ref=e1522]:
+          - strong [ref=e1523]: Run a7f1112e
+          - generic [ref=e1524]: 2026-06-11T12:36:28+08:00
+        - generic [ref=e1525]:
+          - generic [ref=e1526]:
+            - term [ref=e1527]: 成功
+            - definition [ref=e1528]: 否
+          - generic [ref=e1529]:
+            - term [ref=e1530]: 确潜
+            - definition [ref=e1531]: 100%
+          - generic [ref=e1532]:
+            - term [ref=e1533]: 打击
+            - definition [ref=e1534]: 0%
+        - paragraph [ref=e1535]: auto saved
+        - group [ref=e1536]:
+          - generic "参数" [ref=e1537]
+        - generic [ref=e1538]:
+          - button "查看" [ref=e1539] [cursor=pointer]
+          - button "编辑" [ref=e1540] [cursor=pointer]
+          - button "删除" [ref=e1541] [cursor=pointer]
+      - article [ref=e1542]:
+        - generic [ref=e1543]:
+          - strong [ref=e1544]: Run 4290abd2
+          - generic [ref=e1545]: 2026-06-11T12:34:54+08:00
+        - generic [ref=e1546]:
+          - generic [ref=e1547]:
+            - term [ref=e1548]: 成功
+            - definition [ref=e1549]: 否
+          - generic [ref=e1550]:
+            - term [ref=e1551]: 确潜
+            - definition [ref=e1552]: 100%
+          - generic [ref=e1553]:
+            - term [ref=e1554]: 打击
+            - definition [ref=e1555]: 0%
+        - paragraph [ref=e1556]: auto saved
+        - group [ref=e1557]:
+          - generic "参数" [ref=e1558]
+        - generic [ref=e1559]:
+          - button "查看" [ref=e1560] [cursor=pointer]
+          - button "编辑" [ref=e1561] [cursor=pointer]
+          - button "删除" [ref=e1562] [cursor=pointer]
+      - article [ref=e1563]:
+        - generic [ref=e1564]:
+          - strong [ref=e1565]: Manual restart 2026/6/11 12:26:19
+          - generic [ref=e1566]: 2026-06-11T12:26:19+08:00
+        - generic [ref=e1567]:
+          - generic [ref=e1568]:
+            - term [ref=e1569]: 成功
+            - definition [ref=e1570]: 否
+          - generic [ref=e1571]:
+            - term [ref=e1572]: 确潜
+            - definition [ref=e1573]: 0%
+          - generic [ref=e1574]:
+            - term [ref=e1575]: 打击
+            - definition [ref=e1576]: 0%
+        - paragraph [ref=e1577]: saved before restart
+        - group [ref=e1578]:
+          - generic "参数" [ref=e1579]
+        - generic [ref=e1580]:
+          - button "查看" [ref=e1581] [cursor=pointer]
+          - button "编辑" [ref=e1582] [cursor=pointer]
+          - button "删除" [ref=e1583] [cursor=pointer]
+      - article [ref=e1584]:
+        - generic [ref=e1585]:
+          - strong [ref=e1586]: Manual restart 2026/6/11 12:26:18
+          - generic [ref=e1587]: 2026-06-11T12:26:18+08:00
+        - generic [ref=e1588]:
+          - generic [ref=e1589]:
+            - term [ref=e1590]: 成功
+            - definition [ref=e1591]: 否
+          - generic [ref=e1592]:
+            - term [ref=e1593]: 确潜
+            - definition [ref=e1594]: 0%
+          - generic [ref=e1595]:
+            - term [ref=e1596]: 打击
+            - definition [ref=e1597]: 0%
+        - paragraph [ref=e1598]: saved before restart
+        - group [ref=e1599]:
+          - generic "参数" [ref=e1600]
+        - generic [ref=e1601]:
+          - button "查看" [ref=e1602] [cursor=pointer]
+          - button "编辑" [ref=e1603] [cursor=pointer]
+          - button "删除" [ref=e1604] [cursor=pointer]
+      - article [ref=e1605]:
+        - generic [ref=e1606]:
+          - strong [ref=e1607]: Manual restart 2026/6/11 12:26:05
+          - generic [ref=e1608]: 2026-06-11T12:26:05+08:00
+        - generic [ref=e1609]:
+          - generic [ref=e1610]:
+            - term [ref=e1611]: 成功
+            - definition [ref=e1612]: 否
+          - generic [ref=e1613]:
+            - term [ref=e1614]: 确潜
+            - definition [ref=e1615]: 0%
+          - generic [ref=e1616]:
+            - term [ref=e1617]: 打击
+            - definition [ref=e1618]: 0%
+        - paragraph [ref=e1619]: saved before restart
+        - group [ref=e1620]:
+          - generic "参数" [ref=e1621]
+        - generic [ref=e1622]:
+          - button "查看" [ref=e1623] [cursor=pointer]
+          - button "编辑" [ref=e1624] [cursor=pointer]
+          - button "删除" [ref=e1625] [cursor=pointer]
+      - article [ref=e1626]:
+        - generic [ref=e1627]:
+          - strong [ref=e1628]: Manual restart 2026/6/11 12:25:53
+          - generic [ref=e1629]: 2026-06-11T12:25:53+08:00
+        - generic [ref=e1630]:
+          - generic [ref=e1631]:
+            - term [ref=e1632]: 成功
+            - definition [ref=e1633]: 否
+          - generic [ref=e1634]:
+            - term [ref=e1635]: 确潜
+            - definition [ref=e1636]: 0%
+          - generic [ref=e1637]:
+            - term [ref=e1638]: 打击
+            - definition [ref=e1639]: 0%
+        - paragraph [ref=e1640]: saved before restart
+        - group [ref=e1641]:
+          - generic "参数" [ref=e1642]
+        - generic [ref=e1643]:
+          - button "查看" [ref=e1644] [cursor=pointer]
+          - button "编辑" [ref=e1645] [cursor=pointer]
+          - button "删除" [ref=e1646] [cursor=pointer]
+      - article [ref=e1647]:
+        - generic [ref=e1648]:
+          - strong [ref=e1649]: Manual restart 2026/6/11 12:25:53
+          - generic [ref=e1650]: 2026-06-11T12:25:53+08:00
+        - generic [ref=e1651]:
+          - generic [ref=e1652]:
+            - term [ref=e1653]: 成功
+            - definition [ref=e1654]: 否
+          - generic [ref=e1655]:
+            - term [ref=e1656]: 确潜
+            - definition [ref=e1657]: 0%
+          - generic [ref=e1658]:
+            - term [ref=e1659]: 打击
+            - definition [ref=e1660]: 0%
+        - paragraph [ref=e1661]: saved before restart
+        - group [ref=e1662]:
+          - generic "参数" [ref=e1663]
+        - generic [ref=e1664]:
+          - button "查看" [ref=e1665] [cursor=pointer]
+          - button "编辑" [ref=e1666] [cursor=pointer]
+          - button "删除" [ref=e1667] [cursor=pointer]
+      - article [ref=e1668]:
+        - generic [ref=e1669]:
+          - strong [ref=e1670]: Manual restart 2026/6/11 12:25:53
+          - generic [ref=e1671]: 2026-06-11T12:25:53+08:00
+        - generic [ref=e1672]:
+          - generic [ref=e1673]:
+            - term [ref=e1674]: 成功
+            - definition [ref=e1675]: 否
+          - generic [ref=e1676]:
+            - term [ref=e1677]: 确潜
+            - definition [ref=e1678]: 0%
+          - generic [ref=e1679]:
+            - term [ref=e1680]: 打击
+            - definition [ref=e1681]: 0%
+        - paragraph [ref=e1682]: saved before restart
+        - group [ref=e1683]:
+          - generic "参数" [ref=e1684]
+        - generic [ref=e1685]:
+          - button "查看" [ref=e1686] [cursor=pointer]
+          - button "编辑" [ref=e1687] [cursor=pointer]
+          - button "删除" [ref=e1688] [cursor=pointer]
+      - article [ref=e1689]:
+        - generic [ref=e1690]:
+          - strong [ref=e1691]: Manual restart 2026/6/11 12:25:53
+          - generic [ref=e1692]: 2026-06-11T12:25:53+08:00
+        - generic [ref=e1693]:
+          - generic [ref=e1694]:
+            - term [ref=e1695]: 成功
+            - definition [ref=e1696]: 否
+          - generic [ref=e1697]:
+            - term [ref=e1698]: 确潜
+            - definition [ref=e1699]: 0%
+          - generic [ref=e1700]:
+            - term [ref=e1701]: 打击
+            - definition [ref=e1702]: 0%
+        - paragraph [ref=e1703]: saved before restart
+        - group [ref=e1704]:
+          - generic "参数" [ref=e1705]
+        - generic [ref=e1706]:
+          - button "查看" [ref=e1707] [cursor=pointer]
+          - button "编辑" [ref=e1708] [cursor=pointer]
+          - button "删除" [ref=e1709] [cursor=pointer]
+      - article [ref=e1710]:
+        - generic [ref=e1711]:
+          - strong [ref=e1712]: Manual restart 2026/6/11 12:25:52
+          - generic [ref=e1713]: 2026-06-11T12:25:52+08:00
+        - generic [ref=e1714]:
+          - generic [ref=e1715]:
+            - term [ref=e1716]: 成功
+            - definition [ref=e1717]: 否
+          - generic [ref=e1718]:
+            - term [ref=e1719]: 确潜
+            - definition [ref=e1720]: 0%
+          - generic [ref=e1721]:
+            - term [ref=e1722]: 打击
+            - definition [ref=e1723]: 0%
+        - paragraph [ref=e1724]: saved before restart
+        - group [ref=e1725]:
+          - generic "参数" [ref=e1726]
+        - generic [ref=e1727]:
+          - button "查看" [ref=e1728] [cursor=pointer]
+          - button "编辑" [ref=e1729] [cursor=pointer]
+          - button "删除" [ref=e1730] [cursor=pointer]
+      - article [ref=e1731]:
+        - generic [ref=e1732]:
+          - strong [ref=e1733]: Manual restart 2026/6/11 12:25:50
+          - generic [ref=e1734]: 2026-06-11T12:25:50+08:00
+        - generic [ref=e1735]:
+          - generic [ref=e1736]:
+            - term [ref=e1737]: 成功
+            - definition [ref=e1738]: 否
+          - generic [ref=e1739]:
+            - term [ref=e1740]: 确潜
+            - definition [ref=e1741]: 0%
+          - generic [ref=e1742]:
+            - term [ref=e1743]: 打击
+            - definition [ref=e1744]: 0%
+        - paragraph [ref=e1745]: saved before restart
+        - group [ref=e1746]:
+          - generic "参数" [ref=e1747]
+        - generic [ref=e1748]:
+          - button "查看" [ref=e1749] [cursor=pointer]
+          - button "编辑" [ref=e1750] [cursor=pointer]
+          - button "删除" [ref=e1751] [cursor=pointer]
+      - article [ref=e1752]:
+        - generic [ref=e1753]:
+          - strong [ref=e1754]: Manual restart 2026/6/11 12:25:43
+          - generic [ref=e1755]: 2026-06-11T12:25:43+08:00
+        - generic [ref=e1756]:
+          - generic [ref=e1757]:
+            - term [ref=e1758]: 成功
+            - definition [ref=e1759]: 否
+          - generic [ref=e1760]:
+            - term [ref=e1761]: 确潜
+            - definition [ref=e1762]: 0%
+          - generic [ref=e1763]:
+            - term [ref=e1764]: 打击
+            - definition [ref=e1765]: 0%
+        - paragraph [ref=e1766]: saved before restart
+        - group [ref=e1767]:
+          - generic "参数" [ref=e1768]
+        - generic [ref=e1769]:
+          - button "查看" [ref=e1770] [cursor=pointer]
+          - button "编辑" [ref=e1771] [cursor=pointer]
+          - button "删除" [ref=e1772] [cursor=pointer]
+      - article [ref=e1773]:
+        - generic [ref=e1774]:
+          - strong [ref=e1775]: Run 6350691d
+          - generic [ref=e1776]: 2026-06-11T07:49:56+08:00
+        - generic [ref=e1777]:
+          - generic [ref=e1778]:
+            - term [ref=e1779]: 成功
+            - definition [ref=e1780]: 是
+          - generic [ref=e1781]:
+            - term [ref=e1782]: 确潜
+            - definition [ref=e1783]: 100%
+          - generic [ref=e1784]:
+            - term [ref=e1785]: 打击
+            - definition [ref=e1786]: 100%
+        - paragraph [ref=e1787]: auto saved
+        - group [ref=e1788]:
+          - generic "参数" [ref=e1789]
+        - generic [ref=e1790]:
+          - button "查看" [ref=e1791] [cursor=pointer]
+          - button "编辑" [ref=e1792] [cursor=pointer]
+          - button "删除" [ref=e1793] [cursor=pointer]
+      - article [ref=e1794]:
+        - generic [ref=e1795]:
+          - strong [ref=e1796]: Run d1df3b21
+          - generic [ref=e1797]: 2026-06-11T07:44:45+08:00
+        - generic [ref=e1798]:
+          - generic [ref=e1799]:
+            - term [ref=e1800]: 成功
+            - definition [ref=e1801]: 是
+          - generic [ref=e1802]:
+            - term [ref=e1803]: 确潜
+            - definition [ref=e1804]: 100%
+          - generic [ref=e1805]:
+            - term [ref=e1806]: 打击
+            - definition [ref=e1807]: 100%
+        - paragraph [ref=e1808]: auto saved
+        - group [ref=e1809]:
+          - generic "参数" [ref=e1810]
+        - generic [ref=e1811]:
+          - button "查看" [ref=e1812] [cursor=pointer]
+          - button "编辑" [ref=e1813] [cursor=pointer]
+          - button "删除" [ref=e1814] [cursor=pointer]
+      - article [ref=e1815]:
+        - generic [ref=e1816]:
+          - strong [ref=e1817]: Run b55d92ac
+          - generic [ref=e1818]: 2026-06-11T01:58:49+08:00
+        - generic [ref=e1819]:
+          - generic [ref=e1820]:
+            - term [ref=e1821]: 成功
+            - definition [ref=e1822]: 是
+          - generic [ref=e1823]:
+            - term [ref=e1824]: 确潜
+            - definition [ref=e1825]: 100%
+          - generic [ref=e1826]:
+            - term [ref=e1827]: 打击
+            - definition [ref=e1828]: 100%
+        - paragraph [ref=e1829]: auto saved
+        - group [ref=e1830]:
+          - generic "参数" [ref=e1831]
+        - generic [ref=e1832]:
+          - button "查看" [ref=e1833] [cursor=pointer]
+          - button "编辑" [ref=e1834] [cursor=pointer]
+          - button "删除" [ref=e1835] [cursor=pointer]
+      - article [ref=e1836]:
+        - generic [ref=e1837]:
+          - strong [ref=e1838]: Run 1147d07c
+          - generic [ref=e1839]: 2026-06-11T01:58:12+08:00
+        - generic [ref=e1840]:
+          - generic [ref=e1841]:
+            - term [ref=e1842]: 成功
+            - definition [ref=e1843]: 是
+          - generic [ref=e1844]:
+            - term [ref=e1845]: 确潜
+            - definition [ref=e1846]: 100%
+          - generic [ref=e1847]:
+            - term [ref=e1848]: 打击
+            - definition [ref=e1849]: 100%
+        - paragraph [ref=e1850]: auto saved
+        - group [ref=e1851]:
+          - generic "参数" [ref=e1852]
+        - generic [ref=e1853]:
+          - button "查看" [ref=e1854] [cursor=pointer]
+          - button "编辑" [ref=e1855] [cursor=pointer]
+          - button "删除" [ref=e1856] [cursor=pointer]
+      - article [ref=e1857]:
+        - generic [ref=e1858]:
+          - strong [ref=e1859]: Manual restart 2026/6/11 01:58:00
+          - generic [ref=e1860]: 2026-06-11T01:58:00+08:00
+        - generic [ref=e1861]:
+          - generic [ref=e1862]:
+            - term [ref=e1863]: 成功
+            - definition [ref=e1864]: 否
+          - generic [ref=e1865]:
+            - term [ref=e1866]: 确潜
+            - definition [ref=e1867]: 0%
+          - generic [ref=e1868]:
+            - term [ref=e1869]: 打击
+            - definition [ref=e1870]: 0%
+        - paragraph [ref=e1871]: saved before restart
+        - group [ref=e1872]:
+          - generic "参数" [ref=e1873]
+        - generic [ref=e1874]:
+          - button "查看" [ref=e1875] [cursor=pointer]
+          - button "编辑" [ref=e1876] [cursor=pointer]
+          - button "删除" [ref=e1877] [cursor=pointer]
+      - article [ref=e1878]:
+        - generic [ref=e1879]:
+          - strong [ref=e1880]: Run d4b3e6cd
+          - generic [ref=e1881]: 2026-06-11T01:57:58+08:00
+        - generic [ref=e1882]:
+          - generic [ref=e1883]:
+            - term [ref=e1884]: 成功
+            - definition [ref=e1885]: 是
+          - generic [ref=e1886]:
+            - term [ref=e1887]: 确潜
+            - definition [ref=e1888]: 100%
+          - generic [ref=e1889]:
+            - term [ref=e1890]: 打击
+            - definition [ref=e1891]: 100%
+        - paragraph [ref=e1892]: auto saved
+        - group [ref=e1893]:
+          - generic "参数" [ref=e1894]
+        - generic [ref=e1895]:
+          - button "查看" [ref=e1896] [cursor=pointer]
+          - button "编辑" [ref=e1897] [cursor=pointer]
+          - button "删除" [ref=e1898] [cursor=pointer]
+      - article [ref=e1899]:
+        - generic [ref=e1900]:
+          - strong [ref=e1901]: Manual restart 2026/6/11 01:57:58
+          - generic [ref=e1902]: 2026-06-11T01:57:58+08:00
+        - generic [ref=e1903]:
+          - generic [ref=e1904]:
+            - term [ref=e1905]: 成功
+            - definition [ref=e1906]: 否
+          - generic [ref=e1907]:
+            - term [ref=e1908]: 确潜
+            - definition [ref=e1909]: 0%
+          - generic [ref=e1910]:
+            - term [ref=e1911]: 打击
+            - definition [ref=e1912]: 0%
+        - paragraph [ref=e1913]: saved before restart
+        - group [ref=e1914]:
+          - generic "参数" [ref=e1915]
+        - generic [ref=e1916]:
+          - button "查看" [ref=e1917] [cursor=pointer]
+          - button "编辑" [ref=e1918] [cursor=pointer]
+          - button "删除" [ref=e1919] [cursor=pointer]
+      - article [ref=e1920]:
+        - generic [ref=e1921]:
+          - strong [ref=e1922]: Manual restart 2026/6/11 01:57:53
+          - generic [ref=e1923]: 2026-06-11T01:57:53+08:00
+        - generic [ref=e1924]:
+          - generic [ref=e1925]:
+            - term [ref=e1926]: 成功
+            - definition [ref=e1927]: 是
+          - generic [ref=e1928]:
+            - term [ref=e1929]: 确潜
+            - definition [ref=e1930]: 100%
+          - generic [ref=e1931]:
+            - term [ref=e1932]: 打击
+            - definition [ref=e1933]: 100%
+        - paragraph [ref=e1934]: saved before restart
+        - group [ref=e1935]:
+          - generic "参数" [ref=e1936]
+        - generic [ref=e1937]:
+          - button "查看" [ref=e1938] [cursor=pointer]
+          - button "编辑" [ref=e1939] [cursor=pointer]
+          - button "删除" [ref=e1940] [cursor=pointer]
+      - article [ref=e1941]:
+        - generic [ref=e1942]:
+          - strong [ref=e1943]: Run 5d86c184
+          - generic [ref=e1944]: 2026-06-11T01:56:08+08:00
+        - generic [ref=e1945]:
+          - generic [ref=e1946]:
+            - term [ref=e1947]: 成功
+            - definition [ref=e1948]: 是
+          - generic [ref=e1949]:
+            - term [ref=e1950]: 确潜
+            - definition [ref=e1951]: 100%
+          - generic [ref=e1952]:
+            - term [ref=e1953]: 打击
+            - definition [ref=e1954]: 100%
+        - paragraph [ref=e1955]: auto saved
+        - group [ref=e1956]:
+          - generic "参数" [ref=e1957]
+        - generic [ref=e1958]:
+          - button "查看" [ref=e1959] [cursor=pointer]
+          - button "编辑" [ref=e1960] [cursor=pointer]
+          - button "删除" [ref=e1961] [cursor=pointer]
+      - article [ref=e1962]:
+        - generic [ref=e1963]:
+          - strong [ref=e1964]: Run 7cb12ebb
+          - generic [ref=e1965]: 2026-06-11T01:55:48+08:00
+        - generic [ref=e1966]:
+          - generic [ref=e1967]:
+            - term [ref=e1968]: 成功
+            - definition [ref=e1969]: 是
+          - generic [ref=e1970]:
+            - term [ref=e1971]: 确潜
+            - definition [ref=e1972]: 100%
+          - generic [ref=e1973]:
+            - term [ref=e1974]: 打击
+            - definition [ref=e1975]: 100%
+        - paragraph [ref=e1976]: auto saved
+        - group [ref=e1977]:
+          - generic "参数" [ref=e1978]
+        - generic [ref=e1979]:
+          - button "查看" [ref=e1980] [cursor=pointer]
+          - button "编辑" [ref=e1981] [cursor=pointer]
+          - button "删除" [ref=e1982] [cursor=pointer]
+      - article [ref=e1983]:
+        - generic [ref=e1984]:
+          - strong [ref=e1985]: Manual restart 2026/6/11 01:55:41
+          - generic [ref=e1986]: 2026-06-11T01:55:41+08:00
+        - generic [ref=e1987]:
+          - generic [ref=e1988]:
+            - term [ref=e1989]: 成功
+            - definition [ref=e1990]: 是
+          - generic [ref=e1991]:
+            - term [ref=e1992]: 确潜
+            - definition [ref=e1993]: 100%
+          - generic [ref=e1994]:
+            - term [ref=e1995]: 打击
+            - definition [ref=e1996]: 100%
+        - paragraph [ref=e1997]: saved before restart
+        - group [ref=e1998]:
+          - generic "参数" [ref=e1999]
+        - generic [ref=e2000]:
+          - button "查看" [ref=e2001] [cursor=pointer]
+          - button "编辑" [ref=e2002] [cursor=pointer]
+          - button "删除" [ref=e2003] [cursor=pointer]
+      - article [ref=e2004]:
+        - generic [ref=e2005]:
+          - strong [ref=e2006]: Run 84217f71
+          - generic [ref=e2007]: 2026-06-11T01:55:38+08:00
+        - generic [ref=e2008]:
+          - generic [ref=e2009]:
+            - term [ref=e2010]: 成功
+            - definition [ref=e2011]: 是
+          - generic [ref=e2012]:
+            - term [ref=e2013]: 确潜
+            - definition [ref=e2014]: 100%
+          - generic [ref=e2015]:
+            - term [ref=e2016]: 打击
+            - definition [ref=e2017]: 100%
+        - paragraph [ref=e2018]: auto saved
+        - group [ref=e2019]:
+          - generic "参数" [ref=e2020]
+        - generic [ref=e2021]:
+          - button "查看" [ref=e2022] [cursor=pointer]
+          - button "编辑" [ref=e2023] [cursor=pointer]
+          - button "删除" [ref=e2024] [cursor=pointer]
+      - article [ref=e2025]:
+        - generic [ref=e2026]:
+          - strong [ref=e2027]: Run 097b6247
+          - generic [ref=e2028]: 2026-06-11T01:53:08+08:00
+        - generic [ref=e2029]:
+          - generic [ref=e2030]:
+            - term [ref=e2031]: 成功
+            - definition [ref=e2032]: 是
+          - generic [ref=e2033]:
+            - term [ref=e2034]: 确潜
+            - definition [ref=e2035]: 100%
+          - generic [ref=e2036]:
+            - term [ref=e2037]: 打击
+            - definition [ref=e2038]: 100%
+        - paragraph [ref=e2039]: auto saved
+        - group [ref=e2040]:
+          - generic "参数" [ref=e2041]
+        - generic [ref=e2042]:
+          - button "查看" [ref=e2043] [cursor=pointer]
+          - button "编辑" [ref=e2044] [cursor=pointer]
+          - button "删除" [ref=e2045] [cursor=pointer]

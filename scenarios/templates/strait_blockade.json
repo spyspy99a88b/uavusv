@@ -1,0 +1,60 @@
+{
+  "scenario": {
+    "id": "strait_blockade",
+    "name": "海峡封控巡逻",
+    "description": "三艇分段拖曳声纳巡逻，发现后最近艇主跟踪、其余两艇左右夹持，确潜后攻潜艇前出占位。",
+    "strategy": "strait_blockade"
+  },
+  "area": {
+    "width_km": 80,
+    "height_km": 80,
+    "blockade_line_y_m": 40000,
+    "blockade_line_lat": 23.80
+  },
+  "detect_usv": {
+    "initial_positions_normalized": null,
+    "count": 2,
+    "initial_positions_m": [[24000, 42000], [56000, 42000]],
+    "patrol_segments_m": [
+      [[12000, 42000], [36000, 42000]],
+      [[44000, 42000], [68000, 42000]]
+    ],
+    "patrol_mode": "line",
+    "contact_formation": "nearest_tracker_flanks",
+    "sonar_speed_kn": 6
+  },
+  "attack_usv": {
+    "initial_position_normalized": null,
+    "initial_position_m": [40000, 54000],
+    "standby_area_m": {
+      "x": [30000, 50000],
+      "y": [50000, 62000]
+    },
+    "activation_condition": "confirmed"
+  },
+  "submarine": {
+    "initial_position_normalized": null,
+    "x_range_m": [20000, 60000],
+    "y_range_m": [5000, 12000],
+    "heading_deg": [350, 10],
+    "speed_kn": [6, 6],
+    "escape_mode": false,
+    "maneuver": {
+      "maxTurnDeg": 4,
+      "intervalSRange": [240, 420]
+    }
+  },
+  "fusion": {
+    "confirmation_confidence_threshold": 0.50,
+    "tracking_confidence_threshold": 0.50,
+    "attack_solution_confidence_threshold": 0.50,
+    "max_position_error_for_attack_m": 800
+  },
+  "attack_solution": {
+    "attack_confidence_threshold": 0.50,
+    "max_position_error_for_attack_m": 800
+  },
+  "mission": {
+    "required_tracking_time_sec": 600
+  }
+}

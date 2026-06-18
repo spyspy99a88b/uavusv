@@ -1,0 +1,50 @@
+{
+  "scenario": "strait_blockade",
+  "seed": 20260614,
+  "timeS": 6920.0,
+  "outcome": "FAILURE",
+  "phaseHistory": [
+    {
+      "timeS": 40.0,
+      "phase": "BARRIER_DEPLOYMENT"
+    },
+    {
+      "timeS": 80.0,
+      "phase": "BARRIER_SEARCH"
+    },
+    {
+      "timeS": 4160.0,
+      "phase": "SUSPECT_CONFIRMATION"
+    },
+    {
+      "timeS": 4840.0,
+      "phase": "CONTINUOUS_COOPERATIVE_TRACK"
+    },
+    {
+      "timeS": 5040.0,
+      "phase": "ATTACK_SOLUTION"
+    },
+    {
+      "timeS": 6920.0,
+      "phase": "ASSESSMENT"
+    }
+  ],
+  "escapeArea": {
+    "center": {
+      "lat": 23.695844310955227,
+      "lon": 122.42007192258855
+    },
+    "radiusM": 1218.0,
+    "agingTimeS": 0.0,
+    "predictedHeadingDeg": 38.4,
+    "predictedSpeedMps": 2.35,
+    "confidence": 0.99,
+    "generation": 1,
+    "lastKnownPosition": {
+      "lat": 23.695844310955227,
+      "lon": 122.42007192258856
+    }
+  },
+  "escapeAreaGeneration": 1,
+  "cooperativeMode": "COOPERATIVE_TRACK"
+}

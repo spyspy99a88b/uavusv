@@ -1,0 +1,212 @@
+- main [ref=e3]:
+  - generic [ref=e6]:
+    - generic:
+      - generic:
+        - img
+    - generic [ref=e9]:
+      - button "Zoom in" [ref=e10] [cursor=pointer]: +
+      - button "Zoom out" [ref=e11] [cursor=pointer]: −
+  - complementary [ref=e12]:
+    - generic [ref=e13]:
+      - generic [ref=e14]:
+        - generic [ref=e15]:
+          - paragraph [ref=e16]: 任务控制台
+          - heading "艇机协同反潜推演" [level=2] [ref=e17]
+        - generic [ref=e18]: 未连接
+      - generic [ref=e19]:
+        - generic [ref=e20]:
+          - generic [ref=e21]: 仿真时间
+          - strong [ref=e22]: "--"
+        - generic [ref=e23]:
+          - generic [ref=e24]: 推进步长
+          - strong [ref=e25]: 40 s
+        - generic [ref=e26]:
+          - generic [ref=e27]: 任务时长
+          - strong [ref=e28]: 10800 s
+        - generic [ref=e29]:
+          - generic [ref=e30]: 状态帧
+          - strong [ref=e31]: "--"
+      - generic [ref=e32]:
+        - button "开始仿真" [ref=e33] [cursor=pointer]
+        - button "一键重启" [ref=e34] [cursor=pointer]
+        - button "停止" [disabled] [ref=e35]
+      - group [ref=e36]:
+        - generic "艇 探潜艇编队 · 3 艘 封控巡逻 · 每艇 3 架一次性磁探无人机" [ref=e37] [cursor=pointer]:
+          - generic [ref=e38]: 艇
+          - generic [ref=e39]:
+            - generic [ref=e40]: 探潜艇编队 · 3 艘
+            - generic [ref=e41]: 封控巡逻 · 每艇 3 架一次性磁探无人机
+        - generic [ref=e42]:
+          - generic [ref=e43]:
+            - text: 编队航速 kn
+            - spinbutton "编队航速 kn" [ref=e44]: "10"
+          - generic [ref=e45]:
+            - text: 单艇无人机
+            - spinbutton "单艇无人机" [disabled] [ref=e46]: "3"
+      - group [ref=e47]:
+        - generic "艇 攻潜艇 · 1 艘 右上角外侧待机 · 首次声纳接触后行动" [ref=e48] [cursor=pointer]:
+          - generic [ref=e49]: 艇
+          - generic [ref=e50]:
+            - generic [ref=e51]: 攻潜艇 · 1 艘
+            - generic [ref=e52]: 右上角外侧待机 · 首次声纳接触后行动
+        - generic [ref=e53]:
+          - generic [ref=e54]:
+            - text: 航速 kn
+            - spinbutton "航速 kn" [ref=e55]: "18"
+          - generic [ref=e56]:
+            - text: 攻击距离 km
+            - spinbutton "攻击距离 km" [ref=e57]: "8"
+          - generic [ref=e58]:
+            - text: 占位距离 km
+            - spinbutton "占位距离 km" [ref=e59]: "6"
+          - generic [ref=e60]:
+            - text: 可回收无人机
+            - spinbutton "可回收无人机" [disabled] [ref=e61]: "3"
+          - generic [ref=e62]:
+            - text: 攻击误差上限 m
+            - spinbutton "攻击误差上限 m" [ref=e63]: "150"
+          - generic [ref=e64]:
+            - text: 攻击置信度
+            - spinbutton "攻击置信度" [ref=e65]: "0.85"
+      - group [ref=e66]:
+        - generic "潜 目标潜艇 6 kn 逃逸、随机规避机动" [ref=e67] [cursor=pointer]:
+          - generic [ref=e68]: 潜
+          - generic [ref=e69]:
+            - generic [ref=e70]: 目标潜艇
+            - generic [ref=e71]: 6 kn 逃逸、随机规避机动
+      - group [ref=e72]:
+        - generic "机 无人机装备参数 探潜艇各 3 架一次性，攻潜艇 3 架可回收" [ref=e73] [cursor=pointer]:
+          - generic [ref=e74]: 机
+          - generic [ref=e75]:
+            - generic [ref=e76]: 无人机装备参数
+            - generic [ref=e77]: 探潜艇各 3 架一次性，攻潜艇 3 架可回收
+        - generic [ref=e78]:
+          - generic [ref=e79]: 一次性 3 × 3
+          - generic [ref=e80]: 可回收 1 × 3
+          - strong [ref=e81]: 共 12 架
+        - generic [ref=e82]:
+          - article [ref=e83]:
+            - generic [ref=e84]: 小型一次性无人机
+            - generic [ref=e85]:
+              - text: 探测半径 m
+              - spinbutton "探测半径 m" [ref=e86]: "650"
+            - generic [ref=e87]:
+              - text: 巡航 m/s
+              - spinbutton "巡航 m/s" [ref=e88]: "18"
+            - generic [ref=e89]:
+              - text: 扫掠 m/s
+              - spinbutton "扫掠 m/s" [ref=e90]: "12"
+            - generic [ref=e91]:
+              - text: 航时 s
+              - spinbutton "航时 s" [ref=e92]: "1200"
+            - generic [ref=e93]:
+              - text: 磁探 s
+              - spinbutton "磁探 s" [ref=e94]: "800"
+          - article [ref=e95]:
+            - generic [ref=e96]: 中型可回收无人机
+            - generic [ref=e97]:
+              - text: 探测半径 m
+              - spinbutton "探测半径 m" [ref=e98]: "550"
+            - generic [ref=e99]:
+              - text: 巡航 m/s
+              - spinbutton "巡航 m/s" [ref=e100]: "10"
+            - generic [ref=e101]:
+              - text: 扫掠 m/s
+              - spinbutton "扫掠 m/s" [ref=e102]: "7"
+            - generic [ref=e103]:
+              - text: 航时 s
+              - spinbutton "航时 s" [ref=e104]: "2400"
+            - generic [ref=e105]:
+              - text: 磁探 s
+              - spinbutton "磁探 s" [ref=e106]: "1800"
+        - generic [ref=e107]:
+          - generic [ref=e108]:
+            - text: 磁探半径 m
+            - spinbutton "磁探半径 m" [ref=e109]: "650"
+          - generic [ref=e110]:
+            - text: 强异常半径 m
+            - spinbutton "强异常半径 m" [ref=e111]: "250"
+          - generic [ref=e112]:
+            - text: 异常阈值 nT
+            - spinbutton "异常阈值 nT" [ref=e113]: "8"
+          - generic [ref=e114]:
+            - text: 虚警概率
+            - spinbutton "虚警概率" [ref=e115]: "0.05"
+      - group [ref=e116]:
+        - generic "参 仿真与判定 步长、时长、确潜与跟踪阈值" [ref=e117] [cursor=pointer]:
+          - generic [ref=e118]: 参
+          - generic [ref=e119]:
+            - generic [ref=e120]: 仿真与判定
+            - generic [ref=e121]: 步长、时长、确潜与跟踪阈值
+    - generic [ref=e122]:
+      - heading "艇机协同反潜推演" [level=1] [ref=e125]
+      - generic [ref=e126]:
+        - generic [ref=e127]:
+          - term [ref=e128]: 仿真时间
+          - definition [ref=e129]: 0分0秒
+        - generic [ref=e130]:
+          - term [ref=e131]: 任务阶段
+          - definition [ref=e132]: 等待后端状态帧
+        - generic [ref=e133]:
+          - term [ref=e134]: 声纳接触
+          - definition [ref=e135]: "0"
+        - generic [ref=e136]:
+          - term [ref=e137]: 磁异常点
+          - definition [ref=e138]: "0"
+        - generic [ref=e139]:
+          - term [ref=e140]: 概率区半径
+          - definition [ref=e141]: "--"
+        - generic [ref=e142]:
+          - term [ref=e143]: 无人机资源
+          - definition [ref=e144]: "--"
+        - generic [ref=e145]:
+          - term [ref=e146]: 水面编队
+          - definition [ref=e147]: "--"
+    - heading "跟踪置信度" [level=2] [ref=e149]
+    - generic [ref=e151]:
+      - heading "效能评估" [level=2] [ref=e152]
+      - generic [ref=e153]:
+        - generic [ref=e154]:
+          - term [ref=e155]: 探测成功率
+          - definition [ref=e156]: "--"
+        - generic [ref=e157]:
+          - term [ref=e158]: 确潜成功率
+          - definition [ref=e159]: "--"
+        - generic [ref=e160]:
+          - term [ref=e161]: 跟踪保持率
+          - definition [ref=e162]: "--"
+        - generic [ref=e163]:
+          - term [ref=e164]: 攻击解生成率
+          - definition [ref=e165]: "--"
+        - generic [ref=e166]:
+          - term [ref=e167]: 打击成功率
+          - definition [ref=e168]: "--"
+        - generic [ref=e169]:
+          - term [ref=e170]: 任务成功率
+          - definition [ref=e171]: "--"
+        - generic [ref=e172]:
+          - term [ref=e173]: 发现时间
+          - definition [ref=e174]: "--"
+        - generic [ref=e175]:
+          - term [ref=e176]: 确潜时间
+          - definition [ref=e177]: "--"
+        - generic [ref=e178]:
+          - term [ref=e179]: 打击时间
+          - definition [ref=e180]: "--"
+        - generic [ref=e181]:
+          - term [ref=e182]: 估计置信度
+          - definition [ref=e183]: "--"
+        - generic [ref=e184]:
+          - term [ref=e185]: 估计航向
+          - definition [ref=e186]: "--"
+        - generic [ref=e187]:
+          - term [ref=e188]: 估计航速
+          - definition [ref=e189]: "--"
+        - generic [ref=e190]:
+          - term [ref=e191]: 位置误差
+          - definition [ref=e192]: "--"
+    - generic [ref=e193]:
+      - generic [ref=e194]:
+        - heading "仿真记录" [level=2] [ref=e195]
+        - button "刷新" [ref=e196] [cursor=pointer]
+      - generic [ref=e197]: 暂无记录
